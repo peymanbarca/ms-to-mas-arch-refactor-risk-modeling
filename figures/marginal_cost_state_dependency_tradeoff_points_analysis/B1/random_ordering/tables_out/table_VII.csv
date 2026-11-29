@@ -1,0 +1,9 @@
+benchmark,runtime,rho,N_eligible,N_pairs,N_always_acc,N_always_rej,N_state_depends,N_indet,N_flips,R_state_flip_pct,N_flips_conclusive,R_state_flip_conclusive_pct
+B1,C1,rho1,9,956,0,0,9,0,360,37.6569,360,37.6569
+B1,C2,rho2,9,914,0,0,9,0,291,31.8381,291,31.8381
+B1,C3,rho3,9,893,0,0,9,0,316,35.3863,316,35.3863
+B1,C4,rho4,9,950,0,0,9,0,308,32.4211,308,32.4211
+B1,C5,rho5,9,841,0,0,9,0,348,41.3793,348,41.3793
+B1,C6,rho6,9,1126,0,0,9,0,426,37.833,412,36.5897
+B1,C7,rho7,9,856,0,0,9,0,362,42.2897,351,41.0047
+B1,C8,rho8,9,1217,0,0,9,0,454,37.3048,454,37.3048

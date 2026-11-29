@@ -1,0 +1,9 @@
+benchmark,runtime,n_states,runs_per_state_min,runs_per_state_max,n_cri_steps,n_policies,online_vs_median_rule_mismatch,online_vs_exact_ci_admission_mismatch,n_tests,n_tests_significant,n_pred_states_total,eligible,seconds
+B1,C1,128,30,30,2700,300,0,0,2868,0,133,"s1,s2,s3,s4,s5,s6,s7,s8,s9",190.2
+B1,C2,125,30,30,2700,300,0,2,2742,0,129,"s1,s2,s3,s4,s5,s6,s7,s8,s9",181.3
+B1,C3,124,30,30,2700,300,0,2,2679,0,127,"s1,s2,s3,s4,s5,s6,s7,s8,s9",177.2
+B1,C4,126,30,30,2700,300,0,4,2850,0,132,"s1,s2,s3,s4,s5,s6,s7,s8,s9",189.5
+B1,C5,122,30,30,2700,300,0,0,2523,0,124,"s1,s2,s3,s4,s5,s6,s7,s8,s9",153.5
+B1,C6,138,30,30,2700,300,0,5,3378,0,143,"s1,s2,s3,s4,s5,s6,s7,s8,s9",187.1
+B1,C7,122,30,30,2700,300,0,0,2568,0,125,"s1,s2,s3,s4,s5,s6,s7,s8,s9",154
+B1,C8,141,30,30,2700,300,0,5,3651,0,149,"s1,s2,s3,s4,s5,s6,s7,s8,s9",194.7
