@@ -4,7 +4,13 @@
 - B1 (Google online boutique)
 ```bash
 
-cd marginal_cost_state_dependency_tradeoff_points_analysis/B1
+# Complexity-ranked CRI order
+cd marginal_cost_state_dependency_tradeoff_points_analysis/B1/cri_ordering
+
+python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/steps.csv --out tables_out --benchmark B1
+
+# Random-based order
+cd marginal_cost_state_dependency_tradeoff_points_analysis/B1/random_ordering
 
 python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/steps.csv --out tables_out --benchmark B1
 
