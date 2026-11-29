@@ -16,6 +16,7 @@ python3 run_cri_policy_grid.py \
   --runs-per-state 1 --endpoint-replicates 1 \
   --out-dir ./cri_smoke_test
 
+
 Full grid (8 runtime conditions x 60 policies)
 ----------------------------------------------
 python3 run_cri_policy_grid.py \
@@ -28,6 +29,8 @@ request runs per unique candidate state. For example:
 python3 run_cri_policy_grid.py \
   --runs-per-state 30 --endpoint-replicates 30 \
   --out-dir ./cri_policy_grid_results_30rep
+
+python3 run_random_order_policy_grid.py --runs-per-state 30 --endpoint-replicates 30 --out-dir ./random_order_grid_results_30rep
 
 The latter is expensive: candidate-state measurements are cached once per
 runtime and reused across the 60 policies, but each policy's final endpoint is
