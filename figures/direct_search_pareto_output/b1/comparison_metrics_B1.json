@@ -1,0 +1,2773 @@
+{
+  "meta": {
+    "benchmark": "B1",
+    "original_json": "../../pareto_output/pareto_fronts.json",
+    "direct_json": "direct_nsga3_B1_architectures.json",
+    "tol_latency_pct": 1.0,
+    "tol_qa_pp": 0.1,
+    "hv_ref_offset": 0.1,
+    "overlap_definition": "same coverage and |dL diff| <= tol_latency and |dQA diff| <= tol_qa, one-to-one nearest-first matching",
+    "normalisation": "min-max over the union of both sets within each runtime",
+    "synthetic_inputs": false
+  },
+  "runtimes": {
+    "C1": {
+      "n_original": 6,
+      "n_direct": 27,
+      "N_overlap": 0,
+      "N_nondominated": 26,
+      "N_dominated": 1,
+      "N_new_nondominated": 26,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.037037037037037035,
+      "frac_direct_new_nondominated": 0.9629629629629629,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 1,
+      "ref_unmatched_nondominated": 5,
+      "union_front_size": 31,
+      "union_from_original": 5,
+      "union_from_direct_new": 26,
+      "union_share_direct_new": 0.8387096774193549,
+      "hv_original": 0.6549840633428113,
+      "hv_direct": 0.8503079494091283,
+      "hv_union": 0.9028155120971325,
+      "hv_gain_union_vs_original": 0.37837783027800015,
+      "hv_direct_over_original": 1.2982116619287676,
+      "alignment_direct_mean": 0.4152156749306534,
+      "alignment_direct_median": 0.36935173883744743,
+      "alignment_direct_max": 0.7814790043187204,
+      "alignment_original_to_direct_mean": 0.30714757771378837,
+      "original_by_strategy": {
+        "Orchestrator_only": {
+          "n": 1,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 1
+        },
+        "Non_orchestrator": {
+          "n": 1,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        },
+        "User_interacting": {
+          "n": 1,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        },
+        "Complexity_ranked_refactoring": {
+          "n": 3,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 4.0378323999999965,
+          "dQA": 0.02437,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7814790043187204
+        },
+        {
+          "state": "s3",
+          "services": [
+            "Ad"
+          ],
+          "coverage": 0.111111111,
+          "dL": 5.028407000000001,
+          "dQA": 0.0175762,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7748216906986769
+        },
+        {
+          "state": "s5",
+          "services": [
+            "Recommend"
+          ],
+          "coverage": 0.111111111,
+          "dL": 6.947510499999998,
+          "dQA": 0.0121816,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7622526177465351
+        },
+        {
+          "state": "s1+s2",
+          "services": [
+            "Currency",
+            "Catalog"
+          ],
+          "coverage": 0.222222222,
+          "dL": 9.14494801500001,
+          "dQA": 0.10672100000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6486836738083838
+        },
+        {
+          "state": "s1+s3",
+          "services": [
+            "Currency",
+            "Ad"
+          ],
+          "coverage": 0.222222222,
+          "dL": 9.196869528000008,
+          "dQA": 0.085439,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6479366608379025
+        },
+        {
+          "state": "s1+s7",
+          "services": [
+            "Currency",
+            "Email"
+          ],
+          "coverage": 0.222222222,
+          "dL": 10.03427173,
+          "dQA": 0.068165,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6417568272567128
+        },
+        {
+          "state": "s2+s3",
+          "services": [
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.222222222,
+          "dL": 10.261230804999988,
+          "dQA": 0.0584624,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6400479987760604
+        },
+        {
+          "state": "s5+s6",
+          "services": [
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.222222222,
+          "dL": 14.403395258000007,
+          "dQA": 0.05072900000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6120052884074874
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 14.419459249999989,
+          "dQA": 0.0949596,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5155748609503111
+        },
+        {
+          "state": "s1+s4+s6",
+          "services": [
+            "Currency",
+            "Cart",
+            "Shipping"
+          ],
+          "coverage": 0.333333333,
+          "dL": 17.252161747999995,
+          "dQA": 0.0941742,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.49433568001100125
+        },
+        {
+          "state": "s2+s5+s6",
+          "services": [
+            "Catalog",
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.333333333,
+          "dL": 19.39358232099999,
+          "dQA": 0.0927012,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.4790410785141933
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 20.796557540000006,
+          "dQA": 0.16335460000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3800157392246134
+        },
+        {
+          "state": "s1+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 21.955711354500007,
+          "dQA": 0.15535480000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3700838688769856
+        },
+        {
+          "state": "s1+s2+s3+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping"
+          ],
+          "coverage": 0.444444444,
+          "dL": 21.977548824000003,
+          "dQA": 0.1438774,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.36935173883744743
+        },
+        {
+          "state": "s1+s3+s5+s7",
+          "services": [
+            "Currency",
+            "Ad",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 22.81803709900001,
+          "dQA": 0.1407244,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3624219495890474
+        },
+        {
+          "state": "s3+s5+s6+s7",
+          "services": [
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 25.872029012500008,
+          "dQA": 0.13723960000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3386761272920555
+        },
+        {
+          "state": "s2+s5+s6+s7",
+          "services": [
+            "Catalog",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 26.448845499999997,
+          "dQA": 0.1346854,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.33430666365530676
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 27.537097640000006,
+          "dQA": 0.1918922,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.24890578628312018
+        },
+        {
+          "state": "s1+s2+s3+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 29.008902869999996,
+          "dQA": 0.1776644,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.23413949395472636
+        },
+        {
+          "state": "s1+s2+s3+s5+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.555555556,
+          "dL": 29.31344012800001,
+          "dQA": 0.1742198,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.23108229608274994
+        },
+        {
+          "state": "s1+s2+s4+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 30.060503536000006,
+          "dQA": 0.17263460000000003,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.22427378042741267
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 35.65768915500001,
+          "dQA": 0.25760099999999997,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.14419677116190704
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 35.7980105175,
+          "dQA": 0.23840039999999998,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.13892510869292818
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.666666667,
+          "dL": 36.147365199999996,
+          "dQA": 0.21224220000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.13049622929255958
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 43.36351359999999,
+          "dQA": 0.26498140000000003,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.15724191323155634
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 59.141472975000006,
+          "dQA": 0.8911276000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3084882112596595
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "coverage": 1.0,
+          "dL": 81.68930380799999,
+          "dQA": 2.8942026,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record0:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.24028216393958152
+        }
+      ],
+      "runtime": "C1",
+      "label": "$M_S,T_L,U_L$",
+      "runtime_config": {
+        "runtime": "C1",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 20
+      }
+    },
+    "C2": {
+      "n_original": 5,
+      "n_direct": 28,
+      "N_overlap": 0,
+      "N_nondominated": 26,
+      "N_dominated": 2,
+      "N_new_nondominated": 26,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.07142857142857142,
+      "frac_direct_new_nondominated": 0.9285714285714286,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 5,
+      "union_front_size": 31,
+      "union_from_original": 5,
+      "union_from_direct_new": 26,
+      "union_share_direct_new": 0.8387096774193549,
+      "hv_original": 0.601466483624493,
+      "hv_direct": 0.8391014337958745,
+      "hv_union": 0.898516967599301,
+      "hv_gain_union_vs_original": 0.4938770356491923,
+      "hv_direct_over_original": 1.3950925889325891,
+      "alignment_direct_mean": 0.5555364023833907,
+      "alignment_direct_median": 0.6257017060244418,
+      "alignment_direct_max": 0.9275560269276036,
+      "alignment_original_to_direct_mean": 0.215708748104844,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 5,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 4.584357700000008,
+          "dQA": 0.0605056,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.9275560269276036
+        },
+        {
+          "state": "s3",
+          "services": [
+            "Ad"
+          ],
+          "coverage": 0.111111111,
+          "dL": 5.673499699999995,
+          "dQA": 0.058602999999999995,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.9210977820147823
+        },
+        {
+          "state": "s2",
+          "services": [
+            "Catalog"
+          ],
+          "coverage": 0.111111111,
+          "dL": 5.720347249999991,
+          "dQA": 0.0425362,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.9207162594213119
+        },
+        {
+          "state": "s6",
+          "services": [
+            "Shipping"
+          ],
+          "coverage": 0.111111111,
+          "dL": 8.13825375999999,
+          "dQA": 0.040936600000000004,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.9067256817803001
+        },
+        {
+          "state": "s1+s3",
+          "services": [
+            "Currency",
+            "Ad"
+          ],
+          "coverage": 0.222222222,
+          "dL": 10.417204449225004,
+          "dQA": 0.0860132,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.792453013825096
+        },
+        {
+          "state": "s1+s7",
+          "services": [
+            "Currency",
+            "Email"
+          ],
+          "coverage": 0.222222222,
+          "dL": 11.563374964749995,
+          "dQA": 0.0598952,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7850896945705945
+        },
+        {
+          "state": "s1+s6",
+          "services": [
+            "Currency",
+            "Shipping"
+          ],
+          "coverage": 0.222222222,
+          "dL": 12.891007565974988,
+          "dQA": 0.059265200000000004,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7770267972648286
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 16.687318678100006,
+          "dQA": 0.1306656,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6563428967639999
+        },
+        {
+          "state": "s1+s3+s7",
+          "services": [
+            "Currency",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.333333333,
+          "dL": 17.711313834749998,
+          "dQA": 0.10887,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6492258367844441
+        },
+        {
+          "state": "s1+s2+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Email"
+          ],
+          "coverage": 0.333333333,
+          "dL": 17.886487170749987,
+          "dQA": 0.0979836,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6478908004189395
+        },
+        {
+          "state": "s2+s3+s7",
+          "services": [
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.333333333,
+          "dL": 18.905650988799994,
+          "dQA": 0.0963174,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6413672038370298
+        },
+        {
+          "state": "s1+s2+s5",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend"
+          ],
+          "coverage": 0.333333333,
+          "dL": 18.96590697759999,
+          "dQA": 0.0949578,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6409619932614868
+        },
+        {
+          "state": "s1+s3+s6",
+          "services": [
+            "Currency",
+            "Ad",
+            "Shipping"
+          ],
+          "coverage": 0.333333333,
+          "dL": 19.00465434159999,
+          "dQA": 0.09340079999999999,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6406897441616848
+        },
+        {
+          "state": "s2+s3+s5",
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend"
+          ],
+          "coverage": 0.333333333,
+          "dL": 20.260732136749994,
+          "dQA": 0.0933576,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6328376524645489
+        },
+        {
+          "state": "s4+s6+s7",
+          "services": [
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.333333333,
+          "dL": 22.611554918199992,
+          "dQA": 0.09262379999999999,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6185657595843346
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 23.7077370365,
+          "dQA": 0.1886152,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5182361570740123
+        },
+        {
+          "state": "s1+s2+s3+s4",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart"
+          ],
+          "coverage": 0.444444444,
+          "dL": 23.87641226299999,
+          "dQA": 0.1409818,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5152458924090627
+        },
+        {
+          "state": "s1+s3+s4+s5",
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend"
+          ],
+          "coverage": 0.444444444,
+          "dL": 26.404211909349982,
+          "dQA": 0.1332952,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.49795489912187446
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 31.272501494000004,
+          "dQA": 0.2164442,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3791851560803115
+        },
+        {
+          "state": "s1+s2+s3+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 32.735013078600005,
+          "dQA": 0.1864154,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.36659865908248546
+        },
+        {
+          "state": "s1+s2+s3+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 33.0838480917,
+          "dQA": 0.1815188,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3638008768605673
+        },
+        {
+          "state": "s1+s2+s4+s5+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.555555556,
+          "dL": 35.24927396240001,
+          "dQA": 0.1731878,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.34816084722259644
+        },
+        {
+          "state": "s2+s3+s5+s6+s7",
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 36.17794034399999,
+          "dQA": 0.1728614,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3418691066400322
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 40.63687536975,
+          "dQA": 0.2376738,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.23428681836821935
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 43.80448635500001,
+          "dQA": 0.21352379999999999,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.20747353406809982
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 49.90678883199999,
+          "dQA": 0.2974774,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.13455008732628657
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 68.5987198533,
+          "dQA": 0.8764522,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record1:Complexity_ranked_refactoring[30]"
+          ],
+          "alignment_distance": 0.3064520332796293
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "coverage": 1.0,
+          "dL": 92.20821160320001,
+          "dQA": 2.8809,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record1:Complexity_ranked_refactoring[9]",
+            "record1:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.18265805612077812
+        }
+      ],
+      "runtime": "C2",
+      "label": "$M_S,T_L,U_H$",
+      "runtime_config": {
+        "runtime": "C2",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 100
+      }
+    },
+    "C3": {
+      "n_original": 6,
+      "n_direct": 22,
+      "N_overlap": 0,
+      "N_nondominated": 20,
+      "N_dominated": 2,
+      "N_new_nondominated": 20,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.09090909090909091,
+      "frac_direct_new_nondominated": 0.9090909090909091,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 1,
+      "ref_unmatched_nondominated": 5,
+      "union_front_size": 25,
+      "union_from_original": 5,
+      "union_from_direct_new": 20,
+      "union_share_direct_new": 0.8,
+      "hv_original": 0.6785115530745273,
+      "hv_direct": 0.831736097009816,
+      "hv_union": 0.8963742415499372,
+      "hv_gain_union_vs_original": 0.32108913619556306,
+      "hv_direct_over_original": 1.2258245172701705,
+      "alignment_direct_mean": 0.4157525724549565,
+      "alignment_direct_median": 0.3554063838809338,
+      "alignment_direct_max": 0.7691495237209384,
+      "alignment_original_to_direct_mean": 0.3080746068921557,
+      "original_by_strategy": {
+        "Orchestrator_only": {
+          "n": 1,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 1
+        },
+        "Non_orchestrator": {
+          "n": 1,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        },
+        "User_interacting": {
+          "n": 1,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        },
+        "Complexity_ranked_refactoring": {
+          "n": 3,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 4.241771895999991,
+          "dQA": 0.10551519999999999,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7691495237209384
+        },
+        {
+          "state": "s3",
+          "services": [
+            "Ad"
+          ],
+          "coverage": 0.111111111,
+          "dL": 5.319302599999998,
+          "dQA": 0.06086380000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7620598670729672
+        },
+        {
+          "state": "s4",
+          "services": [
+            "Cart"
+          ],
+          "coverage": 0.111111111,
+          "dL": 6.431414532000002,
+          "dQA": 0.05863120000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7549966123535822
+        },
+        {
+          "state": "s1+s2",
+          "services": [
+            "Currency",
+            "Catalog"
+          ],
+          "coverage": 0.222222222,
+          "dL": 9.62867323151999,
+          "dQA": 0.1856054,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6333283132964098
+        },
+        {
+          "state": "s1+s7",
+          "services": [
+            "Currency",
+            "Email"
+          ],
+          "coverage": 0.222222222,
+          "dL": 10.811017613200002,
+          "dQA": 0.1599374,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.625132143729637
+        },
+        {
+          "state": "s2+s3",
+          "services": [
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.222222222,
+          "dL": 10.901170501900005,
+          "dQA": 0.15692840000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6245088213889427
+        },
+        {
+          "state": "s4+s7",
+          "services": [
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.222222222,
+          "dL": 12.748518990479996,
+          "dQA": 0.15149060000000003,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6123243818043729
+        },
+        {
+          "state": "s5+s7",
+          "services": [
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.222222222,
+          "dL": 14.137445855260001,
+          "dQA": 0.14690180000000003,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6034669626217037
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 15.148077999320009,
+          "dQA": 0.26469600000000004,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.4984876559673742
+        },
+        {
+          "state": "s1+s3+s4",
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart"
+          ],
+          "coverage": 0.333333333,
+          "dL": 16.3227986808,
+          "dQA": 0.2369766,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.4896354780965879
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 22.14086710880001,
+          "dQA": 0.344407,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.35588287262388235
+        },
+        {
+          "state": "s1+s2+s3+s4",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart"
+          ],
+          "coverage": 0.444444444,
+          "dL": 22.259348916200004,
+          "dQA": 0.343102,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3549298951379853
+        },
+        {
+          "state": "s1+s2+s3+s5",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend"
+          ],
+          "coverage": 0.444444444,
+          "dL": 23.156443133670003,
+          "dQA": 0.33731920000000004,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3478957013761656
+        },
+        {
+          "state": "s1+s2+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 23.16329603049001,
+          "dQA": 0.32336440000000005,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.34751566354060315
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 29.302941031520003,
+          "dQA": 0.4105538000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.21849646792561106
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 37.18561606485,
+          "dQA": 0.5325816,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.11503205072630696
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 38.766001719100004,
+          "dQA": 0.5158668000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.10158749019861583
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.666666667,
+          "dL": 39.27135378819999,
+          "dQA": 0.5133378000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.09795565416204376
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 39.717673604000005,
+          "dQA": 0.505023,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.09410639258685637
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 45.7091583712,
+          "dQA": 0.6383182000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.15086749405292138
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 63.91292294556001,
+          "dQA": 1.9165642000000003,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record2:Non_orchestrator"
+          ],
+          "alignment_distance": 0.30591999382131396
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "coverage": 1.0,
+          "dL": 86.06245681152002,
+          "dQA": 6.358503,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record2:Complexity_ranked_refactoring[55]"
+          ],
+          "alignment_distance": 0.2832771578042211
+        }
+      ],
+      "runtime": "C3",
+      "label": "$M_S,T_H,U_L$",
+      "runtime_config": {
+        "runtime": "C3",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 20
+      }
+    },
+    "C4": {
+      "n_original": 7,
+      "n_direct": 22,
+      "N_overlap": 0,
+      "N_nondominated": 20,
+      "N_dominated": 2,
+      "N_new_nondominated": 20,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.09090909090909091,
+      "frac_direct_new_nondominated": 0.9090909090909091,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 7,
+      "union_front_size": 27,
+      "union_from_original": 7,
+      "union_from_direct_new": 20,
+      "union_share_direct_new": 0.7407407407407407,
+      "hv_original": 0.5517251448538802,
+      "hv_direct": 0.8058138121429754,
+      "hv_union": 0.8671541494640393,
+      "hv_gain_union_vs_original": 0.5717140274505665,
+      "hv_direct_over_original": 1.460534868963401,
+      "alignment_direct_mean": 0.551181606573029,
+      "alignment_direct_median": 0.5243488932383757,
+      "alignment_direct_max": 0.955752887820834,
+      "alignment_original_to_direct_mean": 0.24708552525551947,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 7,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 4.809808299999996,
+          "dQA": 0.08635300000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.955752887820834
+        },
+        {
+          "state": "s7",
+          "services": [
+            "Email"
+          ],
+          "coverage": 0.111111111,
+          "dL": 7.217369626199988,
+          "dQA": 0.07183360000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.9399974177371201
+        },
+        {
+          "state": "s5",
+          "services": [
+            "Recommend"
+          ],
+          "coverage": 0.111111111,
+          "dL": 8.408578620400009,
+          "dQA": 0.06031180000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.9323608501829798
+        },
+        {
+          "state": "s1+s2",
+          "services": [
+            "Currency",
+            "Catalog"
+          ],
+          "coverage": 0.222222222,
+          "dL": 10.9709802357435,
+          "dQA": 0.1830584,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.8176721152166418
+        },
+        {
+          "state": "s1+s3",
+          "services": [
+            "Currency",
+            "Ad"
+          ],
+          "coverage": 0.222222222,
+          "dL": 11.091585086032495,
+          "dQA": 0.1578044,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.8167118779443555
+        },
+        {
+          "state": "s1+s7",
+          "services": [
+            "Currency",
+            "Email"
+          ],
+          "coverage": 0.222222222,
+          "dL": 12.408754773414987,
+          "dQA": 0.1497632,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.8076958373731152
+        },
+        {
+          "state": "s4+s6",
+          "services": [
+            "Cart",
+            "Shipping"
+          ],
+          "coverage": 0.222222222,
+          "dL": 16.13097587087349,
+          "dQA": 0.14624720000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7831185264582478
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 17.347464128077995,
+          "dQA": 0.2587236,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6794848645843898
+        },
+        {
+          "state": "s1+s2+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Email"
+          ],
+          "coverage": 0.333333333,
+          "dL": 18.665793920085004,
+          "dQA": 0.24341520000000003,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6699215469608144
+        },
+        {
+          "state": "s1+s2+s5",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend"
+          ],
+          "coverage": 0.333333333,
+          "dL": 20.36273381439999,
+          "dQA": 0.23725500000000002,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.657982312511586
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 25.43854040914999,
+          "dQA": 0.3278572,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5306253086057916
+        },
+        {
+          "state": "s1+s2+s3+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping"
+          ],
+          "coverage": 0.444444444,
+          "dL": 27.135310046344507,
+          "dQA": 0.32727760000000006,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5180724778709598
+        },
+        {
+          "state": "s1+s3+s4+s6",
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping"
+          ],
+          "coverage": 0.444444444,
+          "dL": 27.675598447551984,
+          "dQA": 0.32313820000000004,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5140830287459419
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 33.89360645028798,
+          "dQA": 0.42902060000000014,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3825151072099796
+        },
+        {
+          "state": "s1+s2+s3+s4+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping"
+          ],
+          "coverage": 0.555555556,
+          "dL": 34.522065357371986,
+          "dQA": 0.4176290000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.37728272217744063
+        },
+        {
+          "state": "s1+s2+s3+s5+s6",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping"
+          ],
+          "coverage": 0.555555556,
+          "dL": 36.233082774447986,
+          "dQA": 0.41394260000000005,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.3640779719299277
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 42.6956604921825,
+          "dQA": 0.5385756,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.24078236971530606
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 43.01447706649499,
+          "dQA": 0.5376354,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.23808714352893182
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 46.0695194857625,
+          "dQA": 0.5161344,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.21253735507843038
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 52.70260716532,
+          "dQA": 0.5959072000000001,
+          "dF": 0.0,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.12376823056918314
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 72.84072662567999,
+          "dQA": 1.9108534,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record3:Complexity_ranked_refactoring[23]"
+          ],
+          "alignment_distance": 0.3114857461780235
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "coverage": 1.0,
+          "dL": 98.39494101427202,
+          "dQA": 6.339105,
+          "dF": 0.0,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record3:Complexity_ranked_refactoring[9]",
+            "record3:Complexity_ranked_refactoring[10]",
+            "record3:Complexity_ranked_refactoring[11]",
+            "record3:Complexity_ranked_refactoring[34]",
+            "record3:Complexity_ranked_refactoring[41]"
+          ],
+          "alignment_distance": 0.251979646206637
+        }
+      ],
+      "runtime": "C4",
+      "label": "$M_S,T_H,U_H$",
+      "runtime_config": {
+        "runtime": "C4",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 100
+      }
+    },
+    "C5": {
+      "n_original": 4,
+      "n_direct": 9,
+      "N_overlap": 0,
+      "N_nondominated": 5,
+      "N_dominated": 4,
+      "N_new_nondominated": 5,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.4444444444444444,
+      "frac_direct_new_nondominated": 0.5555555555555556,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 4,
+      "union_front_size": 9,
+      "union_from_original": 4,
+      "union_from_direct_new": 5,
+      "union_share_direct_new": 0.5555555555555556,
+      "hv_original": 0.8437903102810302,
+      "hv_direct": 0.8643918386505803,
+      "hv_union": 0.9795321796394098,
+      "hv_gain_union_vs_original": 0.16087156690999418,
+      "hv_direct_over_original": 1.0244154597635622,
+      "alignment_direct_mean": 0.33183531174913483,
+      "alignment_direct_median": 0.2855040380379589,
+      "alignment_direct_max": 0.7203682571752411,
+      "alignment_original_to_direct_mean": 0.12591306954973447,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 4,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 6.879572239999998,
+          "dQA": 0.0,
+          "dF": 0.027136,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7203682571752411
+        },
+        {
+          "state": "s1+s2",
+          "services": [
+            "Currency",
+            "Catalog"
+          ],
+          "coverage": 0.222222222,
+          "dL": 15.330800047500004,
+          "dQA": 0.0,
+          "dF": 0.0347936,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5792268903087113
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 24.18440681859999,
+          "dQA": 0.0,
+          "dF": 0.058995599999999995,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.43654688692390164
+        },
+        {
+          "state": "s1+s2+s3+s4",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart"
+          ],
+          "coverage": 0.444444444,
+          "dL": 35.181482676999984,
+          "dQA": 0.0,
+          "dF": 0.04313320000000001,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.2855040380379589
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 46.873898624800006,
+          "dQA": 0.0,
+          "dF": 0.09865280000000001,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.13349773576559443
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 59.639823606,
+          "dQA": 0.0,
+          "dF": 0.08076399999999997,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record4:Complexity_ranked_refactoring[47]"
+          ],
+          "alignment_distance": 0.05250580324923071
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 73.73360502800001,
+          "dQA": 0.0,
+          "dF": 0.1184836,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record4:Complexity_ranked_refactoring[19]",
+            "record4:Complexity_ranked_refactoring[28]"
+          ],
+          "alignment_distance": 0.10193486407113073
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 100.69141485780003,
+          "dQA": 0.0,
+          "dF": 0.19353679999999998,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record4:Complexity_ranked_refactoring[26]",
+            "record4:Complexity_ranked_refactoring[28]"
+          ],
+          "alignment_distance": 0.2227839937613277
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "coverage": 1.0,
+          "dL": 135.3427600896,
+          "dQA": 0.0,
+          "dF": 0.2761576,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record4:Complexity_ranked_refactoring[26]"
+          ],
+          "alignment_distance": 0.45414933644911704
+        }
+      ],
+      "runtime": "C5",
+      "label": "$M_L,T_L,U_L$",
+      "runtime_config": {
+        "runtime": "C5",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 20
+      }
+    },
+    "C6": {
+      "n_original": 4,
+      "n_direct": 8,
+      "N_overlap": 0,
+      "N_nondominated": 5,
+      "N_dominated": 3,
+      "N_new_nondominated": 5,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.375,
+      "frac_direct_new_nondominated": 0.625,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 4,
+      "union_front_size": 9,
+      "union_from_original": 4,
+      "union_from_direct_new": 5,
+      "union_share_direct_new": 0.5555555555555556,
+      "hv_original": 0.7597967695252772,
+      "hv_direct": 0.7305103256171507,
+      "hv_union": 0.905810608158586,
+      "hv_gain_union_vs_original": 0.1921748610809949,
+      "hv_direct_over_original": 0.9614548980954147,
+      "alignment_direct_mean": 0.3690114761515283,
+      "alignment_direct_median": 0.35277406976377734,
+      "alignment_direct_max": 0.7587145088190431,
+      "alignment_original_to_direct_mean": 0.18126950711761453,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 4,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 7.88268512000001,
+          "dQA": 0.0,
+          "dF": 0.13482159999999999,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7587145088190431
+        },
+        {
+          "state": "s1+s2",
+          "services": [
+            "Currency",
+            "Catalog"
+          ],
+          "coverage": 0.222222222,
+          "dL": 17.688947323634995,
+          "dQA": 0.0,
+          "dF": 0.24198240000000001,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6050934993887871
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 27.967378249510013,
+          "dQA": 0.0,
+          "dF": 0.39927239999999997,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.44911156789317314
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 41.305011558249994,
+          "dQA": 0.0,
+          "dF": 0.512054,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.2797804120792397
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 54.62138540326001,
+          "dQA": 0.0,
+          "dF": 0.6614308000000001,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.12507295795167953
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 68.61147185887499,
+          "dQA": 0.0,
+          "dF": 0.8360847999999999,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record5:Complexity_ranked_refactoring[22]",
+            "record5:Complexity_ranked_refactoring[46]"
+          ],
+          "alignment_distance": 0.12320274356077066
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 85.9232879486,
+          "dQA": 0.0,
+          "dF": 0.9909763999999998,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record5:Complexity_ranked_refactoring[22]",
+            "record5:Complexity_ranked_refactoring[37]",
+            "record5:Complexity_ranked_refactoring[56]"
+          ],
+          "alignment_distance": 0.1853483920712182
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 117.63111110867999,
+          "dQA": 0.0,
+          "dF": 1.5733568,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record5:Complexity_ranked_refactoring[37]",
+            "record5:Complexity_ranked_refactoring[56]"
+          ],
+          "alignment_distance": 0.4257677274483149
+        }
+      ],
+      "runtime": "C6",
+      "label": "$M_L,T_L,U_H$",
+      "runtime_config": {
+        "runtime": "C6",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 100
+      }
+    },
+    "C7": {
+      "n_original": 3,
+      "n_direct": 9,
+      "N_overlap": 0,
+      "N_nondominated": 4,
+      "N_dominated": 5,
+      "N_new_nondominated": 4,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.5555555555555556,
+      "frac_direct_new_nondominated": 0.4444444444444444,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 3,
+      "union_front_size": 7,
+      "union_from_original": 3,
+      "union_from_direct_new": 4,
+      "union_share_direct_new": 0.5714285714285714,
+      "hv_original": 0.9010102327481518,
+      "hv_direct": 0.8617659655555568,
+      "hv_union": 0.9984478020668638,
+      "hv_gain_union_vs_original": 0.10814257793889834,
+      "hv_direct_over_original": 0.9564441492824151,
+      "alignment_direct_mean": 0.33887982043013376,
+      "alignment_direct_median": 0.26047869246762334,
+      "alignment_direct_max": 0.6929492205351506,
+      "alignment_original_to_direct_mean": 0.16526046666055724,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 3,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 7.180269382399995,
+          "dQA": 0.0,
+          "dF": 0.003874399999999998,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.6929492205351506
+        },
+        {
+          "state": "s1+s2",
+          "services": [
+            "Currency",
+            "Catalog"
+          ],
+          "coverage": 0.222222222,
+          "dL": 16.241571306072,
+          "dQA": 0.0,
+          "dF": 0.0474968,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5515867590904847
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 25.76529668532399,
+          "dQA": 0.0,
+          "dF": 0.0414924,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.4089666171115038
+        },
+        {
+          "state": "s1+s2+s3+s4",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart"
+          ],
+          "coverage": 0.444444444,
+          "dL": 38.0638585459,
+          "dQA": 0.0,
+          "dF": 0.07714520000000001,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.26047869246762334
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 50.34790489643201,
+          "dQA": 0.0,
+          "dF": 0.0874064,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record6:Complexity_ranked_refactoring[55]"
+          ],
+          "alignment_distance": 0.12612403752049567
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 63.88901358609,
+          "dQA": 0.0,
+          "dF": 0.11651359999999998,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record6:Complexity_ranked_refactoring[20]",
+            "record6:Complexity_ranked_refactoring[55]"
+          ],
+          "alignment_distance": 0.11594353772919458
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 78.91742900743999,
+          "dQA": 0.0,
+          "dF": 0.12976839999999998,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record6:Complexity_ranked_refactoring[20]",
+            "record6:Complexity_ranked_refactoring[39]"
+          ],
+          "alignment_distance": 0.1416430042669875
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 106.556547439134,
+          "dQA": 0.0,
+          "dF": 0.17799639999999997,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record6:Complexity_ranked_refactoring[39]"
+          ],
+          "alignment_distance": 0.2561920125707473
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "coverage": 1.0,
+          "dL": 143.762467613184,
+          "dQA": 0.0,
+          "dF": 0.3004208,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record6:Complexity_ranked_refactoring[39]"
+          ],
+          "alignment_distance": 0.49603450257901616
+        }
+      ],
+      "runtime": "C7",
+      "label": "$M_L,T_H,U_L$",
+      "runtime_config": {
+        "runtime": "C7",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 20
+      }
+    },
+    "C8": {
+      "n_original": 4,
+      "n_direct": 8,
+      "N_overlap": 0,
+      "N_nondominated": 4,
+      "N_dominated": 4,
+      "N_new_nondominated": 4,
+      "frac_direct_overlap": 0.0,
+      "frac_direct_dominated": 0.5,
+      "frac_direct_new_nondominated": 0.5,
+      "ref_matched": 0,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 4,
+      "union_front_size": 8,
+      "union_from_original": 4,
+      "union_from_direct_new": 4,
+      "union_share_direct_new": 0.5,
+      "hv_original": 0.8234769133589399,
+      "hv_direct": 0.7330443767233032,
+      "hv_union": 0.9433951733015489,
+      "hv_gain_union_vs_original": 0.14562431319836963,
+      "hv_direct_over_original": 0.8901820619757695,
+      "alignment_direct_mean": 0.3740446541155373,
+      "alignment_direct_median": 0.3430248373381073,
+      "alignment_direct_max": 0.7315105917217561,
+      "alignment_original_to_direct_mean": 0.2107221171704187,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 4,
+          "matched_by_direct": 0,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1",
+          "services": [
+            "Currency"
+          ],
+          "coverage": 0.111111111,
+          "dL": 8.298129955159993,
+          "dQA": 0.0,
+          "dF": 0.12067560000000001,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.7315105917217561
+        },
+        {
+          "state": "s1+s3",
+          "services": [
+            "Currency",
+            "Ad"
+          ],
+          "coverage": 0.222222222,
+          "dL": 18.719287427030395,
+          "dQA": 0.0,
+          "dF": 0.2642104,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.5783088374328234
+        },
+        {
+          "state": "s1+s2+s3",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad"
+          ],
+          "coverage": 0.333333333,
+          "dL": 29.744553368929004,
+          "dQA": 0.0,
+          "dF": 0.3824204,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.4230752651473895
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Email"
+          ],
+          "coverage": 0.444444444,
+          "dL": 43.049631388158986,
+          "dQA": 0.0,
+          "dF": 0.5099492,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.262974409528825
+        },
+        {
+          "state": "s1+s2+s3+s4+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email"
+          ],
+          "coverage": 0.555555556,
+          "dL": 56.73860906251722,
+          "dQA": 0.0,
+          "dF": 0.6645132,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record7:Complexity_ranked_refactoring[35]"
+          ],
+          "alignment_distance": 0.13008393907327678
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "coverage": 0.666666667,
+          "dL": 72.55386383032425,
+          "dQA": 0.0,
+          "dF": 0.8244244,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record7:Complexity_ranked_refactoring[18]",
+            "record7:Complexity_ranked_refactoring[35]",
+            "record7:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.17187002984203043
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "coverage": 0.777777778,
+          "dL": 90.76141319429598,
+          "dQA": 0.0,
+          "dF": 1.0004191999999998,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record7:Complexity_ranked_refactoring[18]",
+            "record7:Complexity_ranked_refactoring[34]",
+            "record7:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.24454775060405035
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "coverage": 0.888888889,
+          "dL": 124.70789685877381,
+          "dQA": 0.0,
+          "dF": 1.545812,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record7:Complexity_ranked_refactoring[34]",
+            "record7:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.4499864095741465
+        }
+      ],
+      "runtime": "C8",
+      "label": "$M_L,T_H,U_H$",
+      "runtime_config": {
+        "runtime": "C8",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 100
+      }
+    }
+  },
+  "total": {
+    "runtime": "TOTAL",
+    "label": "sum (counts) / mean (HV, distances)",
+    "n_original": 39,
+    "n_direct": 133,
+    "N_overlap": 0,
+    "N_nondominated": 110,
+    "N_dominated": 23,
+    "N_new_nondominated": 110,
+    "ref_matched": 0,
+    "ref_dominated_by_direct": 2,
+    "ref_unmatched_nondominated": 37,
+    "union_front_size": 147,
+    "union_from_original": 37,
+    "union_from_direct_new": 110,
+    "hv_original": 0.7268451838511388,
+    "hv_direct": 0.8145839748630481,
+    "hv_union": 0.9240058292346023,
+    "hv_gain_union_vs_original": 0.2964839185876974,
+    "hv_direct_over_original": 1.1515200257765112,
+    "alignment_direct_mean": 0.41893218984854547,
+    "alignment_direct_median": 0.3895737949485832,
+    "alignment_direct_max": 0.7921850026299109,
+    "alignment_original_to_direct_mean": 0.22014770230807906,
+    "frac_direct_overlap": 0.0,
+    "frac_direct_dominated": 0.17293233082706766,
+    "frac_direct_new_nondominated": 0.8270676691729323,
+    "union_share_direct_new": 0.7482993197278912
+  }
+}
