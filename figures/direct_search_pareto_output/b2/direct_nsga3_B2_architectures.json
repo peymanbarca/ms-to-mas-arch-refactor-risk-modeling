@@ -1,0 +1,6637 @@
+{
+  "meta": {
+    "benchmark": "B2 (RetailBen)",
+    "algorithm": "NSGA-III",
+    "pymoo_version": "0.6.2",
+    "objectives": [
+      "dL_p95 (%) [min]",
+      "dQA (pp) [min]",
+      "agentification coverage C_Ag [max]"
+    ],
+    "constraint": {
+      "dF_pp": 2.0,
+      "operator": "<"
+    },
+    "n_services": 10,
+    "search_space_size": 1023,
+    "services": [
+      {
+        "id": "s1",
+        "name": "Notification"
+      },
+      {
+        "id": "s2",
+        "name": "Pricing"
+      },
+      {
+        "id": "s3",
+        "name": "Payment"
+      },
+      {
+        "id": "s4",
+        "name": "Cart"
+      },
+      {
+        "id": "s5",
+        "name": "Subscription"
+      },
+      {
+        "id": "s6",
+        "name": "Inventory"
+      },
+      {
+        "id": "s7",
+        "name": "Catalog"
+      },
+      {
+        "id": "s8",
+        "name": "Procurement"
+      },
+      {
+        "id": "s9",
+        "name": "Shipment"
+      },
+      {
+        "id": "s10",
+        "name": "Order"
+      }
+    ],
+    "runs_per_architecture": 1,
+    "rate_scale": "fraction",
+    "requests_per_experiment_assumed": 5000,
+    "generated_unix": 1796075254.3430495
+  },
+  "runtimes": {
+    "C1": {
+      "runtime": {
+        "runtime": "C1",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 403,
+        "fraction_of_space_evaluated": 0.3939393939393939,
+        "n_feasible": 383,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 8
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s5",
+          "service_ids": [
+            "s1",
+            "s5"
+          ],
+          "services": [
+            "Notification",
+            "Subscription"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 31.455763657630385,
+          "dQA": 0.0,
+          "dF": 0.009714982944994871,
+          "p95_latency": 0.11173739910898584,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 9.714982944994871e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s6+s10",
+          "service_ids": [
+            "s6",
+            "s10"
+          ],
+          "services": [
+            "Inventory",
+            "Order"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 37.68678860132026,
+          "dQA": 8.625532429849846,
+          "dF": 0.004525475217735058,
+          "p95_latency": 0.11703377031112223,
+          "qa_inconsistency_rate": 0.08625532429849846,
+          "failure_rate": 4.5254752177350574e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s4+s5+s7",
+          "service_ids": [
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 25.16264238799169,
+          "dQA": 0.0,
+          "dF": 0.029292051286793415,
+          "p95_latency": 0.10638824602979294,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00029292051286793416,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 28.938073986363968,
+          "dQA": 0.0,
+          "dF": 0.003259632900039424,
+          "p95_latency": 0.10959736288840938,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 3.259632900039424e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s5+s9",
+          "service_ids": [
+            "s2",
+            "s5",
+            "s9"
+          ],
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Shipment"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 41.474461397526994,
+          "dQA": 0.11435905366377629,
+          "dF": 0.024114690193801015,
+          "p95_latency": 0.12025329218789796,
+          "qa_inconsistency_rate": 0.0011435905366377628,
+          "failure_rate": 0.00024114690193801014,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s6+s10",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Order"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 45.79202656468624,
+          "dQA": 7.71952840322688,
+          "dF": 0.016456001261066347,
+          "p95_latency": 0.12392322257998331,
+          "qa_inconsistency_rate": 0.0771952840322688,
+          "failure_rate": 0.00016456001261066347,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s2+s6+s7+s9",
+          "service_ids": [
+            "s2",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 29.164901978059063,
+          "dQA": 0.0,
+          "dF": 0.0034799354864824086,
+          "p95_latency": 0.10979016668135021,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 3.479935486482409e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s6+s7+s9+s10",
+          "service_ids": [
+            "s6",
+            "s7",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 41.607040886057014,
+          "dQA": 7.904291376224775,
+          "dF": 0.030446143991365218,
+          "p95_latency": 0.12036598475314848,
+          "qa_inconsistency_rate": 0.07904291376224774,
+          "failure_rate": 0.0003044614399136522,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 25.35,
+          "dQA": 0.0,
+          "dF": 0.002812174383148866,
+          "p95_latency": 0.10654750000000002,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 2.8121743831488663e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 28.053494051363224,
+          "dQA": 0.4378686480996021,
+          "dF": 0.03252342627467894,
+          "p95_latency": 0.10884546994365873,
+          "qa_inconsistency_rate": 0.0043786864809960205,
+          "failure_rate": 0.0003252342627467894,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 31.35145768846958,
+          "dQA": 0.35804571734510054,
+          "dF": 0.00523915676809642,
+          "p95_latency": 0.11164873903519916,
+          "qa_inconsistency_rate": 0.0035804571734510053,
+          "failure_rate": 5.23915676809642e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 34.60757204793046,
+          "dQA": 0.0,
+          "dF": 0.006803476000789879,
+          "p95_latency": 0.1144164362407409,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 6.803476000789878e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 35.149431557117595,
+          "dQA": 0.34223158789505304,
+          "dF": 0.031838939185688545,
+          "p95_latency": 0.11487701682354998,
+          "qa_inconsistency_rate": 0.0034223158789505304,
+          "failure_rate": 0.00031838939185688546,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 38.51892512521065,
+          "dQA": 0.0,
+          "dF": 0.06201390935040285,
+          "p95_latency": 0.11774108635642906,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0006201390935040285,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 40.036180695136466,
+          "dQA": 0.0,
+          "dF": 0.00928514708622342,
+          "p95_latency": 0.119030753590866,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 9.28514708622342e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s2+s4+s5+s6+s9",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 40.69291070274798,
+          "dQA": 0.02136012437184414,
+          "dF": 0.01674292234552609,
+          "p95_latency": 0.11958897409733579,
+          "qa_inconsistency_rate": 0.0002136012437184414,
+          "failure_rate": 0.0001674292234552609,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 25.240453052243303,
+          "dQA": 0.0,
+          "dF": 0.05646899001650303,
+          "p95_latency": 0.10645438509440681,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005646899001650304,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 34.93138067042739,
+          "dQA": 0.0,
+          "dF": 0.08529380482113051,
+          "p95_latency": 0.11469167356986328,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008529380482113051,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 40.44087884809715,
+          "dQA": 0.14534647236046266,
+          "dF": 0.051939265375574875,
+          "p95_latency": 0.11937474702088259,
+          "qa_inconsistency_rate": 0.0014534647236046265,
+          "failure_rate": 0.0005193926537557488,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 53.08019249303392,
+          "dQA": 0.0,
+          "dF": 0.04165144983833191,
+          "p95_latency": 0.13011816361907885,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0004165144983833191,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 66.92138798007176,
+          "dQA": 0.16220530087397933,
+          "dF": 0.10250678608725661,
+          "p95_latency": 0.141883179783061,
+          "qa_inconsistency_rate": 0.0016220530087397932,
+          "failure_rate": 0.001025067860872566,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 67.34339571230788,
+          "dQA": 0.4144872138885743,
+          "dF": 0.004891181464864409,
+          "p95_latency": 0.1422418863554617,
+          "qa_inconsistency_rate": 0.004144872138885743,
+          "failure_rate": 4.891181464864409e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 70.51906609623205,
+          "dQA": 0.16040422240977778,
+          "dF": 0.10301621508584154,
+          "p95_latency": 0.14494120618179723,
+          "qa_inconsistency_rate": 0.0016040422240977778,
+          "failure_rate": 0.0010301621508584154,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 77.49408587762878,
+          "dQA": 0.32316511903920764,
+          "dF": 0.034753114359801156,
+          "p95_latency": 0.15086997299598448,
+          "qa_inconsistency_rate": 0.0032316511903920766,
+          "failure_rate": 0.00034753114359801156,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 82.76447543749667,
+          "dQA": 0.061962002576133754,
+          "dF": 0.017310610002892506,
+          "p95_latency": 0.1553498041218722,
+          "qa_inconsistency_rate": 0.0006196200257613375,
+          "failure_rate": 0.00017310610002892505,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 101.58997796414975,
+          "dQA": 0.04735681584210244,
+          "dF": 0.014135068569404203,
+          "p95_latency": 0.1713514812695273,
+          "qa_inconsistency_rate": 0.0004735681584210244,
+          "failure_rate": 0.00014135068569404204,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 80.27321248311343,
+          "dQA": 6.285856896721716,
+          "dF": 0.04164504625376114,
+          "p95_latency": 0.15323223061064642,
+          "qa_inconsistency_rate": 0.06285856896721716,
+          "failure_rate": 0.0004164504625376114,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 101.84485797044594,
+          "dQA": 0.0,
+          "dF": 0.11017705848120424,
+          "p95_latency": 0.17156812927487905,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0011017705848120423,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C2": {
+      "runtime": {
+        "runtime": "C2",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 465,
+        "fraction_of_space_evaluated": 0.45454545454545453,
+        "n_feasible": 442,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 5
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s10",
+          "service_ids": [
+            "s1",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Order"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 41.076001637718996,
+          "dQA": 5.781672746201896,
+          "dF": 0.0030916713733077405,
+          "p95_latency": 0.4373356050769289,
+          "qa_inconsistency_rate": 0.05781672746201896,
+          "failure_rate": 0.0005309167137330774,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s2+s7",
+          "service_ids": [
+            "s2",
+            "s7"
+          ],
+          "services": [
+            "Pricing",
+            "Catalog"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 41.94836648310172,
+          "dQA": 0.0,
+          "dF": 0.017136131742353768,
+          "p95_latency": 0.4400399360976153,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0006713613174235376,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s6+s9",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Shipment"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 36.851671856186414,
+          "dQA": 0.0,
+          "dF": 0.008454196205421458,
+          "p95_latency": 0.42424018275417785,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005845419620542146,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s4+s6+s10",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s6",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Order"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 41.36568866774727,
+          "dQA": 6.191186687239033,
+          "dF": 0.005845834559684002,
+          "p95_latency": 0.43823363487001654,
+          "qa_inconsistency_rate": 0.06191186687239033,
+          "failure_rate": 0.0005584583455968401,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 50.57821397072179,
+          "dQA": 0.12892584189296866,
+          "dF": 0.042726645944769215,
+          "p95_latency": 0.4667924633092375,
+          "qa_inconsistency_rate": 0.0012892584189296867,
+          "failure_rate": 0.0009272664594476922,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 37.24214329004052,
+          "dQA": 0.0,
+          "dF": 0.042327621985004,
+          "p95_latency": 0.4254506441991256,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00092327621985004,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 39.98159534962453,
+          "dQA": 0.23720248105090821,
+          "dF": 0.04642571948801654,
+          "p95_latency": 0.43394294558383606,
+          "qa_inconsistency_rate": 0.002372024810509082,
+          "failure_rate": 0.0009642571948801654,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 41.53816376046945,
+          "dQA": 0.0,
+          "dF": 0.037231087133511885,
+          "p95_latency": 0.43876830765745534,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008723108713351189,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s6+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 45.29915720369884,
+          "dQA": 0.0,
+          "dF": 0.039879018493513926,
+          "p95_latency": 0.45042738733146637,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008987901849351393,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 49.64351171874327,
+          "dQA": 0.0,
+          "dF": 0.05829215812356052,
+          "p95_latency": 0.4638948863281041,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0010829215812356054,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 33.440013020401565,
+          "dQA": 0.0,
+          "dF": 0.041904167925570654,
+          "p95_latency": 0.41366404036324483,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0009190416792557066,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 40.70921656037035,
+          "dQA": 0.0,
+          "dF": 0.08310972452749753,
+          "p95_latency": 0.43619857133714807,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0013310972452749753,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 41.51795939930168,
+          "dQA": 0.3086483027025529,
+          "dF": 0.032542412035010966,
+          "p95_latency": 0.4387056741378352,
+          "qa_inconsistency_rate": 0.003086483027025529,
+          "failure_rate": 0.0008254241203501096,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 44.75111073254931,
+          "dQA": 0.24304260445192594,
+          "dF": 0.022358392637179435,
+          "p95_latency": 0.4487284432709029,
+          "qa_inconsistency_rate": 0.0024304260445192592,
+          "failure_rate": 0.0007235839263717944,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 48.74622613230625,
+          "dQA": 0.0,
+          "dF": 0.016179007462482888,
+          "p95_latency": 0.4611133010101494,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0006617900746248289,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 53.41533174531829,
+          "dQA": 6.78083980577741,
+          "dF": 0.07018466675258192,
+          "p95_latency": 0.47558752841048674,
+          "qa_inconsistency_rate": 0.06780839805777411,
+          "failure_rate": 0.0012018466675258192,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 54.495588672785324,
+          "dQA": 6.3205533358705575,
+          "dF": 0.007366950971619286,
+          "p95_latency": 0.4789363248856345,
+          "qa_inconsistency_rate": 0.06320553335870557,
+          "failure_rate": 0.0005736695097161928,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 61.43481532521639,
+          "dQA": 0.2211874553141628,
+          "dF": 0.031526157447290655,
+          "p95_latency": 0.5004479275081708,
+          "qa_inconsistency_rate": 0.002211874553141628,
+          "failure_rate": 0.0008152615744729066,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 68.71579308682254,
+          "dQA": 5.592785167430889,
+          "dF": 0.05198721775330183,
+          "p95_latency": 0.5230189585691499,
+          "qa_inconsistency_rate": 0.05592785167430889,
+          "failure_rate": 0.0010198721775330185,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 68.87706540168017,
+          "dQA": 5.525307304968856,
+          "dF": 0.03606494744562919,
+          "p95_latency": 0.5235189027452085,
+          "qa_inconsistency_rate": 0.05525307304968856,
+          "failure_rate": 0.000860649474456292,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 67.67993684955492,
+          "dQA": 6.305788425305805,
+          "dF": 0.05386010285133519,
+          "p95_latency": 0.5198078042336203,
+          "qa_inconsistency_rate": 0.06305788425305806,
+          "failure_rate": 0.001038601028513352,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 67.88463392293949,
+          "dQA": 0.28225561262355,
+          "dF": 0.07307508228436843,
+          "p95_latency": 0.5204423651611124,
+          "qa_inconsistency_rate": 0.0028225561262355,
+          "failure_rate": 0.0012307508228436843,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 80.42792007896885,
+          "dQA": 6.535291931723941,
+          "dF": 0.008784104095160164,
+          "p95_latency": 0.5593265522448034,
+          "qa_inconsistency_rate": 0.06535291931723941,
+          "failure_rate": 0.0005878410409516017,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 91.97853384783623,
+          "dQA": 0.15832579130349486,
+          "dF": 0.061431939677705896,
+          "p95_latency": 0.5951334549282923,
+          "qa_inconsistency_rate": 0.0015832579130349487,
+          "failure_rate": 0.001114319396777059,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 66.86846794432577,
+          "dQA": 0.4672469633458836,
+          "dF": 0.022269883991882386,
+          "p95_latency": 0.5172922506274099,
+          "qa_inconsistency_rate": 0.004672469633458836,
+          "failure_rate": 0.0007226988399188239,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 73.71617992423987,
+          "dQA": 5.528517184706287,
+          "dF": 0.04617753383158081,
+          "p95_latency": 0.5385201577651436,
+          "qa_inconsistency_rate": 0.055285171847062865,
+          "failure_rate": 0.0009617753383158081,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 78.18891229780903,
+          "dQA": 5.801627550642628,
+          "dF": 0.12599147864438606,
+          "p95_latency": 0.552385628123208,
+          "qa_inconsistency_rate": 0.05801627550642628,
+          "failure_rate": 0.0017599147864438606,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 85.20615543902954,
+          "dQA": 5.705286640761473,
+          "dF": 0.056929277854360485,
+          "p95_latency": 0.5741390818609916,
+          "qa_inconsistency_rate": 0.057052866407614734,
+          "failure_rate": 0.001069292778543605,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        }
+      ]
+    },
+    "C3": {
+      "runtime": {
+        "runtime": "C3",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 430,
+        "fraction_of_space_evaluated": 0.4203323558162268,
+        "n_feasible": 408,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 9
+      },
+      "pareto_set": [
+        {
+          "state": "s4+s5+s7",
+          "service_ids": [
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 26.173862597536598,
+          "dQA": 0.0,
+          "dF": 0.003492921698135799,
+          "p95_latency": 0.10724778320790612,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 3.492921698135799e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s6+s9",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Shipment"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 35.43892512208302,
+          "dQA": 0.0,
+          "dF": 0.025113408869401863,
+          "p95_latency": 0.11512308635377058,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0002511340886940186,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s4+s6+s7",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 34.755922319555246,
+          "dQA": 0.41543756266043613,
+          "dF": 0.047345650289421295,
+          "p95_latency": 0.11454253397162197,
+          "qa_inconsistency_rate": 0.004154375626604361,
+          "failure_rate": 0.00047345650289421295,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 41.63596497620818,
+          "dQA": 0.12811400644985485,
+          "dF": 0.04910120054203906,
+          "p95_latency": 0.12039057022977696,
+          "qa_inconsistency_rate": 0.0012811400644985485,
+          "failure_rate": 0.0004910120054203906,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s4+s5+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 41.80798643184286,
+          "dQA": 0.1940067757805885,
+          "dF": 0.020407341731471733,
+          "p95_latency": 0.12053678846706645,
+          "qa_inconsistency_rate": 0.001940067757805885,
+          "failure_rate": 0.00020407341731471732,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 29.9,
+          "dQA": 0.0,
+          "dF": 0.026263379078937624,
+          "p95_latency": 0.110415,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0002626337907893762,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s4+s5+s9+s10",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 37.18602908426338,
+          "dQA": 9.108136965769106,
+          "dF": 0.03725060964742407,
+          "p95_latency": 0.11660812472162388,
+          "qa_inconsistency_rate": 0.09108136965769105,
+          "failure_rate": 0.0003725060964742407,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 38.994249852579635,
+          "dQA": 0.0,
+          "dF": 0.05976689818661957,
+          "p95_latency": 0.1181451123746927,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005976689818661958,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 36.31072950609484,
+          "dQA": 0.0,
+          "dF": 0.00618866544661745,
+          "p95_latency": 0.11586412008018063,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 6.18866544661745e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s2+s3+s4+s7+s8+s10",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 41.147335339511464,
+          "dQA": 9.351589957737387,
+          "dF": 0.008423639647821324,
+          "p95_latency": 0.11997523503858476,
+          "qa_inconsistency_rate": 0.09351589957737387,
+          "failure_rate": 8.423639647821324e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 52.85917372266404,
+          "dQA": 0.0,
+          "dF": 0.028343624098452355,
+          "p95_latency": 0.12993029766426445,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00028343624098452354,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 56.29550409701789,
+          "dQA": 0.0,
+          "dF": 0.07318941712182746,
+          "p95_latency": 0.13285117848246522,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007318941712182746,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 61.77839000529651,
+          "dQA": 0.302194313577016,
+          "dF": 0.0068249974501899575,
+          "p95_latency": 0.13751163150450205,
+          "qa_inconsistency_rate": 0.00302194313577016,
+          "failure_rate": 6.824997450189958e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 62.78994486510247,
+          "dQA": 0.4287176769121135,
+          "dF": 0.07677173013729349,
+          "p95_latency": 0.1383714531353371,
+          "qa_inconsistency_rate": 0.004287176769121135,
+          "failure_rate": 0.000767717301372935,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 64.59546590041914,
+          "dQA": 0.11244485475938099,
+          "dF": 0.032508774533484344,
+          "p95_latency": 0.13990614601535628,
+          "qa_inconsistency_rate": 0.0011244485475938098,
+          "failure_rate": 0.00032508774533484343,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s3+s4+s5+s7+s8+s10",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 65.22931502156683,
+          "dQA": 8.151160550575648,
+          "dF": 0.06068435422536039,
+          "p95_latency": 0.14044491776833182,
+          "qa_inconsistency_rate": 0.08151160550575648,
+          "failure_rate": 0.0006068435422536039,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 66.75062593323963,
+          "dQA": 0.0,
+          "dF": 0.07152990334706083,
+          "p95_latency": 0.1417380320432537,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007152990334706083,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 66.79864793965751,
+          "dQA": 0.0,
+          "dF": 0.04679228056134677,
+          "p95_latency": 0.1417788507487089,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0004679228056134677,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 67.65955749042675,
+          "dQA": 9.165899991135191,
+          "dF": 0.07524591841182188,
+          "p95_latency": 0.14251062386686275,
+          "qa_inconsistency_rate": 0.09165899991135192,
+          "failure_rate": 0.0007524591841182187,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 69.03011413391097,
+          "dQA": 8.852995606550122,
+          "dF": 0.09313923068499963,
+          "p95_latency": 0.14367559701382432,
+          "qa_inconsistency_rate": 0.08852995606550122,
+          "failure_rate": 0.0009313923068499963,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 70.42034584495322,
+          "dQA": 8.475920076945496,
+          "dF": 0.03643555184728731,
+          "p95_latency": 0.14485729396821026,
+          "qa_inconsistency_rate": 0.08475920076945495,
+          "failure_rate": 0.00036435551847287316,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 54.40521995403399,
+          "dQA": 0.5403955793197922,
+          "dF": 0.11287782799753127,
+          "p95_latency": 0.1312444369609289,
+          "qa_inconsistency_rate": 0.0054039557931979225,
+          "failure_rate": 0.0011287782799753127,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 83.15414031661012,
+          "dQA": 0.15792910499316692,
+          "dF": 0.04265569314484152,
+          "p95_latency": 0.15568101926911862,
+          "qa_inconsistency_rate": 0.0015792910499316693,
+          "failure_rate": 0.0004265569314484152,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 88.2965690185018,
+          "dQA": 0.4479463042768847,
+          "dF": 0.07331034521796922,
+          "p95_latency": 0.16005208366572654,
+          "qa_inconsistency_rate": 0.004479463042768847,
+          "failure_rate": 0.0007331034521796923,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 96.435177967404,
+          "dQA": 0.3713455869688511,
+          "dF": 0.05924315934683777,
+          "p95_latency": 0.16696990127229341,
+          "qa_inconsistency_rate": 0.0037134558696885114,
+          "failure_rate": 0.0005924315934683777,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 103.71120095004345,
+          "dQA": 0.10770229774069506,
+          "dF": 0.02618493297836154,
+          "p95_latency": 0.17315452080753696,
+          "qa_inconsistency_rate": 0.0010770229774069507,
+          "failure_rate": 0.0002618493297836154,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 72.66853383999705,
+          "dQA": 0.8759963422559055,
+          "dF": 0.03880331007734634,
+          "p95_latency": 0.1467682537639975,
+          "qa_inconsistency_rate": 0.008759963422559055,
+          "failure_rate": 0.0003880331007734634,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 10,
+          "coverage": 1.0,
+          "dL": 136.1967638242582,
+          "dQA": 8.211491038841773,
+          "dF": 0.11075450693921912,
+          "p95_latency": 0.2007672492506195,
+          "qa_inconsistency_rate": 0.08211491038841773,
+          "failure_rate": 0.0011075450693921911,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C4": {
+      "runtime": {
+        "runtime": "C4",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 466,
+        "fraction_of_space_evaluated": 0.4555229716520039,
+        "n_feasible": 443,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 5
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s2+s5+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 29.00739044787395,
+          "dQA": 0.38525342520928646,
+          "dF": 0.023456982187993625,
+          "p95_latency": 0.3999229103884092,
+          "qa_inconsistency_rate": 0.0038525342520928647,
+          "failure_rate": 0.0007345698218799363,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s6+s9+s10",
+          "service_ids": [
+            "s2",
+            "s6",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Inventory",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 36.97845192735766,
+          "dQA": 9.107382235760474,
+          "dF": 0.05228531844757797,
+          "p95_latency": 0.4246332009748088,
+          "qa_inconsistency_rate": 0.09107382235760474,
+          "failure_rate": 0.0010228531844757797,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s2+s4+s6+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 38.446999345194556,
+          "dQA": 0.05443946377290723,
+          "dF": 0.004834878072008318,
+          "p95_latency": 0.42918569797010314,
+          "qa_inconsistency_rate": 0.0005443946377290724,
+          "failure_rate": 0.0005483487807200831,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s4+s5+s7",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 42.31005243823935,
+          "dQA": 0.0,
+          "dF": 0.026951244056959856,
+          "p95_latency": 0.441161162558542,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007695124405695986,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 43.58373695295661,
+          "dQA": 0.0,
+          "dF": 0.032966394548642246,
+          "p95_latency": 0.4451095845541655,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008296639454864225,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 31.91730736092449,
+          "dQA": 0.0,
+          "dF": 0.06625378698311343,
+          "p95_latency": 0.4089436528188659,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0011625378698311344,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s7+s8+s9+s10",
+          "service_ids": [
+            "s2",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 33.120286037691535,
+          "dQA": 9.794717844581161,
+          "dF": 0.0614459878376806,
+          "p95_latency": 0.4126728867168437,
+          "qa_inconsistency_rate": 0.0979471784458116,
+          "failure_rate": 0.0011144598783768061,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s5+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 38.35385319869345,
+          "dQA": 0.34755190348429754,
+          "dF": 0.06479883522738863,
+          "p95_latency": 0.42889694491594965,
+          "qa_inconsistency_rate": 0.0034755190348429756,
+          "failure_rate": 0.0011479883522738862,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 41.35443890257103,
+          "dQA": 0.0,
+          "dF": 0.020881579838542285,
+          "p95_latency": 0.4381987605979702,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007088157983854229,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 47.73795554491679,
+          "dQA": 0.0,
+          "dF": 0.031147238790877392,
+          "p95_latency": 0.4579876621892421,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008114723879087739,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 27.43923921552846,
+          "dQA": 0.0,
+          "dF": 0.03228940487984623,
+          "p95_latency": 0.3950616415681382,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008228940487984622,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 31.070126483266094,
+          "dQA": 7.727294349131513,
+          "dF": 0.07957735444783952,
+          "p95_latency": 0.4063173920981249,
+          "qa_inconsistency_rate": 0.07727294349131512,
+          "failure_rate": 0.0012957735444783952,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 33.4721168732266,
+          "dQA": 0.0,
+          "dF": 0.0861958083567592,
+          "p95_latency": 0.41376356230700245,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.001361958083567592,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 35.870734383465845,
+          "dQA": 0.0,
+          "dF": 0.013582881521199804,
+          "p95_latency": 0.4211992765887441,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.000635828815211998,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s5+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 37.91385516587194,
+          "dQA": 8.221794076128047,
+          "dF": 0.015859595564133327,
+          "p95_latency": 0.427532951014203,
+          "qa_inconsistency_rate": 0.08221794076128047,
+          "failure_rate": 0.0006585959556413333,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 38.74263236014457,
+          "dQA": 0.0,
+          "dF": 0.020876118013758216,
+          "p95_latency": 0.43010216031644816,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007087611801375822,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 57.98808758767783,
+          "dQA": 0.0,
+          "dF": 0.024500288786490413,
+          "p95_latency": 0.4897630715218013,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007450028878649041,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 67.21341609717474,
+          "dQA": 9.07604416892902,
+          "dF": 0.05092108668584244,
+          "p95_latency": 0.5183615899012417,
+          "qa_inconsistency_rate": 0.09076044168929019,
+          "failure_rate": 0.0010092108668584244,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 69.33328699967574,
+          "dQA": 0.0,
+          "dF": 0.061857967891886835,
+          "p95_latency": 0.5249331896989948,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0011185796789188684,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 75.23475246869751,
+          "dQA": 7.679788733507928,
+          "dF": 0.02758839502634648,
+          "p95_latency": 0.5432277326529623,
+          "qa_inconsistency_rate": 0.07679788733507928,
+          "failure_rate": 0.0007758839502634648,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 75.86542537765881,
+          "dQA": 0.43748322373663934,
+          "dF": 0.00042982835543171227,
+          "p95_latency": 0.5451828186707424,
+          "qa_inconsistency_rate": 0.004374832237366393,
+          "failure_rate": 0.0005042982835543171,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 57.64258252932044,
+          "dQA": 0.6261210581368225,
+          "dF": 0.05027358013503935,
+          "p95_latency": 0.48869200584089334,
+          "qa_inconsistency_rate": 0.006261210581368225,
+          "failure_rate": 0.0010027358013503934,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 62.83437295122765,
+          "dQA": 0.19399839232384458,
+          "dF": 0.04431042874736704,
+          "p95_latency": 0.5047865561488057,
+          "qa_inconsistency_rate": 0.001939983923238446,
+          "failure_rate": 0.0009431042874736705,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 68.19119315008544,
+          "dQA": 8.925205657123293,
+          "dF": 0.06796094684476704,
+          "p95_latency": 0.5213926987652648,
+          "qa_inconsistency_rate": 0.08925205657123293,
+          "failure_rate": 0.0011796094684476703,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 70.16253365163308,
+          "dQA": 0.09279339061175262,
+          "dF": 0.11437175106301144,
+          "p95_latency": 0.5275038543200625,
+          "qa_inconsistency_rate": 0.0009279339061175262,
+          "failure_rate": 0.0016437175106301144,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 74.19519973043732,
+          "dQA": 0.11361734890306682,
+          "dF": 0.08285923885631735,
+          "p95_latency": 0.5400051191643557,
+          "qa_inconsistency_rate": 0.0011361734890306683,
+          "failure_rate": 0.0013285923885631736,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 79.57152592682372,
+          "dQA": 0.25606802946732765,
+          "dF": 0.06185897196849341,
+          "p95_latency": 0.5566717303731535,
+          "qa_inconsistency_rate": 0.0025606802946732763,
+          "failure_rate": 0.0011185897196849342,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 65.85342322976298,
+          "dQA": 0.0,
+          "dF": 0.08337502117023224,
+          "p95_latency": 0.5141456120122653,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0013337502117023224,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C5": {
+      "runtime": {
+        "runtime": "C5",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 442,
+        "fraction_of_space_evaluated": 0.43206256109481916,
+        "n_feasible": 420,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 5
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s2",
+          "service_ids": [
+            "s1",
+            "s2"
+          ],
+          "services": [
+            "Notification",
+            "Pricing"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 43.33703682105219,
+          "dQA": 0.0,
+          "dF": 0.16918277982115323,
+          "p95_latency": 0.12183648129789437,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0016918277982115324,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s5+s7",
+          "service_ids": [
+            "s1",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Subscription",
+            "Catalog"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 31.74041787348591,
+          "dQA": 0.0,
+          "dF": 0.19653149777623,
+          "p95_latency": 0.11197935519246303,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0019653149777623,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s5+s6+s7",
+          "service_ids": [
+            "s2",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 35.1347226756901,
+          "dQA": 0.0,
+          "dF": 0.27967836009262176,
+          "p95_latency": 0.11486451427433658,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0027967836009262174,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s5+s6+s10",
+          "service_ids": [
+            "s1",
+            "s5",
+            "s6",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Order"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 39.8266472513093,
+          "dQA": 0.0,
+          "dF": 0.2861508976665218,
+          "p95_latency": 0.11885265016361292,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002861508976665218,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 43.09469963747484,
+          "dQA": 0.0,
+          "dF": 0.2644460080849368,
+          "p95_latency": 0.12163049469185362,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002644460080849368,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 27.425863471605357,
+          "dQA": 0.0,
+          "dF": 0.30474173926852877,
+          "p95_latency": 0.10831198395086457,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0030474173926852877,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 34.99861346448287,
+          "dQA": 0.0,
+          "dF": 0.29184557044445203,
+          "p95_latency": 0.11474882144481045,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0029184557044445204,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s5+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s5",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 36.29461418708809,
+          "dQA": 0.0,
+          "dF": 0.2915296012780291,
+          "p95_latency": 0.11585042205902488,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002915296012780291,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 40.73404528007834,
+          "dQA": 0.0,
+          "dF": 0.2985218254532156,
+          "p95_latency": 0.11962393848806659,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0029852182545321558,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s5+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 49.08672741175951,
+          "dQA": 0.0,
+          "dF": 0.2920354104413079,
+          "p95_latency": 0.1267237182999956,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002920354104413079,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s5+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 49.15644626493597,
+          "dQA": 0.0,
+          "dF": 0.2752487630053446,
+          "p95_latency": 0.12678297932519558,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002752487630053446,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s5+s6+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 35.86514917376668,
+          "dQA": 0.0,
+          "dF": 0.38877340806052874,
+          "p95_latency": 0.1154853767977017,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0038877340806052875,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 38.67836623259318,
+          "dQA": 0.0,
+          "dF": 0.34525014946598004,
+          "p95_latency": 0.1178766112977042,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0034525014946598003,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s5+s7+s8+s9+s10",
+          "service_ids": [
+            "s2",
+            "s5",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 42.382637361808946,
+          "dQA": 0.0,
+          "dF": 0.3187942644000373,
+          "p95_latency": 0.12102524175753761,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0031879426440003726,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 48.33592053756967,
+          "dQA": 0.0,
+          "dF": 0.35805818084035845,
+          "p95_latency": 0.12608553245693424,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0035805818084035847,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 60.6511182034072,
+          "dQA": 0.0,
+          "dF": 0.3681903678180177,
+          "p95_latency": 0.13655345047289613,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003681903678180177,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 62.902003507008246,
+          "dQA": 0.0,
+          "dF": 0.4053426886506467,
+          "p95_latency": 0.13846670298095703,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004053426886506467,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 64.58856954699816,
+          "dQA": 0.0,
+          "dF": 0.4029294950374748,
+          "p95_latency": 0.13990028411494843,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004029294950374749,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 70.3749360309327,
+          "dQA": 0.0,
+          "dF": 0.43591590068555464,
+          "p95_latency": 0.1448186956262928,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004359159006855546,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 71.03520561111924,
+          "dQA": 0.0,
+          "dF": 0.40909898103803444,
+          "p95_latency": 0.14537992476945136,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004090989810380344,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 75.16009881476555,
+          "dQA": 0.0,
+          "dF": 0.36562524609227914,
+          "p95_latency": 0.14888608399255074,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0036562524609227913,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 69.28353023815883,
+          "dQA": 0.0,
+          "dF": 0.4266362146223003,
+          "p95_latency": 0.14389100070243502,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0042663621462230026,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 76.57529360148901,
+          "dQA": 0.0,
+          "dF": 0.44009834894451527,
+          "p95_latency": 0.15008899956126567,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004400983489445153,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 76.78662501586899,
+          "dQA": 0.0,
+          "dF": 0.4607527662827121,
+          "p95_latency": 0.15026863126348866,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0046075276628271215,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 78.20530273749469,
+          "dQA": 0.0,
+          "dF": 0.48643744191371774,
+          "p95_latency": 0.15147450732687048,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0048643744191371775,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 88.19233259369398,
+          "dQA": 0.0,
+          "dF": 0.5081823351169606,
+          "p95_latency": 0.1599634827046399,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0050818233511696065,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 89.63962668698221,
+          "dQA": 0.0,
+          "dF": 0.49793211705854074,
+          "p95_latency": 0.16119368268393489,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004979321170585407,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 90.3678452876302,
+          "dQA": 0.0,
+          "dF": 0.4692282812887054,
+          "p95_latency": 0.16181266849448567,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004692282812887054,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        }
+      ]
+    },
+    "C6": {
+      "runtime": {
+        "runtime": "C6",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 422,
+        "fraction_of_space_evaluated": 0.4125122189638319,
+        "n_feasible": 304,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 25,
+        "n_pareto": 5
+      },
+      "pareto_set": [
+        {
+          "state": "s5+s6",
+          "service_ids": [
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Subscription",
+            "Inventory"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 29.317897483547213,
+          "dQA": 0.0,
+          "dF": 0.5193102721704714,
+          "p95_latency": 0.40088548219899633,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.005693102721704714,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s4+s7",
+          "service_ids": [
+            "s4",
+            "s7"
+          ],
+          "services": [
+            "Cart",
+            "Catalog"
+          ],
+          "n_agentified": 2,
+          "coverage": 0.2,
+          "dL": 42.26853477252358,
+          "dQA": 0.0,
+          "dF": 0.4665989459159934,
+          "p95_latency": 0.4410324577948231,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.005165989459159933,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s2+s4+s6+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 21.3,
+          "dQA": 0.0,
+          "dF": 0.7383834656416269,
+          "p95_latency": 0.37603000000000003,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00788383465641627,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 40.28387252214577,
+          "dQA": 0.0,
+          "dF": 0.6985884661556165,
+          "p95_latency": 0.43488000481865186,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.007485884661556166,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s4+s6+s7",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 44.73085728892411,
+          "dQA": 0.0,
+          "dF": 0.7002187616748168,
+          "p95_latency": 0.4486656575956648,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.007502187616748169,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 22.99952007876171,
+          "dQA": 0.0,
+          "dF": 0.8592635838243001,
+          "p95_latency": 0.38129851224416134,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009092635838243001,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 37.1949343251343,
+          "dQA": 0.0,
+          "dF": 0.851475689171718,
+          "p95_latency": 0.42530429640791634,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00901475689171718,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s6+s7+s9+s10",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s7",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 38.17615890364601,
+          "dQA": 0.0,
+          "dF": 0.9078855378121561,
+          "p95_latency": 0.42834609260130263,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00957885537812156,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s4+s6+s7+s8+s10",
+          "service_ids": [
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 42.138918376698086,
+          "dQA": 0.0,
+          "dF": 0.8411438610526432,
+          "p95_latency": 0.44063064696776405,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.008911438610526432,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s4+s5+s7+s10",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 45.41808662181707,
+          "dQA": 0.0,
+          "dF": 0.8273095721045248,
+          "p95_latency": 0.4507960685276329,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00877309572104525,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 29.73252452458513,
+          "dQA": 0.0,
+          "dF": 1.0550985572874703,
+          "p95_latency": 0.4021708260262139,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011050985572874704,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 37.41421505096856,
+          "dQA": 0.0,
+          "dF": 1.0128257395042124,
+          "p95_latency": 0.42598406665800254,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.010628257395042124,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 40.051479608647725,
+          "dQA": 0.0,
+          "dF": 0.9746602538899091,
+          "p95_latency": 0.43415958678680794,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01024660253889909,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 40.4939483079844,
+          "dQA": 0.0,
+          "dF": 1.0143172425882114,
+          "p95_latency": 0.4355312397547516,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.010643172425882115,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 60.736869652864804,
+          "dQA": 0.0,
+          "dF": 1.0977042491422169,
+          "p95_latency": 0.49828429592388085,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011477042491422168,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 65.54548617752785,
+          "dQA": 0.0,
+          "dF": 1.1478109440938307,
+          "p95_latency": 0.5131910071503363,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011978109440938307,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 66.68215074084752,
+          "dQA": 0.0,
+          "dF": 1.1928501242718972,
+          "p95_latency": 0.5167146672966274,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012428501242718971,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 68.92546385514486,
+          "dQA": 0.0,
+          "dF": 1.181332503028967,
+          "p95_latency": 0.523668937950949,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01231332503028967,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 70.57695691252219,
+          "dQA": 0.0,
+          "dF": 1.1646196785907803,
+          "p95_latency": 0.5287885664288188,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012146196785907804,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 73.7257062776628,
+          "dQA": 0.0,
+          "dF": 1.2561115197229362,
+          "p95_latency": 0.5385496894607547,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013061115197229363,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 81.97724643600121,
+          "dQA": 0.0,
+          "dF": 1.266669979176118,
+          "p95_latency": 0.5641294639516038,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013166699791761181,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 83.19800398429493,
+          "dQA": 0.0,
+          "dF": 1.2467042034534337,
+          "p95_latency": 0.5679138123513143,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012967042034534337,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 85.6108094552697,
+          "dQA": 0.0,
+          "dF": 1.3071937908402032,
+          "p95_latency": 0.5753935093113361,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013571937908402032,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 72.04787777941303,
+          "dQA": 0.0,
+          "dF": 1.418259239749288,
+          "p95_latency": 0.5333484211161804,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01468259239749288,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 73.61591004234543,
+          "dQA": 0.0,
+          "dF": 1.4429054891338178,
+          "p95_latency": 0.5382093211312708,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014929054891338178,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        }
+      ]
+    },
+    "C7": {
+      "runtime": {
+        "runtime": "C7",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 380,
+        "fraction_of_space_evaluated": 0.37145650048875856,
+        "n_feasible": 361,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 4
+      },
+      "pareto_set": [
+        {
+          "state": "s2+s5+s10",
+          "service_ids": [
+            "s2",
+            "s5",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Order"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 30.18229926447805,
+          "dQA": 0.0,
+          "dF": 0.2109153540271769,
+          "p95_latency": 0.11065495437480637,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002109153540271769,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s7+s10",
+          "service_ids": [
+            "s2",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Pricing",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 33.867492355639044,
+          "dQA": 0.0,
+          "dF": 0.20905825782508328,
+          "p95_latency": 0.11378736850229319,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0020905825782508328,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s6+s7",
+          "service_ids": [
+            "s2",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Pricing",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 38.36748319545755,
+          "dQA": 0.0,
+          "dF": 0.22307194112832907,
+          "p95_latency": 0.11761236071613893,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0022307194112832908,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 38.389504148926065,
+          "dQA": 0.0,
+          "dF": 0.27066579392709067,
+          "p95_latency": 0.11763107852658716,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0027066579392709066,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s6+s8+s10",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 40.50372827666517,
+          "dQA": 0.0,
+          "dF": 0.22561168241863166,
+          "p95_latency": 0.11942816903516541,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0022561168241863167,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s4+s5+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 26.47979596436161,
+          "dQA": 0.0,
+          "dF": 0.2791510139813023,
+          "p95_latency": 0.10750782656970738,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0027915101398130232,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s6+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 30.76607876784969,
+          "dQA": 0.0,
+          "dF": 0.29205474957220134,
+          "p95_latency": 0.11115116695267224,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0029205474957220133,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 34.95483435965588,
+          "dQA": 0.0,
+          "dF": 0.3242660851637956,
+          "p95_latency": 0.1147116092057075,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0032426608516379564,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 37.71579219878111,
+          "dQA": 0.0,
+          "dF": 0.27599343867161197,
+          "p95_latency": 0.11705842336896395,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0027599343867161195,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 42.30153977508391,
+          "dQA": 0.0,
+          "dF": 0.2994225474331156,
+          "p95_latency": 0.12095630880882133,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0029942254743311556,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 43.894399900763396,
+          "dQA": 0.0,
+          "dF": 0.3184803193980337,
+          "p95_latency": 0.1223102399156489,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003184803193980337,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 44.495901606328886,
+          "dQA": 0.0,
+          "dF": 0.33916828693624557,
+          "p95_latency": 0.12282151636537955,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0033916828693624558,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 30.428681694648155,
+          "dQA": 0.0,
+          "dF": 0.37320913093055397,
+          "p95_latency": 0.11086437944045095,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00373209130930554,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 41.39922903493071,
+          "dQA": 0.0,
+          "dF": 0.3477792049999084,
+          "p95_latency": 0.12018934467969111,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003477792049999084,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 42.6635882345838,
+          "dQA": 0.0,
+          "dF": 0.3254915956810247,
+          "p95_latency": 0.12126404999939625,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003254915956810247,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 43.286458642104094,
+          "dQA": 0.0,
+          "dF": 0.35841112253458207,
+          "p95_latency": 0.12179348984578849,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0035841112253458206,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 65.93866990796572,
+          "dQA": 0.0,
+          "dF": 0.38754247394038893,
+          "p95_latency": 0.1410478694217709,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0038754247394038894,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 81.62139268982625,
+          "dQA": 0.0,
+          "dF": 0.4246852594238646,
+          "p95_latency": 0.15437818378635232,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004246852594238646,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 62.51203709246098,
+          "dQA": 0.0,
+          "dF": 0.4678502368855703,
+          "p95_latency": 0.13813523152859183,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004678502368855703,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 65.0645267388426,
+          "dQA": 0.0,
+          "dF": 0.4379615729779009,
+          "p95_latency": 0.1403048477280162,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004379615729779009,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 72.50901014300166,
+          "dQA": 0.0,
+          "dF": 0.4879611983088469,
+          "p95_latency": 0.14663265862155142,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004879611983088469,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 77.19702000704648,
+          "dQA": 0.0,
+          "dF": 0.4164430500390901,
+          "p95_latency": 0.15061746700598952,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004164430500390901,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 77.82743651773062,
+          "dQA": 0.0,
+          "dF": 0.4181725717942988,
+          "p95_latency": 0.15115332104007104,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004181725717942988,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 79.31649906303173,
+          "dQA": 0.0,
+          "dF": 0.4476063985804952,
+          "p95_latency": 0.15241902420357697,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004476063985804952,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 84.33931853144645,
+          "dQA": 0.0,
+          "dF": 0.43701899838708247,
+          "p95_latency": 0.1566884207517295,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004370189983870825,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 85.16362906199538,
+          "dQA": 0.0,
+          "dF": 0.4986122641706862,
+          "p95_latency": 0.1573890847026961,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004986122641706862,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 87.45257562878382,
+          "dQA": 0.0,
+          "dF": 0.5388199197651794,
+          "p95_latency": 0.15933468928446626,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.005388199197651794,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 93.33537172622388,
+          "dQA": 0.0,
+          "dF": 0.5088209717514727,
+          "p95_latency": 0.1643350659672903,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.005088209717514727,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        }
+      ]
+    },
+    "C8": {
+      "runtime": {
+        "runtime": "C8",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 1023,
+        "n_unique_evaluated": 456,
+        "fraction_of_space_evaluated": 0.44574780058651026,
+        "n_feasible": 328,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 24,
+        "n_pareto": 6
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s5+s6",
+          "service_ids": [
+            "s1",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory"
+          ],
+          "n_agentified": 3,
+          "coverage": 0.3,
+          "dL": 44.91958114689611,
+          "dQA": 0.0,
+          "dF": 0.6029473426261538,
+          "p95_latency": 0.44925070155537794,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.006529473426261537,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s5+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Procurement"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 24.6,
+          "dQA": 0.0,
+          "dF": 0.7552978042841009,
+          "p95_latency": 0.38626,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.008052978042841009,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 29.127893388299675,
+          "dQA": 0.0,
+          "dF": 0.769964374484966,
+          "p95_latency": 0.40029646950372905,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00819964374484966,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s7",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Catalog"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 42.63999306736943,
+          "dQA": 0.0,
+          "dF": 0.698477848645038,
+          "p95_latency": 0.4421839785088452,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.007484778486450381,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s5+s6+s9",
+          "service_ids": [
+            "s1",
+            "s5",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Shipment"
+          ],
+          "n_agentified": 4,
+          "coverage": 0.4,
+          "dL": 44.2471736144244,
+          "dQA": 0.0,
+          "dF": 0.7560585650204894,
+          "p95_latency": 0.4471662382047157,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.008060585650204894,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 26.84487620525297,
+          "dQA": 0.0,
+          "dF": 0.9159777137551723,
+          "p95_latency": 0.39321911623628425,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009659777137551723,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 38.12589729518028,
+          "dQA": 0.0,
+          "dF": 0.903230288409809,
+          "p95_latency": 0.42819028161505884,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009532302884098091,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 43.78530402331485,
+          "dQA": 0.0,
+          "dF": 0.9000140459830458,
+          "p95_latency": 0.445734442472276,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009500140459830459,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 48.400118595992836,
+          "dQA": 0.0,
+          "dF": 0.8728032744594,
+          "p95_latency": 0.46004036764757783,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009228032744594,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s5+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.5,
+          "dL": 48.44189807727378,
+          "dQA": 0.0,
+          "dF": 0.8428521718337574,
+          "p95_latency": 0.46016988403954867,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.008928521718337573,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s5+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 32.950468113631054,
+          "dQA": 0.0,
+          "dF": 1.0389135431020275,
+          "p95_latency": 0.41214645115225623,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.010889135431020276,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Procurement"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 41.145851237824445,
+          "dQA": 0.0,
+          "dF": 0.993251719986461,
+          "p95_latency": 0.43755213883725574,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01043251719986461,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.6,
+          "dL": 50.766094516278166,
+          "dQA": 0.0,
+          "dF": 1.040082356889669,
+          "p95_latency": 0.46737489300046237,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01090082356889669,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 62.75410183940634,
+          "dQA": 0.0,
+          "dF": 1.192165728898216,
+          "p95_latency": 0.5045377157021597,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01242165728898216,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 65.03784765959102,
+          "dQA": 0.0,
+          "dF": 1.134583849506945,
+          "p95_latency": 0.5116173277447321,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01184583849506945,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 67.99330223535928,
+          "dQA": 0.0,
+          "dF": 1.1351386817867701,
+          "p95_latency": 0.5207792369296138,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011851386817867703,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s10",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.7,
+          "dL": 68.52289069000913,
+          "dQA": 0.0,
+          "dF": 1.1896797006464892,
+          "p95_latency": 0.5224209611390284,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012396797006464892,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 63.37915203662493,
+          "dQA": 0.0,
+          "dF": 1.3024798665634216,
+          "p95_latency": 0.5064753713135373,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013524798665634217,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 66.52947939405156,
+          "dQA": 0.0,
+          "dF": 1.2470003659971896,
+          "p95_latency": 0.5162413861215598,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012970003659971896,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 73.4848696106376,
+          "dQA": 0.0,
+          "dF": 1.2427038367297865,
+          "p95_latency": 0.5378030957929766,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012927038367297866,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 79.91268758442415,
+          "dQA": 0.0,
+          "dF": 1.245115070038149,
+          "p95_latency": 0.5577293315117148,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01295115070038149,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.8,
+          "dL": 81.6611778101764,
+          "dQA": 0.0,
+          "dF": 1.320485209573324,
+          "p95_latency": 0.5631496512115468,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013704852095733239,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 74.17348413340979,
+          "dQA": 0.0,
+          "dF": 1.4456501982032197,
+          "p95_latency": 0.5399378008135703,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014956501982032197,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "n_agentified": 9,
+          "coverage": 0.9,
+          "dL": 95.9771700342751,
+          "dQA": 0.0,
+          "dF": 1.3796174308743874,
+          "p95_latency": 0.6075292271062528,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014296174308743874,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        }
+      ]
+    }
+  }
+}

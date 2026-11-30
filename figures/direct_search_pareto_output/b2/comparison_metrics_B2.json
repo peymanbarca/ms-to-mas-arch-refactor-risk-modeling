@@ -1,0 +1,5034 @@
+{
+  "meta": {
+    "benchmark": "B2",
+    "original_json": "../../pareto_output/pareto_fronts.json",
+    "direct_json": "direct_nsga3_B2_architectures.json",
+    "tol_latency_pct": 1.0,
+    "tol_qa_pp": 0.1,
+    "hv_ref_offset": 0.1,
+    "overlap_definition": "same coverage and |dL diff| <= tol_latency and |dQA diff| <= tol_qa, one-to-one nearest-first matching",
+    "normalisation": "min-max over the union of both sets within each runtime",
+    "synthetic_inputs": false
+  },
+  "runtimes": {
+    "C1": {
+      "n_original": 14,
+      "n_direct": 28,
+      "N_overlap": 4,
+      "N_nondominated": 5,
+      "N_dominated": 23,
+      "N_new_nondominated": 1,
+      "frac_direct_overlap": 0.14285714285714285,
+      "frac_direct_dominated": 0.8214285714285714,
+      "frac_direct_new_nondominated": 0.03571428571428571,
+      "ref_matched": 4,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 10,
+      "union_front_size": 15,
+      "union_from_original": 14,
+      "union_from_direct_new": 1,
+      "union_share_direct_new": 0.06666666666666667,
+      "hv_original": 1.0461405203893133,
+      "hv_direct": 0.9846294524110124,
+      "hv_union": 1.0474310614076352,
+      "hv_gain_union_vs_original": 0.0012336210988574158,
+      "hv_direct_over_original": 0.9412019066469102,
+      "alignment_direct_mean": 0.19282801538941013,
+      "alignment_direct_median": 0.13423142480642228,
+      "alignment_direct_max": 1.0154911484221731,
+      "alignment_original_to_direct_mean": 0.1197843845398895,
+      "original_by_strategy": {
+        "User_interacting": {
+          "n": 1,
+          "matched_by_direct": 1,
+          "dominated_by_direct": 0
+        },
+        "Complexity_ranked_refactoring": {
+          "n": 13,
+          "matched_by_direct": 3,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1+s5",
+          "services": [
+            "Notification",
+            "Subscription"
+          ],
+          "coverage": 0.2,
+          "dL": 31.455763657630385,
+          "dQA": 0.0,
+          "dF": 0.009714982944994871,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:User_interacting",
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.14044438633789436
+        },
+        {
+          "state": "s6+s10",
+          "services": [
+            "Inventory",
+            "Order"
+          ],
+          "coverage": 0.2,
+          "dL": 37.68678860132026,
+          "dQA": 8.625532429849846,
+          "dF": 0.004525475217735058,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:User_interacting",
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 1.0154911484221731
+        },
+        {
+          "state": "s4+s5+s7",
+          "services": [
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "coverage": 0.3,
+          "dL": 25.16264238799169,
+          "dQA": 0.0,
+          "dF": 0.029292051286793415,
+          "class": "overlap",
+          "matched_original": "record8:User_interacting",
+          "dominated_by": null,
+          "alignment_distance": 0.002561079715589217
+        },
+        {
+          "state": "s1+s2+s4",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart"
+          ],
+          "coverage": 0.3,
+          "dL": 28.938073986363968,
+          "dQA": 0.0,
+          "dF": 0.003259632900039424,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:User_interacting",
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.03943711437334474
+        },
+        {
+          "state": "s2+s5+s9",
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Shipment"
+          ],
+          "coverage": 0.3,
+          "dL": 41.474461397526994,
+          "dQA": 0.11435905366377629,
+          "dF": 0.024114690193801015,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:User_interacting",
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.16242664969853288
+        },
+        {
+          "state": "s1+s6+s10",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Order"
+          ],
+          "coverage": 0.3,
+          "dL": 45.79202656468624,
+          "dQA": 7.71952840322688,
+          "dF": 0.016456001261066347,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:User_interacting",
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.9179306911146901
+        },
+        {
+          "state": "s2+s6+s7+s9",
+          "services": [
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.4,
+          "dL": 29.164901978059063,
+          "dQA": 0.0,
+          "dF": 0.0034799354864824086,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.13175713015682425
+        },
+        {
+          "state": "s6+s7+s9+s10",
+          "services": [
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.4,
+          "dL": 41.607040886057014,
+          "dQA": 7.904291376224775,
+          "dF": 0.030446143991365218,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.8140752178365721
+        },
+        {
+          "state": "s1+s4+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 25.35,
+          "dQA": 0.0,
+          "dF": 0.002812174383148866,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.12508806133756212
+        },
+        {
+          "state": "s1+s2+s6+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 28.053494051363224,
+          "dQA": 0.4378686480996021,
+          "dF": 0.03252342627467894,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.13665090361573162
+        },
+        {
+          "state": "s1+s2+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 31.35145768846958,
+          "dQA": 0.35804571734510054,
+          "dF": 0.00523915676809642,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.14232373898229933
+        },
+        {
+          "state": "s1+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 34.60757204793046,
+          "dQA": 0.0,
+          "dF": 0.006803476000789879,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.15157342791482173
+        },
+        {
+          "state": "s1+s2+s4+s5+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 35.149431557117595,
+          "dQA": 0.34223158789505304,
+          "dF": 0.031838939185688545,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.15963770535476338
+        },
+        {
+          "state": "s1+s2+s4+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 38.51892512521065,
+          "dQA": 0.0,
+          "dF": 0.06201390935040285,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.1760237437387393
+        },
+        {
+          "state": "s1+s2+s4+s5+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 40.036180695136466,
+          "dQA": 0.0,
+          "dF": 0.00928514708622342,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.18675451538152604
+        },
+        {
+          "state": "s2+s4+s5+s6+s9",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 40.69291070274798,
+          "dQA": 0.02136012437184414,
+          "dF": 0.01674292234552609,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.19158441978280527
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 25.240453052243303,
+          "dQA": 0.0,
+          "dF": 0.05646899001650303,
+          "class": "overlap",
+          "matched_original": "record8:Complexity_ranked_refactoring[10]",
+          "dominated_by": null,
+          "alignment_distance": 0.005762861923805978
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 34.93138067042739,
+          "dQA": 0.0,
+          "dF": 0.08529380482113051,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.08889200690444352
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 40.44087884809715,
+          "dQA": 0.14534647236046266,
+          "dF": 0.051939265375574875,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[10]"
+          ],
+          "alignment_distance": 0.14369673791563622
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 53.08019249303392,
+          "dQA": 0.0,
+          "dF": 0.04165144983833191,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[30]"
+          ],
+          "alignment_distance": 0.02672669457188459
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 66.92138798007176,
+          "dQA": 0.16220530087397933,
+          "dF": 0.10250678608725661,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[30]"
+          ],
+          "alignment_distance": 0.1260322580501467
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 67.34339571230788,
+          "dQA": 0.4144872138885743,
+          "dF": 0.004891181464864409,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[0]",
+            "record8:Complexity_ranked_refactoring[30]"
+          ],
+          "alignment_distance": 0.12929050930202138
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 70.51906609623205,
+          "dQA": 0.16040422240977778,
+          "dF": 0.10301621508584154,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[3]",
+            "record8:Complexity_ranked_refactoring[28]"
+          ],
+          "alignment_distance": 0.01916658237583546
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 77.49408587762878,
+          "dQA": 0.32316511903920764,
+          "dF": 0.034753114359801156,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[0]",
+            "record8:Complexity_ranked_refactoring[3]",
+            "record8:Complexity_ranked_refactoring[18]",
+            "record8:Complexity_ranked_refactoring[28]"
+          ],
+          "alignment_distance": 0.089559843286153
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 82.76447543749667,
+          "dQA": 0.061962002576133754,
+          "dF": 0.017310610002892506,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[18]",
+            "record8:Complexity_ranked_refactoring[28]"
+          ],
+          "alignment_distance": 0.1355848092215586
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 101.58997796414975,
+          "dQA": 0.04735681584210244,
+          "dF": 0.014135068569404203,
+          "class": "overlap",
+          "matched_original": "record8:Complexity_ranked_refactoring[4]",
+          "dominated_by": null,
+          "alignment_distance": 0.004022651305472225
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 80.27321248311343,
+          "dQA": 6.285856896721716,
+          "dF": 0.04164504625376114,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record8:Complexity_ranked_refactoring[18]"
+          ],
+          "alignment_distance": 0.13287804039128595
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 101.84485797044594,
+          "dQA": 0.0,
+          "dF": 0.11017705848120424,
+          "class": "overlap",
+          "matched_original": "record8:Complexity_ranked_refactoring[54]",
+          "dominated_by": null,
+          "alignment_distance": 0.003811501891370506
+        }
+      ],
+      "runtime": "C1",
+      "label": "$M_S,T_L,U_L$",
+      "runtime_config": {
+        "runtime": "C1",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 20
+      }
+    },
+    "C2": {
+      "n_original": 10,
+      "n_direct": 28,
+      "N_overlap": 3,
+      "N_nondominated": 3,
+      "N_dominated": 25,
+      "N_new_nondominated": 0,
+      "frac_direct_overlap": 0.10714285714285714,
+      "frac_direct_dominated": 0.8928571428571429,
+      "frac_direct_new_nondominated": 0.0,
+      "ref_matched": 3,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 7,
+      "union_front_size": 10,
+      "union_from_original": 10,
+      "union_from_direct_new": 0,
+      "union_share_direct_new": 0.0,
+      "hv_original": 1.0762106771226176,
+      "hv_direct": 1.0200499753421486,
+      "hv_union": 1.0762106771226176,
+      "hv_gain_union_vs_original": 0.0,
+      "hv_direct_over_original": 0.9478162566360876,
+      "alignment_direct_mean": 0.2700164985440628,
+      "alignment_direct_median": 0.1807832095735669,
+      "alignment_direct_max": 0.9921024409138529,
+      "alignment_original_to_direct_mean": 0.09791316647800327,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 10,
+          "matched_by_direct": 3,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1+s10",
+          "services": [
+            "Notification",
+            "Order"
+          ],
+          "coverage": 0.2,
+          "dL": 41.076001637718996,
+          "dQA": 5.781672746201896,
+          "dF": 0.0030916713733077405,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.9921024409138529
+        },
+        {
+          "state": "s2+s7",
+          "services": [
+            "Pricing",
+            "Catalog"
+          ],
+          "coverage": 0.2,
+          "dL": 41.94836648310172,
+          "dQA": 0.0,
+          "dF": 0.017136131742353768,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.5089624132979986
+        },
+        {
+          "state": "s1+s6+s9",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Shipment"
+          ],
+          "coverage": 0.3,
+          "dL": 36.851671856186414,
+          "dQA": 0.0,
+          "dF": 0.008454196205421458,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.3768456468551548
+        },
+        {
+          "state": "s2+s4+s6+s10",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Order"
+          ],
+          "coverage": 0.4,
+          "dL": 41.36568866774727,
+          "dQA": 6.191186687239033,
+          "dF": 0.005845834559684002,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.838365044266713
+        },
+        {
+          "state": "s1+s2+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 50.57821397072179,
+          "dQA": 0.12892584189296866,
+          "dF": 0.042726645944769215,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]",
+            "record9:Complexity_ranked_refactoring[8]"
+          ],
+          "alignment_distance": 0.3164227059844302
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 37.24214329004052,
+          "dQA": 0.0,
+          "dF": 0.042327621985004,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.13176658045687564
+        },
+        {
+          "state": "s1+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 39.98159534962453,
+          "dQA": 0.23720248105090821,
+          "dF": 0.04642571948801654,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.14881036252306304
+        },
+        {
+          "state": "s1+s2+s4+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 41.53816376046945,
+          "dQA": 0.0,
+          "dF": 0.037231087133511885,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.15428551370053398
+        },
+        {
+          "state": "s1+s2+s4+s6+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 45.29915720369884,
+          "dQA": 0.0,
+          "dF": 0.039879018493513926,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.18260967441677475
+        },
+        {
+          "state": "s1+s2+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 49.64351171874327,
+          "dQA": 0.0,
+          "dF": 0.05829215812356052,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.22114247501563017
+        },
+        {
+          "state": "s1+s2+s4+s6+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 33.440013020401565,
+          "dQA": 0.0,
+          "dF": 0.041904167925570654,
+          "class": "overlap",
+          "matched_original": "record9:Complexity_ranked_refactoring[2]",
+          "dominated_by": null,
+          "alignment_distance": 0.0014677642691716547
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 40.70921656037035,
+          "dQA": 0.0,
+          "dF": 0.08310972452749753,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.08103023334529788
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 41.51795939930168,
+          "dQA": 0.3086483027025529,
+          "dF": 0.032542412035010966,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.10104187085821979
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 44.75111073254931,
+          "dQA": 0.24304260445192594,
+          "dF": 0.022358392637179435,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.1318662210745531
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 48.74622613230625,
+          "dQA": 0.0,
+          "dF": 0.016179007462482888,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]"
+          ],
+          "alignment_distance": 0.12601475218263478
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 53.41533174531829,
+          "dQA": 6.78083980577741,
+          "dF": 0.07018466675258192,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]",
+            "record9:Complexity_ranked_refactoring[8]"
+          ],
+          "alignment_distance": 0.5700653226329266
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 54.495588672785324,
+          "dQA": 6.3205533358705575,
+          "dF": 0.007366950971619286,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[2]",
+            "record9:Complexity_ranked_refactoring[8]"
+          ],
+          "alignment_distance": 0.5519395334056222
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 61.43481532521639,
+          "dQA": 0.2211874553141628,
+          "dF": 0.031526157447290655,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[8]"
+          ],
+          "alignment_distance": 0.13213225561598033
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 68.71579308682254,
+          "dQA": 5.592785167430889,
+          "dF": 0.05198721775330183,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[1]",
+            "record9:Complexity_ranked_refactoring[8]",
+            "record9:Complexity_ranked_refactoring[22]",
+            "record9:Complexity_ranked_refactoring[54]"
+          ],
+          "alignment_distance": 0.3811773582733012
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 68.87706540168017,
+          "dQA": 5.525307304968856,
+          "dF": 0.03606494744562919,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[1]",
+            "record9:Complexity_ranked_refactoring[8]",
+            "record9:Complexity_ranked_refactoring[22]",
+            "record9:Complexity_ranked_refactoring[54]"
+          ],
+          "alignment_distance": 0.38187285591881615
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 67.67993684955492,
+          "dQA": 6.305788425305805,
+          "dF": 0.05386010285133519,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[1]",
+            "record9:Complexity_ranked_refactoring[54]"
+          ],
+          "alignment_distance": 0.27005305101663485
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 67.88463392293949,
+          "dQA": 0.28225561262355,
+          "dF": 0.07307508228436843,
+          "class": "overlap",
+          "matched_original": "record9:Complexity_ranked_refactoring[22]",
+          "dominated_by": null,
+          "alignment_distance": 0.004980250101055051
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 80.42792007896885,
+          "dQA": 6.535291931723941,
+          "dF": 0.008784104095160164,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[1]",
+            "record9:Complexity_ranked_refactoring[20]",
+            "record9:Complexity_ranked_refactoring[22]",
+            "record9:Complexity_ranked_refactoring[23]",
+            "record9:Complexity_ranked_refactoring[38]",
+            "record9:Complexity_ranked_refactoring[54]",
+            "record9:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.28130222820751805
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 91.97853384783623,
+          "dQA": 0.15832579130349486,
+          "dF": 0.061431939677705896,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[20]"
+          ],
+          "alignment_distance": 0.22164736906367385
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 66.86846794432577,
+          "dQA": 0.4672469633458836,
+          "dF": 0.022269883991882386,
+          "class": "overlap",
+          "matched_original": "record9:Complexity_ranked_refactoring[54]",
+          "dominated_by": null,
+          "alignment_distance": 0.007969899459958218
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 73.71617992423987,
+          "dQA": 5.528517184706287,
+          "dF": 0.04617753383158081,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[38]",
+            "record9:Complexity_ranked_refactoring[54]",
+            "record9:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.1319254812106518
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 78.18891229780903,
+          "dQA": 5.801627550642628,
+          "dF": 0.12599147864438606,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[38]",
+            "record9:Complexity_ranked_refactoring[54]",
+            "record9:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.13370591043635585
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 85.20615543902954,
+          "dQA": 5.705286640761473,
+          "dF": 0.056929277854360485,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record9:Complexity_ranked_refactoring[38]",
+            "record9:Complexity_ranked_refactoring[54]",
+            "record9:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.17895674473035902
+        }
+      ],
+      "runtime": "C2",
+      "label": "$M_S,T_L,U_H$",
+      "runtime_config": {
+        "runtime": "C2",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 100
+      }
+    },
+    "C3": {
+      "n_original": 14,
+      "n_direct": 28,
+      "N_overlap": 4,
+      "N_nondominated": 5,
+      "N_dominated": 23,
+      "N_new_nondominated": 1,
+      "frac_direct_overlap": 0.14285714285714285,
+      "frac_direct_dominated": 0.8214285714285714,
+      "frac_direct_new_nondominated": 0.03571428571428571,
+      "ref_matched": 4,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 10,
+      "union_front_size": 15,
+      "union_from_original": 14,
+      "union_from_direct_new": 1,
+      "union_share_direct_new": 0.06666666666666667,
+      "hv_original": 1.0146342155509822,
+      "hv_direct": 0.9735126520234052,
+      "hv_union": 1.0184904592360353,
+      "hv_gain_union_vs_original": 0.003800624526503899,
+      "hv_direct_over_original": 0.9594715387108776,
+      "alignment_direct_mean": 0.19603599505500144,
+      "alignment_direct_median": 0.14365200118119098,
+      "alignment_direct_max": 0.7768440070137755,
+      "alignment_original_to_direct_mean": 0.12794880923794777,
+      "original_by_strategy": {
+        "User_interacting": {
+          "n": 1,
+          "matched_by_direct": 1,
+          "dominated_by_direct": 0
+        },
+        "Complexity_ranked_refactoring": {
+          "n": 13,
+          "matched_by_direct": 3,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s4+s5+s7",
+          "services": [
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "coverage": 0.3,
+          "dL": 26.173862597536598,
+          "dQA": 0.0,
+          "dF": 0.003492921698135799,
+          "class": "overlap",
+          "matched_original": "record10:User_interacting",
+          "dominated_by": null,
+          "alignment_distance": 0.006320470576457507
+        },
+        {
+          "state": "s1+s6+s9",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Shipment"
+          ],
+          "coverage": 0.3,
+          "dL": 35.43892512208302,
+          "dQA": 0.0,
+          "dF": 0.025113408869401863,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:User_interacting",
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.08999853093317692
+        },
+        {
+          "state": "s2+s4+s6+s7",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 34.755922319555246,
+          "dQA": 0.41543756266043613,
+          "dF": 0.047345650289421295,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.17149092828073306
+        },
+        {
+          "state": "s1+s2+s3+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 41.63596497620818,
+          "dQA": 0.12811400644985485,
+          "dF": 0.04910120054203906,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.20470067151710963
+        },
+        {
+          "state": "s2+s4+s5+s8",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 41.80798643184286,
+          "dQA": 0.1940067757805885,
+          "dF": 0.020407341731471733,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.20640020534414566
+        },
+        {
+          "state": "s1+s2+s4+s5+s6",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory"
+          ],
+          "coverage": 0.5,
+          "dL": 29.9,
+          "dQA": 0.0,
+          "dF": 0.026263379078937624,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.1433830983191711
+        },
+        {
+          "state": "s1+s4+s5+s9+s10",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 37.18602908426338,
+          "dQA": 9.108136965769106,
+          "dF": 0.03725060964742407,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.7768440070137755
+        },
+        {
+          "state": "s1+s2+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 38.994249852579635,
+          "dQA": 0.0,
+          "dF": 0.05976689818661957,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.1590262544596049
+        },
+        {
+          "state": "s1+s2+s5+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 36.31072950609484,
+          "dQA": 0.0,
+          "dF": 0.00618866544661745,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.04562908574620242
+        },
+        {
+          "state": "s2+s3+s4+s7+s8+s10",
+          "services": [
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 41.147335339511464,
+          "dQA": 9.351589957737387,
+          "dF": 0.008423639647821324,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[15]"
+          ],
+          "alignment_distance": 0.6353529700912276
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 52.85917372266404,
+          "dQA": 0.0,
+          "dF": 0.028343624098452355,
+          "class": "overlap",
+          "matched_original": "record10:Complexity_ranked_refactoring[31]",
+          "dominated_by": null,
+          "alignment_distance": 0.005627031870067356
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 56.29550409701789,
+          "dQA": 0.0,
+          "dF": 0.07318941712182746,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.02540842630509338
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 61.77839000529651,
+          "dQA": 0.302194313577016,
+          "dF": 0.0068249974501899575,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.08159885152606643
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 62.78994486510247,
+          "dQA": 0.4287176769121135,
+          "dF": 0.07677173013729349,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.09575157719579758
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 64.59546590041914,
+          "dQA": 0.11244485475938099,
+          "dF": 0.032508774533484344,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.10108778063524958
+        },
+        {
+          "state": "s2+s3+s4+s5+s7+s8+s10",
+          "services": [
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 65.22931502156683,
+          "dQA": 8.151160550575648,
+          "dF": 0.06068435422536039,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[11]",
+            "record10:Complexity_ranked_refactoring[17]",
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.43276858939948787
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 66.75062593323963,
+          "dQA": 0.0,
+          "dF": 0.07152990334706083,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.11983459058951063
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 66.79864793965751,
+          "dQA": 0.0,
+          "dF": 0.04679228056134677,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.1202683047000026
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 67.65955749042675,
+          "dQA": 9.165899991135191,
+          "dF": 0.07524591841182188,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[11]",
+            "record10:Complexity_ranked_refactoring[17]",
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.4347752637952812
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 69.03011413391097,
+          "dQA": 8.852995606550122,
+          "dF": 0.09313923068499963,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[11]",
+            "record10:Complexity_ranked_refactoring[17]",
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.43021172571100824
+        },
+        {
+          "state": "s1+s2+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 70.42034584495322,
+          "dQA": 8.475920076945496,
+          "dF": 0.03643555184728731,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[11]",
+            "record10:Complexity_ranked_refactoring[17]",
+            "record10:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.42859720332489976
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 54.40521995403399,
+          "dQA": 0.5403955793197922,
+          "dF": 0.11287782799753127,
+          "class": "overlap",
+          "matched_original": "record10:Complexity_ranked_refactoring[17]",
+          "dominated_by": null,
+          "alignment_distance": 0.0011741305190389943
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 83.15414031661012,
+          "dQA": 0.15792910499316692,
+          "dF": 0.04265569314484152,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[13]"
+          ],
+          "alignment_distance": 0.14392090404321084
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 88.2965690185018,
+          "dQA": 0.4479463042768847,
+          "dF": 0.07331034521796922,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[13]",
+            "record10:Complexity_ranked_refactoring[38]",
+            "record10:Complexity_ranked_refactoring[54]"
+          ],
+          "alignment_distance": 0.15424578580268658
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 96.435177967404,
+          "dQA": 0.3713455869688511,
+          "dF": 0.05924315934683777,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[13]",
+            "record10:Complexity_ranked_refactoring[38]",
+            "record10:Complexity_ranked_refactoring[54]"
+          ],
+          "alignment_distance": 0.1840572983401079
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 103.71120095004345,
+          "dQA": 0.10770229774069506,
+          "dF": 0.02618493297836154,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[38]"
+          ],
+          "alignment_distance": 0.22659780391364187
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 72.66853383999705,
+          "dQA": 0.8759963422559055,
+          "dF": 0.03880331007734634,
+          "class": "overlap",
+          "matched_original": "record10:Complexity_ranked_refactoring[36]",
+          "dominated_by": null,
+          "alignment_distance": 0.004893914319746263
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 1.0,
+          "dL": 136.1967638242582,
+          "dQA": 8.211491038841773,
+          "dF": 0.11075450693921912,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record10:Complexity_ranked_refactoring[52]"
+          ],
+          "alignment_distance": 0.059042457267539185
+        }
+      ],
+      "runtime": "C3",
+      "label": "$M_S,T_H,U_L$",
+      "runtime_config": {
+        "runtime": "C3",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 20
+      }
+    },
+    "C4": {
+      "n_original": 8,
+      "n_direct": 28,
+      "N_overlap": 3,
+      "N_nondominated": 3,
+      "N_dominated": 25,
+      "N_new_nondominated": 0,
+      "frac_direct_overlap": 0.10714285714285714,
+      "frac_direct_dominated": 0.8928571428571429,
+      "frac_direct_new_nondominated": 0.0,
+      "ref_matched": 3,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 5,
+      "union_front_size": 8,
+      "union_from_original": 8,
+      "union_from_direct_new": 0,
+      "union_share_direct_new": 0.0,
+      "hv_original": 0.9040749709890396,
+      "hv_direct": 0.8761837234102257,
+      "hv_union": 0.9040749709890396,
+      "hv_gain_union_vs_original": 0.0,
+      "hv_direct_over_original": 0.9691494085404206,
+      "alignment_direct_mean": 0.31719106050059176,
+      "alignment_direct_median": 0.2503614820940836,
+      "alignment_direct_max": 0.9971135380415211,
+      "alignment_original_to_direct_mean": 0.17281762889131555,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 8,
+          "matched_by_direct": 3,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1+s2+s5+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 29.00739044787395,
+          "dQA": 0.38525342520928646,
+          "dF": 0.023456982187993625,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.3368584821639203
+        },
+        {
+          "state": "s2+s6+s9+s10",
+          "services": [
+            "Pricing",
+            "Inventory",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.4,
+          "dL": 36.97845192735766,
+          "dQA": 9.107382235760474,
+          "dF": 0.05228531844757797,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.9971135380415211
+        },
+        {
+          "state": "s2+s4+s6+s8",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 38.446999345194556,
+          "dQA": 0.05443946377290723,
+          "dF": 0.004834878072008318,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.36808252527137436
+        },
+        {
+          "state": "s1+s4+s5+s7",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 42.31005243823935,
+          "dQA": 0.0,
+          "dF": 0.026951244056959856,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.3930041462101508
+        },
+        {
+          "state": "s1+s2+s6+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 43.58373695295661,
+          "dQA": 0.0,
+          "dF": 0.032966394548642246,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.40237938468217543
+        },
+        {
+          "state": "s1+s2+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 31.91730736092449,
+          "dQA": 0.0,
+          "dF": 0.06625378698311343,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.17994816283911283
+        },
+        {
+          "state": "s2+s7+s8+s9+s10",
+          "services": [
+            "Pricing",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 33.120286037691535,
+          "dQA": 9.794717844581161,
+          "dF": 0.0614459878376806,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.9820327074367698
+        },
+        {
+          "state": "s1+s2+s5+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 38.35385319869345,
+          "dQA": 0.34755190348429754,
+          "dF": 0.06479883522738863,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.23019276313351883
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 41.35443890257103,
+          "dQA": 0.0,
+          "dF": 0.020881579838542285,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.2567345623576952
+        },
+        {
+          "state": "s1+s2+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 47.73795554491679,
+          "dQA": 0.0,
+          "dF": 0.031147238790877392,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.3271216759705573
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 27.43923921552846,
+          "dQA": 0.0,
+          "dF": 0.03228940487984623,
+          "class": "overlap",
+          "matched_original": "record11:Complexity_ranked_refactoring[25]",
+          "dominated_by": null,
+          "alignment_distance": 0.0073811053379653465
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 31.070126483266094,
+          "dQA": 7.727294349131513,
+          "dF": 0.07957735444783952,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.7909387949845392
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 33.4721168732266,
+          "dQA": 0.0,
+          "dF": 0.0861958083567592,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.08884454228105136
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 35.870734383465845,
+          "dQA": 0.0,
+          "dF": 0.013582881521199804,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.12123366690495635
+        },
+        {
+          "state": "s1+s2+s5+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 37.91385516587194,
+          "dQA": 8.221794076128047,
+          "dF": 0.015859595564133327,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.8096887795001262
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 38.74263236014457,
+          "dQA": 0.0,
+          "dF": 0.020876118013758216,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[25]"
+          ],
+          "alignment_distance": 0.16001361455259516
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 57.98808758767783,
+          "dQA": 0.0,
+          "dF": 0.024500288786490413,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.03498621370361127
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 67.21341609717474,
+          "dQA": 9.07604416892902,
+          "dF": 0.05092108668584244,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[3]",
+            "record11:Complexity_ranked_refactoring[11]",
+            "record11:Complexity_ranked_refactoring[22]",
+            "record11:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.5029946555610304
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 69.33328699967574,
+          "dQA": 0.0,
+          "dF": 0.061857967891886835,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.18818324327153163
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 75.23475246869751,
+          "dQA": 7.679788733507928,
+          "dF": 0.02758839502634648,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[3]",
+            "record11:Complexity_ranked_refactoring[11]",
+            "record11:Complexity_ranked_refactoring[22]",
+            "record11:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.5120052884858776
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 75.86542537765881,
+          "dQA": 0.43748322373663934,
+          "dF": 0.00042982835543171227,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[3]",
+            "record11:Complexity_ranked_refactoring[11]",
+            "record11:Complexity_ranked_refactoring[31]"
+          ],
+          "alignment_distance": 0.2644646412292869
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 57.64258252932044,
+          "dQA": 0.6261210581368225,
+          "dF": 0.05027358013503935,
+          "class": "overlap",
+          "matched_original": "record11:Complexity_ranked_refactoring[22]",
+          "dominated_by": null,
+          "alignment_distance": 0.0034313197742988485
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 62.83437295122765,
+          "dQA": 0.19399839232384458,
+          "dF": 0.04431042874736704,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[3]"
+          ],
+          "alignment_distance": 0.027677687692704265
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 68.19119315008544,
+          "dQA": 8.925205657123293,
+          "dF": 0.06796094684476704,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[3]",
+            "record11:Complexity_ranked_refactoring[11]",
+            "record11:Complexity_ranked_refactoring[22]"
+          ],
+          "alignment_distance": 0.3364882865876692
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 70.16253365163308,
+          "dQA": 0.09279339061175262,
+          "dF": 0.11437175106301144,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[11]"
+          ],
+          "alignment_distance": 0.12614716241502108
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 74.19519973043732,
+          "dQA": 0.11361734890306682,
+          "dF": 0.08285923885631735,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[11]"
+          ],
+          "alignment_distance": 0.18053134059176845
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 79.57152592682372,
+          "dQA": 0.25606802946732765,
+          "dF": 0.06185897196849341,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record11:Complexity_ranked_refactoring[3]",
+            "record11:Complexity_ranked_refactoring[11]"
+          ],
+          "alignment_distance": 0.243988401830472
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 65.85342322976298,
+          "dQA": 0.0,
+          "dF": 0.08337502117023224,
+          "class": "overlap",
+          "matched_original": "record11:Complexity_ranked_refactoring[11]",
+          "dominated_by": null,
+          "alignment_distance": 0.008883001205268092
+        }
+      ],
+      "runtime": "C4",
+      "label": "$M_S,T_H,U_H$",
+      "runtime_config": {
+        "runtime": "C4",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 100
+      }
+    },
+    "C5": {
+      "n_original": 5,
+      "n_direct": 28,
+      "N_overlap": 2,
+      "N_nondominated": 2,
+      "N_dominated": 26,
+      "N_new_nondominated": 0,
+      "frac_direct_overlap": 0.07142857142857142,
+      "frac_direct_dominated": 0.9285714285714286,
+      "frac_direct_new_nondominated": 0.0,
+      "ref_matched": 2,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 3,
+      "union_front_size": 5,
+      "union_from_original": 5,
+      "union_from_direct_new": 0,
+      "union_share_direct_new": 0.0,
+      "hv_original": 1.0057251562771827,
+      "hv_direct": 0.9707645228748998,
+      "hv_union": 1.0057251562771827,
+      "hv_gain_union_vs_original": 0.0,
+      "hv_direct_over_original": 0.9652383822915457,
+      "alignment_direct_mean": 0.16648970828197132,
+      "alignment_direct_median": 0.13893290154513552,
+      "alignment_direct_max": 0.4928322595015155,
+      "alignment_original_to_direct_mean": 0.05622891636423105,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 5,
+          "matched_by_direct": 2,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1+s2",
+          "services": [
+            "Notification",
+            "Pricing"
+          ],
+          "coverage": 0.2,
+          "dL": 43.33703682105219,
+          "dQA": 0.0,
+          "dF": 0.16918277982115323,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.4928322595015155
+        },
+        {
+          "state": "s1+s5+s7",
+          "services": [
+            "Notification",
+            "Subscription",
+            "Catalog"
+          ],
+          "coverage": 0.3,
+          "dL": 31.74041787348591,
+          "dQA": 0.0,
+          "dF": 0.19653149777623,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.29176033373545607
+        },
+        {
+          "state": "s2+s5+s6+s7",
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 35.1347226756901,
+          "dQA": 0.0,
+          "dF": 0.27967836009262176,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.18215587088197568
+        },
+        {
+          "state": "s1+s5+s6+s10",
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Order"
+          ],
+          "coverage": 0.4,
+          "dL": 39.8266472513093,
+          "dQA": 0.0,
+          "dF": 0.2861508976665218,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.23576842966092607
+        },
+        {
+          "state": "s1+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 43.09469963747484,
+          "dQA": 0.0,
+          "dF": 0.2644460080849368,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.278853761587613
+        },
+        {
+          "state": "s1+s2+s3+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 27.425863471605357,
+          "dQA": 0.0,
+          "dF": 0.30474173926852877,
+          "class": "overlap",
+          "matched_original": "record12:Complexity_ranked_refactoring[14]",
+          "dominated_by": null,
+          "alignment_distance": 0.009459715834825024
+        },
+        {
+          "state": "s1+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 34.99861346448287,
+          "dQA": 0.0,
+          "dF": 0.29184557044445203,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.11085346424603341
+        },
+        {
+          "state": "s1+s5+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 36.29461418708809,
+          "dQA": 0.0,
+          "dF": 0.2915296012780291,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.13144386647380782
+        },
+        {
+          "state": "s1+s2+s4+s5+s6",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory"
+          ],
+          "coverage": 0.5,
+          "dL": 40.73404528007834,
+          "dQA": 0.0,
+          "dF": 0.2985218254532156,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.2019759813660019
+        },
+        {
+          "state": "s1+s2+s5+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 49.08672741175951,
+          "dQA": 0.0,
+          "dF": 0.2920354104413079,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.3093262954712865
+        },
+        {
+          "state": "s1+s2+s4+s5+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 49.15644626493597,
+          "dQA": 0.0,
+          "dF": 0.2752487630053446,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[14]",
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.30890353373006574
+        },
+        {
+          "state": "s1+s2+s5+s6+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 35.86514917376668,
+          "dQA": 0.0,
+          "dF": 0.38877340806052874,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.11510309549645983
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 38.67836623259318,
+          "dQA": 0.0,
+          "dF": 0.34525014946598004,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.15979849557218892
+        },
+        {
+          "state": "s2+s5+s7+s8+s9+s10",
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.6,
+          "dL": 42.382637361808946,
+          "dQA": 0.0,
+          "dF": 0.3187942644000373,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.21865064833793918
+        },
+        {
+          "state": "s1+s4+s5+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 48.33592053756967,
+          "dQA": 0.0,
+          "dF": 0.35805818084035845,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.19346424904076376
+        },
+        {
+          "state": "s1+s2+s4+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 60.6511182034072,
+          "dQA": 0.0,
+          "dF": 0.3681903678180177,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.06519782612218444
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 62.902003507008246,
+          "dQA": 0.0,
+          "dF": 0.4053426886506467,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.10095909767191474
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 64.58856954699816,
+          "dQA": 0.0,
+          "dF": 0.4029294950374748,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.12775466386364392
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 70.3749360309327,
+          "dQA": 0.0,
+          "dF": 0.43591590068555464,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[40]",
+            "record12:Complexity_ranked_refactoring[50]"
+          ],
+          "alignment_distance": 0.1432234090783185
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 71.03520561111924,
+          "dQA": 0.0,
+          "dF": 0.40909898103803444,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[40]",
+            "record12:Complexity_ranked_refactoring[50]"
+          ],
+          "alignment_distance": 0.1443528585676032
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 75.16009881476555,
+          "dQA": 0.0,
+          "dF": 0.36562524609227914,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[40]",
+            "record12:Complexity_ranked_refactoring[50]"
+          ],
+          "alignment_distance": 0.16688070501744098
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 69.28353023815883,
+          "dQA": 0.0,
+          "dF": 0.4266362146223003,
+          "class": "overlap",
+          "matched_original": "record12:Complexity_ranked_refactoring[50]",
+          "dominated_by": null,
+          "alignment_distance": 0.007103579691474793
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 76.57529360148901,
+          "dQA": 0.0,
+          "dF": 0.44009834894451527,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[50]"
+          ],
+          "alignment_distance": 0.1087453839564051
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 76.78662501586899,
+          "dQA": 0.0,
+          "dF": 0.4607527662827121,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[50]"
+          ],
+          "alignment_distance": 0.1121029429064504
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 78.20530273749469,
+          "dQA": 0.0,
+          "dF": 0.48643744191371774,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[50]"
+          ],
+          "alignment_distance": 0.13464239401195255
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 88.19233259369398,
+          "dQA": 0.0,
+          "dF": 0.5081823351169606,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[49]"
+          ],
+          "alignment_distance": 0.08428036467621114
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 89.63962668698221,
+          "dQA": 0.0,
+          "dF": 0.49793211705854074,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[49]"
+          ],
+          "alignment_distance": 0.10727446259830353
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 90.3678452876302,
+          "dQA": 0.0,
+          "dF": 0.4692282812887054,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record12:Complexity_ranked_refactoring[49]"
+          ],
+          "alignment_distance": 0.11884414279643463
+        }
+      ],
+      "runtime": "C5",
+      "label": "$M_L,T_L,U_L$",
+      "runtime_config": {
+        "runtime": "C5",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 20
+      }
+    },
+    "C6": {
+      "n_original": 5,
+      "n_direct": 25,
+      "N_overlap": 3,
+      "N_nondominated": 4,
+      "N_dominated": 21,
+      "N_new_nondominated": 1,
+      "frac_direct_overlap": 0.12,
+      "frac_direct_dominated": 0.84,
+      "frac_direct_new_nondominated": 0.04,
+      "ref_matched": 3,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 2,
+      "union_front_size": 6,
+      "union_from_original": 5,
+      "union_from_direct_new": 1,
+      "union_share_direct_new": 0.16666666666666666,
+      "hv_original": 0.9657374864734661,
+      "hv_direct": 0.961874902226376,
+      "hv_union": 0.9801379794141616,
+      "hv_gain_union_vs_original": 0.014911394806968705,
+      "hv_direct_over_original": 0.9960003786730958,
+      "alignment_direct_mean": 0.17932622438306503,
+      "alignment_direct_median": 0.16432924843257338,
+      "alignment_direct_max": 0.5186534050413728,
+      "alignment_original_to_direct_mean": 0.032669489487164326,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 5,
+          "matched_by_direct": 3,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s5+s6",
+          "services": [
+            "Subscription",
+            "Inventory"
+          ],
+          "coverage": 0.2,
+          "dL": 29.317897483547213,
+          "dQA": 0.0,
+          "dF": 0.5193102721704714,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]"
+          ],
+          "alignment_distance": 0.43807083913076506
+        },
+        {
+          "state": "s4+s7",
+          "services": [
+            "Cart",
+            "Catalog"
+          ],
+          "coverage": 0.2,
+          "dL": 42.26853477252358,
+          "dQA": 0.0,
+          "dF": 0.4665989459159934,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.5186534050413728
+        },
+        {
+          "state": "s2+s4+s6+s8",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 21.3,
+          "dQA": 0.0,
+          "dF": 0.7383834656416269,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.1468336630003262
+        },
+        {
+          "state": "s1+s2+s4+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 40.28387252214577,
+          "dQA": 0.0,
+          "dF": 0.6985884661556165,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.2977568612425315
+        },
+        {
+          "state": "s1+s4+s6+s7",
+          "services": [
+            "Notification",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 44.73085728892411,
+          "dQA": 0.0,
+          "dF": 0.7002187616748168,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.3599590065614363
+        },
+        {
+          "state": "s1+s2+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 22.99952007876171,
+          "dQA": 0.0,
+          "dF": 0.8592635838243001,
+          "class": "overlap",
+          "matched_original": "record13:Complexity_ranked_refactoring[12]",
+          "dominated_by": null,
+          "alignment_distance": 0.007513892907507921
+        },
+        {
+          "state": "s1+s2+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 37.1949343251343,
+          "dQA": 0.0,
+          "dF": 0.851475689171718,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.1821654004982635
+        },
+        {
+          "state": "s1+s6+s7+s9+s10",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 38.17615890364601,
+          "dQA": 0.0,
+          "dF": 0.9078855378121561,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.19200568608841703
+        },
+        {
+          "state": "s4+s6+s7+s8+s10",
+          "services": [
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 42.138918376698086,
+          "dQA": 0.0,
+          "dF": 0.8411438610526432,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.2376406798676017
+        },
+        {
+          "state": "s1+s4+s5+s7+s10",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 45.41808662181707,
+          "dQA": 0.0,
+          "dF": 0.8273095721045248,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[12]",
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.2800706332011199
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 29.73252452458513,
+          "dQA": 0.0,
+          "dF": 1.0550985572874703,
+          "class": "overlap",
+          "matched_original": "record13:Complexity_ranked_refactoring[51]",
+          "dominated_by": null,
+          "alignment_distance": 0.003005354794341275
+        },
+        {
+          "state": "s2+s3+s4+s5+s7+s8",
+          "services": [
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 37.41421505096856,
+          "dQA": 0.0,
+          "dF": 1.0128257395042124,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.11644098076649936
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 40.051479608647725,
+          "dQA": 0.0,
+          "dF": 0.9746602538899091,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.15744908780196545
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 40.4939483079844,
+          "dQA": 0.0,
+          "dF": 1.0143172425882114,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[51]"
+          ],
+          "alignment_distance": 0.16432924843257338
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 60.736869652864804,
+          "dQA": 0.0,
+          "dF": 1.0977042491422169,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.10547683293960397
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 65.54548617752785,
+          "dQA": 0.0,
+          "dF": 1.1478109440938307,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.1674253032928023
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 66.68215074084752,
+          "dQA": 0.0,
+          "dF": 1.1928501242718972,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.15892540845578043
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 68.92546385514486,
+          "dQA": 0.0,
+          "dF": 1.181332503028967,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.14702364884294683
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 70.57695691252219,
+          "dQA": 0.0,
+          "dF": 1.1646196785907803,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[40]"
+          ],
+          "alignment_distance": 0.14314499632598696
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 73.7257062776628,
+          "dQA": 0.0,
+          "dF": 1.2561115197229362,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[8]",
+            "record13:Complexity_ranked_refactoring[20]"
+          ],
+          "alignment_distance": 0.03988802601027164
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 81.97724643600121,
+          "dQA": 0.0,
+          "dF": 1.266669979176118,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[8]",
+            "record13:Complexity_ranked_refactoring[20]"
+          ],
+          "alignment_distance": 0.16819523016819204
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 83.19800398429493,
+          "dQA": 0.0,
+          "dF": 1.2467042034534337,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[8]",
+            "record13:Complexity_ranked_refactoring[20]"
+          ],
+          "alignment_distance": 0.18717738198114342
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 85.6108094552697,
+          "dQA": 0.0,
+          "dF": 1.3071937908402032,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[8]",
+            "record13:Complexity_ranked_refactoring[20]"
+          ],
+          "alignment_distance": 0.22469526569947795
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 72.04787777941303,
+          "dQA": 0.0,
+          "dF": 1.418259239749288,
+          "class": "overlap",
+          "matched_original": "record13:Complexity_ranked_refactoring[8]",
+          "dominated_by": null,
+          "alignment_distance": 0.007463340784096828
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 73.61591004234543,
+          "dQA": 0.0,
+          "dF": 1.4429054891338178,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record13:Complexity_ranked_refactoring[8]"
+          ],
+          "alignment_distance": 0.031845435741601924
+        }
+      ],
+      "runtime": "C6",
+      "label": "$M_L,T_L,U_H$",
+      "runtime_config": {
+        "runtime": "C6",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 100
+      }
+    },
+    "C7": {
+      "n_original": 5,
+      "n_direct": 28,
+      "N_overlap": 2,
+      "N_nondominated": 2,
+      "N_dominated": 26,
+      "N_new_nondominated": 0,
+      "frac_direct_overlap": 0.07142857142857142,
+      "frac_direct_dominated": 0.9285714285714286,
+      "frac_direct_new_nondominated": 0.0,
+      "ref_matched": 2,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 3,
+      "union_front_size": 5,
+      "union_from_original": 5,
+      "union_from_direct_new": 0,
+      "union_share_direct_new": 0.0,
+      "hv_original": 0.9609594623061259,
+      "hv_direct": 0.9215890653273046,
+      "hv_union": 0.9609594623061259,
+      "hv_gain_union_vs_original": 0.0,
+      "hv_direct_over_original": 0.959030116749837,
+      "alignment_direct_mean": 0.18159236089371555,
+      "alignment_direct_median": 0.17369802759713263,
+      "alignment_direct_max": 0.3977292578241951,
+      "alignment_original_to_direct_mean": 0.03747008820116673,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 5,
+          "matched_by_direct": 2,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s2+s5+s10",
+          "services": [
+            "Pricing",
+            "Subscription",
+            "Order"
+          ],
+          "coverage": 0.3,
+          "dL": 30.18229926447805,
+          "dQA": 0.0,
+          "dF": 0.2109153540271769,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.34811789753803934
+        },
+        {
+          "state": "s2+s7+s10",
+          "services": [
+            "Pricing",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.3,
+          "dL": 33.867492355639044,
+          "dQA": 0.0,
+          "dF": 0.20905825782508328,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.3667157392051001
+        },
+        {
+          "state": "s2+s6+s7",
+          "services": [
+            "Pricing",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.3,
+          "dL": 38.36748319545755,
+          "dQA": 0.0,
+          "dF": 0.22307194112832907,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.3977292578241951
+        },
+        {
+          "state": "s1+s4+s5+s6",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory"
+          ],
+          "coverage": 0.4,
+          "dL": 38.389504148926065,
+          "dQA": 0.0,
+          "dF": 0.27066579392709067,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.27384567419655126
+        },
+        {
+          "state": "s1+s6+s8+s10",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.4,
+          "dL": 40.50372827666517,
+          "dQA": 0.0,
+          "dF": 0.22561168241863166,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.2983065365292531
+        },
+        {
+          "state": "s1+s2+s4+s5+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 26.47979596436161,
+          "dQA": 0.0,
+          "dF": 0.2791510139813023,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]"
+          ],
+          "alignment_distance": 0.047631329265713604
+        },
+        {
+          "state": "s1+s2+s6+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.5,
+          "dL": 30.76607876784969,
+          "dQA": 0.0,
+          "dF": 0.29205474957220134,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.10869013265542009
+        },
+        {
+          "state": "s1+s2+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 34.95483435965588,
+          "dQA": 0.0,
+          "dF": 0.3242660851637956,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.1683596448769411
+        },
+        {
+          "state": "s4+s5+s6+s7+s9",
+          "services": [
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 37.71579219878111,
+          "dQA": 0.0,
+          "dF": 0.27599343867161197,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.19993411077122392
+        },
+        {
+          "state": "s1+s2+s4+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 42.30153977508391,
+          "dQA": 0.0,
+          "dF": 0.2994225474331156,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.24221732115838782
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 43.894399900763396,
+          "dQA": 0.0,
+          "dF": 0.3184803193980337,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.2591529654887043
+        },
+        {
+          "state": "s1+s2+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 44.495901606328886,
+          "dQA": 0.0,
+          "dF": 0.33916828693624557,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[6]",
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.26577154839940925
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 30.428681694648155,
+          "dQA": 0.0,
+          "dF": 0.37320913093055397,
+          "class": "overlap",
+          "matched_original": "record14:Complexity_ranked_refactoring[16]",
+          "dominated_by": null,
+          "alignment_distance": 0.006628829452430235
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 41.39922903493071,
+          "dQA": 0.0,
+          "dF": 0.3477792049999084,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.16290608035679716
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 42.6635882345838,
+          "dQA": 0.0,
+          "dF": 0.3254915956810247,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.18091708507229576
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 43.286458642104094,
+          "dQA": 0.0,
+          "dF": 0.35841112253458207,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[16]"
+          ],
+          "alignment_distance": 0.1897899764548006
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 65.93866990796572,
+          "dQA": 0.0,
+          "dF": 0.38754247394038893,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]",
+            "record14:Complexity_ranked_refactoring[58]"
+          ],
+          "alignment_distance": 0.07284922582503506
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 81.62139268982625,
+          "dQA": 0.0,
+          "dF": 0.4246852594238646,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]",
+            "record14:Complexity_ranked_refactoring[37]",
+            "record14:Complexity_ranked_refactoring[58]"
+          ],
+          "alignment_distance": 0.2962521907842406
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 62.51203709246098,
+          "dQA": 0.0,
+          "dF": 0.4678502368855703,
+          "class": "overlap",
+          "matched_original": "record14:Complexity_ranked_refactoring[36]",
+          "dominated_by": null,
+          "alignment_distance": 0.0023026760184182704
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 65.0645267388426,
+          "dQA": 0.0,
+          "dF": 0.4379615729779009,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.03866331077304708
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 72.50901014300166,
+          "dQA": 0.0,
+          "dF": 0.4879611983088469,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.14471120106684132
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 77.19702000704648,
+          "dQA": 0.0,
+          "dF": 0.4164430500390901,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.17567947405709405
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 77.82743651773062,
+          "dQA": 0.0,
+          "dF": 0.4181725717942988,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.1730498567030337
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 79.31649906303173,
+          "dQA": 0.0,
+          "dF": 0.4476063985804952,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.1685842553789058
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 84.33931853144645,
+          "dQA": 0.0,
+          "dF": 0.43701899838708247,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[36]",
+            "record14:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.17295040554473895
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 85.16362906199538,
+          "dQA": 0.0,
+          "dF": 0.4986122641706862,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.05793838044423649
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 87.45257562878382,
+          "dQA": 0.0,
+          "dF": 0.5388199197651794,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.09054480069194981
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 93.33537172622388,
+          "dQA": 0.0,
+          "dF": 0.5088209717514727,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record14:Complexity_ranked_refactoring[37]"
+          ],
+          "alignment_distance": 0.17434619849123156
+        }
+      ],
+      "runtime": "C7",
+      "label": "$M_L,T_H,U_L$",
+      "runtime_config": {
+        "runtime": "C7",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 20
+      }
+    },
+    "C8": {
+      "n_original": 5,
+      "n_direct": 24,
+      "N_overlap": 3,
+      "N_nondominated": 4,
+      "N_dominated": 20,
+      "N_new_nondominated": 1,
+      "frac_direct_overlap": 0.125,
+      "frac_direct_dominated": 0.8333333333333334,
+      "frac_direct_new_nondominated": 0.041666666666666664,
+      "ref_matched": 3,
+      "ref_dominated_by_direct": 0,
+      "ref_unmatched_nondominated": 2,
+      "union_front_size": 6,
+      "union_from_original": 5,
+      "union_from_direct_new": 1,
+      "union_share_direct_new": 0.16666666666666666,
+      "hv_original": 0.9863958342352944,
+      "hv_direct": 0.9788512422372171,
+      "hv_union": 0.9942326671232282,
+      "hv_gain_union_vs_original": 0.007944916853799692,
+      "hv_direct_over_original": 0.9923513545615019,
+      "alignment_direct_mean": 0.16598528517988057,
+      "alignment_direct_median": 0.16578842435866892,
+      "alignment_direct_max": 0.42149231699074197,
+      "alignment_original_to_direct_mean": 0.016900893267798946,
+      "original_by_strategy": {
+        "Complexity_ranked_refactoring": {
+          "n": 5,
+          "matched_by_direct": 3,
+          "dominated_by_direct": 0
+        }
+      },
+      "direct_points": [
+        {
+          "state": "s1+s5+s6",
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory"
+          ],
+          "coverage": 0.3,
+          "dL": 44.91958114689611,
+          "dQA": 0.0,
+          "dF": 0.6029473426261538,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.42149231699074197
+        },
+        {
+          "state": "s1+s2+s5+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Procurement"
+          ],
+          "coverage": 0.4,
+          "dL": 24.6,
+          "dQA": 0.0,
+          "dF": 0.7552978042841009,
+          "class": "new_nondominated",
+          "matched_original": null,
+          "dominated_by": null,
+          "alignment_distance": 0.1687943952105901
+        },
+        {
+          "state": "s1+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.4,
+          "dL": 29.127893388299675,
+          "dQA": 0.0,
+          "dF": 0.769964374484966,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.1706637418816285
+        },
+        {
+          "state": "s1+s3+s4+s7",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Catalog"
+          ],
+          "coverage": 0.4,
+          "dL": 42.63999306736943,
+          "dQA": 0.0,
+          "dF": 0.698477848645038,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.28082951470047646
+        },
+        {
+          "state": "s1+s5+s6+s9",
+          "services": [
+            "Notification",
+            "Subscription",
+            "Inventory",
+            "Shipment"
+          ],
+          "coverage": 0.4,
+          "dL": 44.2471736144244,
+          "dQA": 0.0,
+          "dF": 0.7560585650204894,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.299250599930991
+        },
+        {
+          "state": "s2+s4+s5+s6+s7",
+          "services": [
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 26.84487620525297,
+          "dQA": 0.0,
+          "dF": 0.9159777137551723,
+          "class": "overlap",
+          "matched_original": "record15:Complexity_ranked_refactoring[53]",
+          "dominated_by": null,
+          "alignment_distance": 0.004734423800467763
+        },
+        {
+          "state": "s1+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 38.12589729518028,
+          "dQA": 0.0,
+          "dF": 0.903230288409809,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.16278245350674775
+        },
+        {
+          "state": "s1+s2+s5+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.5,
+          "dL": 43.78530402331485,
+          "dQA": 0.0,
+          "dF": 0.9000140459830458,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.24207120543424696
+        },
+        {
+          "state": "s1+s2+s4+s5+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Catalog"
+          ],
+          "coverage": 0.5,
+          "dL": 48.400118595992836,
+          "dQA": 0.0,
+          "dF": 0.8728032744594,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.30594982027953677
+        },
+        {
+          "state": "s1+s2+s5+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.5,
+          "dL": 48.44189807727378,
+          "dQA": 0.0,
+          "dF": 0.8428521718337574,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]",
+            "record15:Complexity_ranked_refactoring[53]"
+          ],
+          "alignment_distance": 0.30644084572343516
+        },
+        {
+          "state": "s1+s2+s3+s5+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.6,
+          "dL": 32.950468113631054,
+          "dQA": 0.0,
+          "dF": 1.0389135431020275,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]"
+          ],
+          "alignment_distance": 0.040117863972686615
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Procurement"
+          ],
+          "coverage": 0.6,
+          "dL": 41.145851237824445,
+          "dQA": 0.0,
+          "dF": 0.993251719986461,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]"
+          ],
+          "alignment_distance": 0.1549358529775462
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog"
+          ],
+          "coverage": 0.6,
+          "dL": 50.766094516278166,
+          "dQA": 0.0,
+          "dF": 1.040082356889669,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[35]"
+          ],
+          "alignment_distance": 0.2128053581847442
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 62.75410183940634,
+          "dQA": 0.0,
+          "dF": 1.192165728898216,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[58]"
+          ],
+          "alignment_distance": 0.03563387053888012
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Shipment"
+          ],
+          "coverage": 0.7,
+          "dL": 65.03784765959102,
+          "dQA": 0.0,
+          "dF": 1.134583849506945,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]",
+            "record15:Complexity_ranked_refactoring[58]"
+          ],
+          "alignment_distance": 0.06762933658338754
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.7,
+          "dL": 67.99330223535928,
+          "dQA": 0.0,
+          "dF": 1.1351386817867701,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]",
+            "record15:Complexity_ranked_refactoring[58]"
+          ],
+          "alignment_distance": 0.10903549732566775
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s10",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Order"
+          ],
+          "coverage": 0.7,
+          "dL": 68.52289069000913,
+          "dQA": 0.0,
+          "dF": 1.1896797006464892,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]",
+            "record15:Complexity_ranked_refactoring[58]"
+          ],
+          "alignment_distance": 0.11645507496366525
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.8,
+          "dL": 63.37915203662493,
+          "dQA": 0.0,
+          "dF": 1.3024798665634216,
+          "class": "overlap",
+          "matched_original": "record15:Complexity_ranked_refactoring[36]",
+          "dominated_by": null,
+          "alignment_distance": 0.0037154154556751084
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 66.52947939405156,
+          "dQA": 0.0,
+          "dF": 1.2470003659971896,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.047851759834610985
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement"
+          ],
+          "coverage": 0.8,
+          "dL": 73.4848696106376,
+          "dQA": 0.0,
+          "dF": 1.2427038367297865,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]"
+          ],
+          "alignment_distance": 0.1452973466132138
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 79.91268758442415,
+          "dQA": 0.0,
+          "dF": 1.245115070038149,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]",
+            "record15:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.1849172772700592
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.8,
+          "dL": 81.6611778101764,
+          "dQA": 0.0,
+          "dF": 1.320485209573324,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[36]",
+            "record15:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.19677144732515686
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9+s10",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment",
+            "Order"
+          ],
+          "coverage": 0.9,
+          "dL": 74.17348413340979,
+          "dQA": 0.0,
+          "dF": 1.4456501982032197,
+          "class": "overlap",
+          "matched_original": "record15:Complexity_ranked_refactoring[57]",
+          "dominated_by": null,
+          "alignment_distance": 0.00030289257128512936
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "services": [
+            "Notification",
+            "Pricing",
+            "Payment",
+            "Cart",
+            "Subscription",
+            "Inventory",
+            "Catalog",
+            "Procurement",
+            "Shipment"
+          ],
+          "coverage": 0.9,
+          "dL": 95.9771700342751,
+          "dQA": 0.0,
+          "dF": 1.3796174308743874,
+          "class": "dominated",
+          "matched_original": null,
+          "dominated_by": [
+            "record15:Complexity_ranked_refactoring[57]"
+          ],
+          "alignment_distance": 0.305168533241692
+        }
+      ],
+      "runtime": "C8",
+      "label": "$M_L,T_H,U_H$",
+      "runtime_config": {
+        "runtime": "C8",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 100
+      }
+    }
+  },
+  "total": {
+    "runtime": "TOTAL",
+    "label": "sum (counts) / mean (HV, distances)",
+    "n_original": 66,
+    "n_direct": 217,
+    "N_overlap": 24,
+    "N_nondominated": 28,
+    "N_dominated": 189,
+    "N_new_nondominated": 4,
+    "ref_matched": 24,
+    "ref_dominated_by_direct": 0,
+    "ref_unmatched_nondominated": 42,
+    "union_front_size": 70,
+    "union_from_original": 66,
+    "union_from_direct_new": 4,
+    "hv_original": 0.9949847904180027,
+    "hv_direct": 0.9609319419815736,
+    "hv_union": 0.9984078042345033,
+    "hv_gain_union_vs_original": 0.003486319660766214,
+    "hv_direct_over_original": 0.9662824178512845,
+    "alignment_direct_mean": 0.20868314352846232,
+    "alignment_direct_median": 0.16897208994859678,
+    "alignment_direct_max": 0.7015322967186435,
+    "alignment_original_to_direct_mean": 0.08271667205843965,
+    "frac_direct_overlap": 0.11059907834101383,
+    "frac_direct_dominated": 0.8709677419354839,
+    "frac_direct_new_nondominated": 0.018433179723502304,
+    "union_share_direct_new": 0.05714285714285714
+  }
+}
