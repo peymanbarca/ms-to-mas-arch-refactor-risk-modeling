@@ -45,7 +45,15 @@ Thirty independent run-level observations per unique state and 30 fresh endpoint
 
 ```bash
 python3 run_cri_policy_grid.py --runs-per-state 30 \
-  --endpoint-replicates 30 --out-dir ./B2_CRI_policy_grid_30rep
+  --endpoint-replicates 30 --out-dir ./cri_policy_grid_results_30rep
+
+
+python3 run_random_order_policy_grid.py \
+  --n-orders 5 \
+  --order-seed 2026 \
+  --runs-per-state 30 \
+  --endpoint-replicates 30 \
+  --out-dir ./random_order_grid_results_30rep  
 ```
 
 The default assumes QA and failure rates returned by `exp_runner_auto.py` are fractions in `[0,1]`. Use `--rate-scale percent` if it returns values in `[0,100]`.
