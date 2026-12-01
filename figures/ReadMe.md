@@ -138,3 +138,13 @@ cd direct_search_pareto_output/b2 &&  python3 compare_direct_vs_original_b2.py .
 cd direct_search_pareto_output/b2 &&  python3 plot_direct_pareto_b2.py ../../../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json
 
 ```
+
+Plot multiple benchmarks direct optimization results
+
+```bash
+
+python3 plot_direct_pareto_multi.py ../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json ../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json \
+        --out-prefix generated_figs/direct_pareto_multi --dpi 300
+
+````
+
