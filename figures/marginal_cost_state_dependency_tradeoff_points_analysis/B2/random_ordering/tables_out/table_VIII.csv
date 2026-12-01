@@ -1,0 +1,9 @@
+benchmark,runtime,rho,N_tradeoff,N_budget,N_interaction,N_mixed,N_unclassified,S_tradeoff,S_tradeoff_list,S_budget,S_budget_list,S_interaction,S_interaction_list,S_mixed,S_mixed_list
+B2,C1,rho1,1234,1139,0,95,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,,s9,
+B2,C2,rho2,1198,1090,0,108,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,,s9,
+B2,C3,rho3,922,838,0,84,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,,s9,
+B2,C4,rho4,1087,968,0,119,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,,s9,
+B2,C5,rho5,933,856,11,66,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,"s1,s8","s4,s5,s6",
+B2,C6,rho6,877,759,27,91,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,"s1,s2,s8","s4,s5,s6",
+B2,C7,rho7,945,880,8,57,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,"s1,s8","s4,s5,s6",
+B2,C8,rho8,877,754,18,105,0,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,10,s1;s2;s3;s4;s5;s6;s7;s8;s9;s10,0,"s1,s8","s4,s5,s6",

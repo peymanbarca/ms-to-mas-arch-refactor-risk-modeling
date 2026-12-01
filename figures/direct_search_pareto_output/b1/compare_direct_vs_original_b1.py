@@ -33,7 +33,7 @@ Normalisation (min-max) is taken over the union of both sets within each runtime
 assumed to already satisfy the failure-rate SLO; the direct set satisfies it by construction.
 
 Usage
-  python3 compare_direct_vs_original_b1.py ../../pareto_output/pareto_fronts.json direct_nsga3_B1_architectures.json
+  python3 compare_direct_vs_original_b1.py ../../pareto_output/pareto_fronts.json ../../../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json
   python3 compare_direct_vs_original_b1.py pareto_fronts.json direct.json --out-dir comparison \
           --tol-latency 1 --tol-qa 0.1
 Outputs: comparison_metrics_B1.json (per-runtime metrics, per-point classification, totals) and

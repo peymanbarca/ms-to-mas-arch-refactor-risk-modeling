@@ -7,7 +7,7 @@ rng_seed = 42
 # ============================================================
 # Load Pre-generated Data from JSON
 # ============================================================
-with open("results/agentification_coverage_degradation_metrics_data.json", "r") as f:
+with open("raw_results/agentification_coverage_degradation_metrics_data.json", "r") as f:
     metrics_data = json.load(f)
 
 # Define metadata for progression & labels

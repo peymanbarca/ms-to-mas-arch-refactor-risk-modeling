@@ -1,0 +1,6847 @@
+{
+  "meta": {
+    "benchmark": "B1 (Google Online Boutique)",
+    "algorithm": "NSGA-III",
+    "pymoo_version": "0.6.2",
+    "objectives": [
+      "dL_p95 (%) [min]",
+      "dQA (pp) [min]",
+      "agentification coverage C_Ag [max]"
+    ],
+    "constraint": {
+      "dF_pp": 2.0,
+      "operator": "<"
+    },
+    "n_services": 9,
+    "search_space_size": 511,
+    "services": [
+      {
+        "id": "s1",
+        "name": "Currency",
+        "service": "currency_service:5053",
+        "agent": "currency_agent:5053"
+      },
+      {
+        "id": "s2",
+        "name": "Catalog",
+        "service": "product_catalog_service:5055",
+        "agent": "product_catalog_agent:5055"
+      },
+      {
+        "id": "s3",
+        "name": "Ad",
+        "service": "ad_service:5057",
+        "agent": "ad_agent:5057"
+      },
+      {
+        "id": "s4",
+        "name": "Cart",
+        "service": "cart_service:5054",
+        "agent": "cart_agent:5054"
+      },
+      {
+        "id": "s5",
+        "name": "Recommend",
+        "service": "recommendation_service:5058",
+        "agent": "recommendation_agent:5058"
+      },
+      {
+        "id": "s6",
+        "name": "Shipping",
+        "service": "shipping_service:5051",
+        "agent": "shipping_agent:5051"
+      },
+      {
+        "id": "s7",
+        "name": "Email",
+        "service": "email_service:5056",
+        "agent": "email_agent:5056"
+      },
+      {
+        "id": "s8",
+        "name": "Payment",
+        "service": "payment_service:5052",
+        "agent": "payment_agent:5052"
+      },
+      {
+        "id": "s9",
+        "name": "Checkout",
+        "service": "checkout_service:5050",
+        "agent": "checkout_agent:5050"
+      }
+    ],
+    "runs_per_architecture": 1,
+    "rate_scale": "fraction",
+    "requests_per_experiment_assumed": 5000,
+    "generated_unix": 1796093031.9448318
+  },
+  "runtimes": {
+    "C1": {
+      "runtime": {
+        "runtime": "C1",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 326,
+        "fraction_of_space_evaluated": 0.6379647749510763,
+        "n_feasible": 323,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 4
+      },
+      "pareto_set": [
+        {
+          "state": "s9",
+          "service_ids": [
+            "s9"
+          ],
+          "services": [
+            "Checkout"
+          ],
+          "n_agentified": 1,
+          "coverage": 0.111111111,
+          "dL": 36.84309800209369,
+          "dQA": 2.1774274910790874,
+          "dF": 0.007539659217623984,
+          "p95_latency": 0.11631663330177965,
+          "qa_inconsistency_rate": 0.021774274910790873,
+          "failure_rate": 7.539659217623984e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s3+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 42.6,
+          "dQA": 0.0,
+          "dF": 0.046647698877359485,
+          "p95_latency": 0.12121,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00046647698877359486,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 46.311546742006605,
+          "dQA": 0.0,
+          "dF": 0.09242105844858346,
+          "p95_latency": 0.12436481473070561,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0009242105844858346,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 51.13851691127601,
+          "dQA": 0.0,
+          "dF": 0.04656500703325984,
+          "p95_latency": 0.1284677393745846,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0004656500703325984,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 56.80422256200853,
+          "dQA": 0.0,
+          "dF": 0.050784127331619175,
+          "p95_latency": 0.13328358917770727,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005078412733161917,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 57.37099354688725,
+          "dQA": 0.0,
+          "dF": 0.05873848291435893,
+          "p95_latency": 0.1337653445148542,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005873848291435893,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 57.92420013649485,
+          "dQA": 0.0,
+          "dF": 0.01846603439472068,
+          "p95_latency": 0.13423557011602064,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0001846603439472068,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 60.34778440180518,
+          "dQA": 0.0,
+          "dF": 0.05119086392977598,
+          "p95_latency": 0.1362956167415344,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005119086392977599,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 60.59820914924748,
+          "dQA": 0.0,
+          "dF": 0.06298827205317432,
+          "p95_latency": 0.13650847777686037,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0006298827205317432,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 60.908019934827934,
+          "dQA": 0.0,
+          "dF": 0.0792976872916441,
+          "p95_latency": 0.13677181694460375,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.000792976872916441,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 60.99152397516285,
+          "dQA": 0.06777727292489366,
+          "dF": 0.00941234562762802,
+          "p95_latency": 0.13684279537888844,
+          "qa_inconsistency_rate": 0.0006777727292489366,
+          "failure_rate": 9.412345627628019e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 62.74083606346246,
+          "dQA": 0.14140658603657713,
+          "dF": 0.030340126277622614,
+          "p95_latency": 0.1383297106539431,
+          "qa_inconsistency_rate": 0.0014140658603657714,
+          "failure_rate": 0.00030340126277622614,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.87638109312906,
+          "dQA": 0.0,
+          "dF": 0.009067053753717465,
+          "p95_latency": 0.1392949239291597,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 9.067053753717465e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 67.13660654712132,
+          "dQA": 0.0,
+          "dF": 0.08096445347719997,
+          "p95_latency": 0.14206611556505314,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0008096445347719997,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s2+s3+s5+s6+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 78.01127594223763,
+          "dQA": 2.5177629247192614,
+          "dF": 0.06934384828879582,
+          "p95_latency": 0.15130958455090202,
+          "qa_inconsistency_rate": 0.025177629247192614,
+          "failure_rate": 0.0006934384828879582,
+          "n_runs": 1,
+          "front_rank_within_direct": 11
+        },
+        {
+          "state": "s1+s3+s4+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 78.59808986041777,
+          "dQA": 2.555899815230879,
+          "dF": 0.004188033639078617,
+          "p95_latency": 0.1518083763813551,
+          "qa_inconsistency_rate": 0.02555899815230879,
+          "failure_rate": 4.188033639078617e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 12
+        },
+        {
+          "state": "s2+s3+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 102.95697323745104,
+          "dQA": 2.4041673202481273,
+          "dF": 0.09821934212898749,
+          "p95_latency": 0.17251342725183338,
+          "qa_inconsistency_rate": 0.024041673202481274,
+          "failure_rate": 0.0009821934212898749,
+          "n_runs": 1,
+          "front_rank_within_direct": 11
+        },
+        {
+          "state": "s1+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 106.04209971585234,
+          "dQA": 2.6407832817704446,
+          "dF": 0.09647577816079457,
+          "p95_latency": 0.1751357847584745,
+          "qa_inconsistency_rate": 0.026407832817704445,
+          "failure_rate": 0.0009647577816079457,
+          "n_runs": 1,
+          "front_rank_within_direct": 13
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 60.19986538188284,
+          "dQA": 0.0,
+          "dF": 0.07629096226741214,
+          "p95_latency": 0.13616988557460044,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007629096226741213,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 69.17602731561907,
+          "dQA": 0.04937275885501929,
+          "dF": 0.07181564888801868,
+          "p95_latency": 0.14379962321827622,
+          "qa_inconsistency_rate": 0.0004937275885501929,
+          "failure_rate": 0.0007181564888801868,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 70.88062236684914,
+          "dQA": 0.0,
+          "dF": 0.018374311104935422,
+          "p95_latency": 0.14524852901182178,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00018374311104935422,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 84.88092798689789,
+          "dQA": 2.707641537450813,
+          "dF": 0.0017500859779539307,
+          "p95_latency": 0.1571487887888632,
+          "qa_inconsistency_rate": 0.02707641537450813,
+          "failure_rate": 1.7500859779539307e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 97.99398032779962,
+          "dQA": 2.683149232965092,
+          "dF": 0.06164448107083523,
+          "p95_latency": 0.16829488327862968,
+          "qa_inconsistency_rate": 0.02683149232965092,
+          "failure_rate": 0.0006164448107083523,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 107.81039643343645,
+          "dQA": 2.266003490861719,
+          "dF": 0.006947628938351451,
+          "p95_latency": 0.17663883696842103,
+          "qa_inconsistency_rate": 0.022660034908617187,
+          "failure_rate": 6.947628938351452e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 60.135044972797175,
+          "dQA": 0.0,
+          "dF": 0.025361101709560685,
+          "p95_latency": 0.13611478822687761,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0002536110170956068,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 77.2509711809511,
+          "dQA": 2.559812167948179,
+          "dF": 0.03225906849272769,
+          "p95_latency": 0.15066332550380845,
+          "qa_inconsistency_rate": 0.02559812167948179,
+          "failure_rate": 0.0003225906849272769,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 84.43121137683221,
+          "dQA": 2.42883347076823,
+          "dF": 0.004011011897139852,
+          "p95_latency": 0.15676652967030738,
+          "qa_inconsistency_rate": 0.024288334707682303,
+          "failure_rate": 4.011011897139852e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 108.63273994493949,
+          "dQA": 2.6710805347596005,
+          "dF": 0.06185792817083684,
+          "p95_latency": 0.1773378289531986,
+          "qa_inconsistency_rate": 0.026710805347596005,
+          "failure_rate": 0.0006185792817083684,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        }
+      ]
+    },
+    "C2": {
+      "runtime": {
+        "runtime": "C2",
+        "model": "llama3.2:3b",
+        "temperature": 0.0,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 295,
+        "fraction_of_space_evaluated": 0.5772994129158513,
+        "n_feasible": 292,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 3
+      },
+      "pareto_set": [
+        {
+          "state": "s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 69.67475864384544,
+          "dQA": 0.047010066506657636,
+          "dF": 0.04924662032840209,
+          "p95_latency": 0.5259917517959208,
+          "qa_inconsistency_rate": 0.00047010066506657634,
+          "failure_rate": 0.000992466203284021,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 73.20901051769263,
+          "dQA": 0.0,
+          "dF": 0.016276781472127,
+          "p95_latency": 0.5369479326048471,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00066276781472127,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 60.79685096709251,
+          "dQA": 0.19821161948867813,
+          "dF": 0.02336456377504125,
+          "p95_latency": 0.4984702379979868,
+          "qa_inconsistency_rate": 0.001982116194886781,
+          "failure_rate": 0.0007336456377504125,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 64.71894155527758,
+          "dQA": 0.0,
+          "dF": 0.02941515707933405,
+          "p95_latency": 0.5106287188213605,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007941515707933405,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 68.54682925276109,
+          "dQA": 0.0,
+          "dF": 0.00045937721636727947,
+          "p95_latency": 0.5224951706835593,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005045937721636729,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 69.6891280162327,
+          "dQA": 0.0,
+          "dF": 0.008498876141781634,
+          "p95_latency": 0.5260362968503214,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005849887614178163,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 69.7575609893869,
+          "dQA": 0.0,
+          "dF": 0.06548016393341562,
+          "p95_latency": 0.5262484390670994,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0011548016393341562,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 71.0220236320337,
+          "dQA": 0.1620167916152288,
+          "dF": 0.04067787380885679,
+          "p95_latency": 0.5301682732593045,
+          "qa_inconsistency_rate": 0.001620167916152288,
+          "failure_rate": 0.0009067787380885679,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 75.60487765770856,
+          "dQA": 0.0,
+          "dF": 0.05512677359036101,
+          "p95_latency": 0.5443751207388965,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00105126773590361,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 77.90635472428909,
+          "dQA": 0.0,
+          "dF": 0.09316852234508088,
+          "p95_latency": 0.5515096996452962,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0014316852234508089,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 80.75713564463994,
+          "dQA": 2.604487993208853,
+          "dF": 0.008320347751225012,
+          "p95_latency": 0.5603471204983838,
+          "qa_inconsistency_rate": 0.02604487993208853,
+          "failure_rate": 0.0005832034775122501,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s2+s4+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 110.24587967981391,
+          "dQA": 2.311491769857229,
+          "dF": 0.025399474302174523,
+          "p95_latency": 0.651762227007423,
+          "qa_inconsistency_rate": 0.02311491769857229,
+          "failure_rate": 0.0007539947430217453,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 57.883610086123305,
+          "dQA": 0.0,
+          "dF": 0.08843217241405604,
+          "p95_latency": 0.48943919126698227,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0013843217241405604,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 60.60527650922769,
+          "dQA": 0.1405646580853083,
+          "dF": 0.059836541508753595,
+          "p95_latency": 0.49787635717860584,
+          "qa_inconsistency_rate": 0.001405646580853083,
+          "failure_rate": 0.001098365415087536,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 68.40791192737177,
+          "dQA": 0.11130248921876124,
+          "dF": 0.00347105643395967,
+          "p95_latency": 0.5220645269748525,
+          "qa_inconsistency_rate": 0.0011130248921876124,
+          "failure_rate": 0.0005347105643395967,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 71.93411332351822,
+          "dQA": 0.0,
+          "dF": 0.0656999304288604,
+          "p95_latency": 0.5329957513029064,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.001156999304288604,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 73.43397533556274,
+          "dQA": 0.048267831506952616,
+          "dF": 0.012591473488977805,
+          "p95_latency": 0.5376453235402445,
+          "qa_inconsistency_rate": 0.00048267831506952614,
+          "failure_rate": 0.000625914734889778,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 77.81472168832464,
+          "dQA": 0.0,
+          "dF": 0.01257702893950337,
+          "p95_latency": 0.5512256372338064,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0006257702893950336,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 81.4013548710517,
+          "dQA": 2.8615745573120575,
+          "dF": 0.03393867087658288,
+          "p95_latency": 0.5623442001002602,
+          "qa_inconsistency_rate": 0.028615745573120573,
+          "failure_rate": 0.0008393867087658288,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 88.48911217719356,
+          "dQA": 2.3890953226020413,
+          "dF": 0.007796425834824056,
+          "p95_latency": 0.5843162477493,
+          "qa_inconsistency_rate": 0.023890953226020414,
+          "failure_rate": 0.0005779642583482406,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 90.17749233537319,
+          "dQA": 2.4347199560146913,
+          "dF": 0.001970555128616887,
+          "p95_latency": 0.5895502262396568,
+          "qa_inconsistency_rate": 0.02434719956014691,
+          "failure_rate": 0.0005197055512861689,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 116.61288202374706,
+          "dQA": 2.4248424201934284,
+          "dF": 0.07990470543350593,
+          "p95_latency": 0.6714999342736159,
+          "qa_inconsistency_rate": 0.024248424201934283,
+          "failure_rate": 0.0012990470543350592,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 64.94964417790811,
+          "dQA": 0.0,
+          "dF": 0.028466890467504037,
+          "p95_latency": 0.5113438969515152,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007846689046750404,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 77.34034888918927,
+          "dQA": 3.2082724285577946,
+          "dF": 0.12360561979395658,
+          "p95_latency": 0.5497550815564868,
+          "qa_inconsistency_rate": 0.03208272428557794,
+          "failure_rate": 0.001736056197939566,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 82.26932966472995,
+          "dQA": 2.60858621732787,
+          "dF": 0.0069763456492276,
+          "p95_latency": 0.5650349219606629,
+          "qa_inconsistency_rate": 0.026085862173278702,
+          "failure_rate": 0.000569763456492276,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 89.08927599795112,
+          "dQA": 2.260633006848133,
+          "dF": 0.05006176132625158,
+          "p95_latency": 0.5861767555936485,
+          "qa_inconsistency_rate": 0.02260633006848133,
+          "failure_rate": 0.001000617613262516,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 90.05997018414143,
+          "dQA": 3.231451475059271,
+          "dF": 0.09451988578768346,
+          "p95_latency": 0.5891859075708384,
+          "qa_inconsistency_rate": 0.03231451475059271,
+          "failure_rate": 0.0014451988578768346,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 9,
+          "coverage": 1.0,
+          "dL": 74.24573030438972,
+          "dQA": 2.7956481249948477,
+          "dF": 0.0629687101465147,
+          "p95_latency": 0.5401617639436082,
+          "qa_inconsistency_rate": 0.027956481249948477,
+          "failure_rate": 0.001129687101465147,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C3": {
+      "runtime": {
+        "runtime": "C3",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 282,
+        "fraction_of_space_evaluated": 0.5518590998043053,
+        "n_feasible": 279,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 4
+      },
+      "pareto_set": [
+        {
+          "state": "s9",
+          "service_ids": [
+            "s9"
+          ],
+          "services": [
+            "Checkout"
+          ],
+          "n_agentified": 1,
+          "coverage": 0.111111111,
+          "dL": 32.0204932473168,
+          "dQA": 4.9105238429070095,
+          "dF": 0.012975180964968998,
+          "p95_latency": 0.11221741926021929,
+          "qa_inconsistency_rate": 0.049105238429070094,
+          "failure_rate": 0.00012975180964968998,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s3+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 63.613440400107464,
+          "dQA": 0.10637888233573996,
+          "dF": 0.022481298922163592,
+          "p95_latency": 0.13907142434009134,
+          "qa_inconsistency_rate": 0.0010637888233573996,
+          "failure_rate": 0.00022481298922163594,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 43.654286732100445,
+          "dQA": 0.0,
+          "dF": 0.008714419839574224,
+          "p95_latency": 0.1221061437222854,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 8.714419839574224e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 46.98756450468598,
+          "dQA": 0.15853314776008526,
+          "dF": 0.03325856256296407,
+          "p95_latency": 0.12493942982898308,
+          "qa_inconsistency_rate": 0.0015853314776008527,
+          "failure_rate": 0.0003325856256296407,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 50.17563633261246,
+          "dQA": 0.1664118562341857,
+          "dF": 0.09640762170758022,
+          "p95_latency": 0.1276492908827206,
+          "qa_inconsistency_rate": 0.001664118562341857,
+          "failure_rate": 0.0009640762170758021,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 51.48371837253097,
+          "dQA": 0.0,
+          "dF": 0.0758040517372779,
+          "p95_latency": 0.12876116061665133,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.000758040517372779,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 52.075516575808436,
+          "dQA": 0.0,
+          "dF": 0.011799167947854664,
+          "p95_latency": 0.12926418908943718,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00011799167947854663,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 54.19323275405034,
+          "dQA": 0.0,
+          "dF": 0.024638794901632396,
+          "p95_latency": 0.1310642478409428,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00024638794901632395,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 56.77025375347822,
+          "dQA": 0.1470423058834451,
+          "dF": 0.010104630900722823,
+          "p95_latency": 0.1332547156904565,
+          "qa_inconsistency_rate": 0.001470423058834451,
+          "failure_rate": 0.00010104630900722822,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 58.821860045860134,
+          "dQA": 0.016025585483983723,
+          "dF": 0.00598934029710234,
+          "p95_latency": 0.13499858103898113,
+          "qa_inconsistency_rate": 0.00016025585483983723,
+          "failure_rate": 5.98934029710234e-05,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 61.20730769805074,
+          "dQA": 0.11614631185549495,
+          "dF": 0.07970215122424848,
+          "p95_latency": 0.13702621154334313,
+          "qa_inconsistency_rate": 0.0011614631185549494,
+          "failure_rate": 0.0007970215122424848,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.233680666232296,
+          "dQA": 0.0,
+          "dF": 0.01776781282872052,
+          "p95_latency": 0.13874862856629747,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0001776781282872052,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.74591225996751,
+          "dQA": 0.0,
+          "dF": 0.055929514189004235,
+          "p95_latency": 0.13918402542097238,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005592951418900424,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 74.99749926581006,
+          "dQA": 4.96389496731373,
+          "dF": 0.044742487772473395,
+          "p95_latency": 0.14874787437593856,
+          "qa_inconsistency_rate": 0.049638949673137304,
+          "failure_rate": 0.00044742487772473396,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 75.13404722809133,
+          "dQA": 5.000715150861689,
+          "dF": 0.019068441538570825,
+          "p95_latency": 0.14886394014387766,
+          "qa_inconsistency_rate": 0.05000715150861689,
+          "failure_rate": 0.00019068441538570824,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s3+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 82.83840047008425,
+          "dQA": 5.371383191449532,
+          "dF": 0.07318942160802974,
+          "p95_latency": 0.15541264039957164,
+          "qa_inconsistency_rate": 0.053713831914495316,
+          "failure_rate": 0.0007318942160802974,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s2+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 85.46410341268476,
+          "dQA": 5.3884602503165855,
+          "dF": 0.013096708378210323,
+          "p95_latency": 0.15764448790078206,
+          "qa_inconsistency_rate": 0.05388460250316585,
+          "failure_rate": 0.00013096708378210323,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 57.90331921928659,
+          "dQA": 0.0,
+          "dF": 0.07510009778776,
+          "p95_latency": 0.13421782133639362,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007510009778776,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 58.784588666418784,
+          "dQA": 0.0,
+          "dF": 0.013592598561849254,
+          "p95_latency": 0.13496690036645598,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00013592598561849254,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 59.700837169883926,
+          "dQA": 0.0,
+          "dF": 0.04908815535944097,
+          "p95_latency": 0.13574571159440135,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0004908815535944098,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 71.43884686760288,
+          "dQA": 0.0,
+          "dF": 0.024834328524822622,
+          "p95_latency": 0.14572301983746244,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00024834328524822623,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 72.79863117791905,
+          "dQA": 0.04936920486863842,
+          "dF": 0.03147608068122964,
+          "p95_latency": 0.1468788365012312,
+          "qa_inconsistency_rate": 0.0004936920486863841,
+          "failure_rate": 0.00031476080681229636,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 76.05193639774764,
+          "dQA": 5.206865986463414,
+          "dF": 0.11327505659121165,
+          "p95_latency": 0.1496441459380855,
+          "qa_inconsistency_rate": 0.05206865986463414,
+          "failure_rate": 0.0011327505659121165,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 98.76967339576545,
+          "dQA": 4.591520587587559,
+          "dF": 0.09373134205302204,
+          "p95_latency": 0.16895422238640065,
+          "qa_inconsistency_rate": 0.04591520587587559,
+          "failure_rate": 0.0009373134205302204,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 100.00859843564126,
+          "dQA": 4.52890891596418,
+          "dF": 0.03548360082842028,
+          "p95_latency": 0.1700073086702951,
+          "qa_inconsistency_rate": 0.045289089159641804,
+          "failure_rate": 0.00035483600828420283,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 106.60571222858701,
+          "dQA": 4.4217209082062165,
+          "dF": 0.10323426318354209,
+          "p95_latency": 0.17561485539429897,
+          "qa_inconsistency_rate": 0.04421720908206216,
+          "failure_rate": 0.001032342631835421,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 59.49884736768084,
+          "dQA": 0.0,
+          "dF": 0.028094696194770424,
+          "p95_latency": 0.1355740202625287,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00028094696194770423,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 99.40307726899266,
+          "dQA": 4.62745139801558,
+          "dF": 0.05256995161617849,
+          "p95_latency": 0.1694926156786438,
+          "qa_inconsistency_rate": 0.0462745139801558,
+          "failure_rate": 0.0005256995161617849,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        }
+      ]
+    },
+    "C4": {
+      "runtime": {
+        "runtime": "C4",
+        "model": "llama3.2:3b",
+        "temperature": 0.8,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 331,
+        "fraction_of_space_evaluated": 0.6477495107632094,
+        "n_feasible": 328,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 4
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s2+s4+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 69.57902103639438,
+          "dQA": 0.14318677144966838,
+          "dF": 0.003508985038736828,
+          "p95_latency": 0.5256949652128226,
+          "qa_inconsistency_rate": 0.0014318677144966837,
+          "failure_rate": 0.0005350898503873683,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s3+s4+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 74.44268761056827,
+          "dQA": 0.0,
+          "dF": 0.012196550287901424,
+          "p95_latency": 0.5407723315927616,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0006219655028790142,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 52.4,
+          "dQA": 0.0,
+          "dF": 0.04415416813485988,
+          "p95_latency": 0.47244,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0009415416813485988,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 66.97274653561348,
+          "dQA": 0.0738381776030525,
+          "dF": 0.0009575238625200604,
+          "p95_latency": 0.5176155142604019,
+          "qa_inconsistency_rate": 0.000738381776030525,
+          "failure_rate": 0.0005095752386252006,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 68.57648508289454,
+          "dQA": 0.028933789555265398,
+          "dF": 0.0610333162322001,
+          "p95_latency": 0.522587103756973,
+          "qa_inconsistency_rate": 0.000289337895552654,
+          "failure_rate": 0.0011103331623220011,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 73.2485627215203,
+          "dQA": 0.10866455707051101,
+          "dF": 0.08302894782427292,
+          "p95_latency": 0.5370705444367129,
+          "qa_inconsistency_rate": 0.0010866455707051101,
+          "failure_rate": 0.0013302894782427292,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 76.44796977786396,
+          "dQA": 0.10723700274141479,
+          "dF": 0.03861699558743385,
+          "p95_latency": 0.5469887063113782,
+          "qa_inconsistency_rate": 0.0010723700274141478,
+          "failure_rate": 0.0008861699558743385,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 76.59563832822974,
+          "dQA": 0.0,
+          "dF": 0.007428099285887245,
+          "p95_latency": 0.5474464788175122,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0005742809928588725,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 76.71309321964436,
+          "dQA": 0.0,
+          "dF": 0.020873330978112406,
+          "p95_latency": 0.5478105889808975,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007087333097811241,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 80.66589179986732,
+          "dQA": 0.08351976524746833,
+          "dF": 0.06365874058435378,
+          "p95_latency": 0.5600642645795887,
+          "qa_inconsistency_rate": 0.0008351976524746833,
+          "failure_rate": 0.0011365874058435377,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 80.82138808066766,
+          "dQA": 0.13611319723604745,
+          "dF": 0.0015509073453580063,
+          "p95_latency": 0.5605463030500697,
+          "qa_inconsistency_rate": 0.0013611319723604745,
+          "failure_rate": 0.0005155090734535801,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 81.11743897665636,
+          "dQA": 0.18182295787130834,
+          "dF": 0.036867520508501984,
+          "p95_latency": 0.5614640608276348,
+          "qa_inconsistency_rate": 0.0018182295787130833,
+          "failure_rate": 0.0008686752050850199,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s4+s5+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 87.60129031105522,
+          "dQA": 5.398055852829258,
+          "dF": 0.062214923273742076,
+          "p95_latency": 0.5815639999642712,
+          "qa_inconsistency_rate": 0.05398055852829258,
+          "failure_rate": 0.0011221492327374207,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s2+s3+s4+s5+s7+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 98.77015728095401,
+          "dQA": 4.369593192366603,
+          "dF": 0.012722109234088905,
+          "p95_latency": 0.6161874875709574,
+          "qa_inconsistency_rate": 0.043695931923666026,
+          "failure_rate": 0.000627221092340889,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s2+s3+s4+s6+s7+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 101.76405624220942,
+          "dQA": 4.458142640136124,
+          "dF": 0.05872712695832224,
+          "p95_latency": 0.6254685743508491,
+          "qa_inconsistency_rate": 0.04458142640136124,
+          "failure_rate": 0.0010872712695832224,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s2+s3+s5+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 101.90644705262723,
+          "dQA": 4.5107418620011295,
+          "dF": 0.08323592292549455,
+          "p95_latency": 0.6259099858631444,
+          "qa_inconsistency_rate": 0.045107418620011296,
+          "failure_rate": 0.0013323592292549455,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 60.57016391272324,
+          "dQA": 0.0,
+          "dF": 0.01583609470502989,
+          "p95_latency": 0.497767508129442,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.000658360947050299,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 65.70229267121573,
+          "dQA": 0.0,
+          "dF": 0.04504465353779943,
+          "p95_latency": 0.5136771072807688,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0009504465353779943,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 74.85122100064156,
+          "dQA": 0.07122981403432231,
+          "dF": 0.07317856888563956,
+          "p95_latency": 0.5420387851019889,
+          "qa_inconsistency_rate": 0.0007122981403432231,
+          "failure_rate": 0.0012317856888563955,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 79.03474913875587,
+          "dQA": 0.11316288610112284,
+          "dF": 0.03626131694048629,
+          "p95_latency": 0.5550077223301432,
+          "qa_inconsistency_rate": 0.0011316288610112284,
+          "failure_rate": 0.0008626131694048629,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 81.87720074375814,
+          "dQA": 0.0,
+          "dF": 0.026644726319352757,
+          "p95_latency": 0.5638193223056502,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0007664472631935276,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 82.19808758815546,
+          "dQA": 5.747279243897636,
+          "dF": 0.07121856273590958,
+          "p95_latency": 0.5648140715232819,
+          "qa_inconsistency_rate": 0.057472792438976364,
+          "failure_rate": 0.0012121856273590958,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 91.39857383384093,
+          "dQA": 5.330362115041104,
+          "dF": 0.08462894590240286,
+          "p95_latency": 0.5933355788849068,
+          "qa_inconsistency_rate": 0.05330362115041104,
+          "failure_rate": 0.0013462894590240285,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 94.18462685359893,
+          "dQA": 4.693517688730831,
+          "dF": 0.018488832838648453,
+          "p95_latency": 0.6019723432461567,
+          "qa_inconsistency_rate": 0.04693517688730831,
+          "failure_rate": 0.0006848883283864845,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 99.4515565381518,
+          "dQA": 4.764251409524632,
+          "dF": 0.07338068221406069,
+          "p95_latency": 0.6182998252682707,
+          "qa_inconsistency_rate": 0.047642514095246315,
+          "failure_rate": 0.001233806822140607,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 65.69398830730469,
+          "dQA": 0.0,
+          "dF": 0.07385749241300742,
+          "p95_latency": 0.5136513637526446,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0012385749241300742,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 87.23885062012083,
+          "dQA": 6.0553221411252025,
+          "dF": 0.09159653381671641,
+          "p95_latency": 0.5804404369223746,
+          "qa_inconsistency_rate": 0.06055322141125202,
+          "failure_rate": 0.0014159653381671641,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 9,
+          "coverage": 1.0,
+          "dL": 76.93038282559226,
+          "dQA": 5.772596746703813,
+          "dF": 0.05823149071878539,
+          "p95_latency": 0.548484186759336,
+          "qa_inconsistency_rate": 0.057725967467038126,
+          "failure_rate": 0.001082314907187854,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C5": {
+      "runtime": {
+        "runtime": "C5",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 286,
+        "fraction_of_space_evaluated": 0.5596868884540117,
+        "n_feasible": 283,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 4
+      },
+      "pareto_set": [
+        {
+          "state": "s2+s4+s5+s7+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 41.8,
+          "dQA": 0.0,
+          "dF": 0.33606051518267543,
+          "p95_latency": 0.12053,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0033606051518267543,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 59.266722567612604,
+          "dQA": 0.0,
+          "dF": 0.32149435591578857,
+          "p95_latency": 0.13537671418247071,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003214943559157886,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s2+s3+s4+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 60.883960253362986,
+          "dQA": 0.0,
+          "dF": 0.2960849525091958,
+          "p95_latency": 0.13675136621535855,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.002960849525091958,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 52.95877662596242,
+          "dQA": 0.0,
+          "dF": 0.3464290512355026,
+          "p95_latency": 0.13001496013206806,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003464290512355026,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 56.218882627779436,
+          "dQA": 0.0,
+          "dF": 0.4203478544164492,
+          "p95_latency": 0.13278605023361253,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004203478544164491,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 58.542914639069515,
+          "dQA": 0.0,
+          "dF": 0.3624059089140786,
+          "p95_latency": 0.1347614774432091,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0036240590891407857,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 58.79965536319389,
+          "dQA": 0.0,
+          "dF": 0.3996996903446701,
+          "p95_latency": 0.13497970705871482,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003996996903446701,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s4+s5+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 59.20679391337797,
+          "dQA": 0.0,
+          "dF": 0.36389184536562497,
+          "p95_latency": 0.1353257748263713,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00363891845365625,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 59.48427539437653,
+          "dQA": 0.0,
+          "dF": 0.4092307612405882,
+          "p95_latency": 0.13556163408522007,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004092307612405882,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 62.21915930339655,
+          "dQA": 0.0,
+          "dF": 0.3910506380223948,
+          "p95_latency": 0.13788628540788708,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003910506380223948,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 62.43259265114225,
+          "dQA": 0.0,
+          "dF": 0.36680816121877896,
+          "p95_latency": 0.1380677037534709,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0036680816121877897,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s2+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.674841430617704,
+          "dQA": 0.0,
+          "dF": 0.3573680052412687,
+          "p95_latency": 0.13912361521602506,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003573680052412687,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 65.41776521097754,
+          "dQA": 0.0,
+          "dF": 0.4009615997017215,
+          "p95_latency": 0.14060510042933091,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0040096159970172155,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s3+s4+s5+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 68.56055273720114,
+          "dQA": 0.0,
+          "dF": 0.34883542343339546,
+          "p95_latency": 0.14327646982662096,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0034883542343339545,
+          "n_runs": 1,
+          "front_rank_within_direct": 11
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 68.7691074256566,
+          "dQA": 0.0,
+          "dF": 0.36160504048601,
+          "p95_latency": 0.1434537413118081,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0036160504048601,
+          "n_runs": 1,
+          "front_rank_within_direct": 12
+        },
+        {
+          "state": "s1+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 70.20452007790428,
+          "dQA": 0.0,
+          "dF": 0.3880826409259207,
+          "p95_latency": 0.14467384206621864,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0038808264092592072,
+          "n_runs": 1,
+          "front_rank_within_direct": 13
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 63.417966114555824,
+          "dQA": 0.0,
+          "dF": 0.4670808790273505,
+          "p95_latency": 0.13890527119737248,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004670808790273505,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 67.1467664990392,
+          "dQA": 0.0,
+          "dF": 0.44803313025798946,
+          "p95_latency": 0.14207475152418333,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004480331302579895,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 67.17623504660995,
+          "dQA": 0.0,
+          "dF": 0.4213064404056684,
+          "p95_latency": 0.14209979978961845,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004213064404056684,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 71.95819906792076,
+          "dQA": 0.0,
+          "dF": 0.472277703279406,
+          "p95_latency": 0.14616446920773266,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00472277703279406,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 74.41483810049937,
+          "dQA": 0.0,
+          "dF": 0.41520719934957473,
+          "p95_latency": 0.14825261238542448,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004152071993495748,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 75.85974989198306,
+          "dQA": 0.0,
+          "dF": 0.4002148724463324,
+          "p95_latency": 0.1494807874081856,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004002148724463324,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 70.70275403966521,
+          "dQA": 0.0,
+          "dF": 0.47597995874230725,
+          "p95_latency": 0.14509734093371543,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004759799587423072,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 76.70106549057884,
+          "dQA": 0.0,
+          "dF": 0.4901008860985727,
+          "p95_latency": 0.15019590566699204,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004901008860985727,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 82.72250585141641,
+          "dQA": 0.0,
+          "dF": 0.45928089057460386,
+          "p95_latency": 0.15531412997370395,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004592808905746038,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 90.75776251124435,
+          "dQA": 0.0,
+          "dF": 0.46854474652982536,
+          "p95_latency": 0.1621440981345577,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004685447465298254,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 91.99608838527134,
+          "dQA": 0.0,
+          "dF": 0.483947274129781,
+          "p95_latency": 0.16319667512748065,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00483947274129781,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 93.28951466668934,
+          "dQA": 0.0,
+          "dF": 0.5002179983322121,
+          "p95_latency": 0.16429608746668597,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0050021799833221215,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        }
+      ]
+    },
+    "C6": {
+      "runtime": {
+        "runtime": "C6",
+        "model": "llama3:8b",
+        "temperature": 0.0,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 313,
+        "fraction_of_space_evaluated": 0.6125244618395304,
+        "n_feasible": 275,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 25,
+        "n_pareto": 3
+      },
+      "pareto_set": [
+        {
+          "state": "s2+s3+s5+s6+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 67.67982182009399,
+          "dQA": 0.0,
+          "dF": 0.9092192129548278,
+          "p95_latency": 0.5198074476422914,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009592192129548278,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 58.12040483018007,
+          "dQA": 0.0,
+          "dF": 1.0638408314398826,
+          "p95_latency": 0.49017325497355824,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011138408314398827,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s2+s3+s4+s5+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 59.634404254903686,
+          "dQA": 0.0,
+          "dF": 1.09503457515275,
+          "p95_latency": 0.49486665319020146,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0114503457515275,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 59.74695121540763,
+          "dQA": 0.0,
+          "dF": 1.0830964954651237,
+          "p95_latency": 0.49521554876776364,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011330964954651237,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.07083883467443,
+          "dQA": 0.0,
+          "dF": 1.1232905106955777,
+          "p95_latency": 0.5055196003874908,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011732905106955778,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.208374429935276,
+          "dQA": 0.0,
+          "dF": 1.1021938973578962,
+          "p95_latency": 0.5059459607327994,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011521938973578963,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s3+s4+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.96502806783781,
+          "dQA": 0.0,
+          "dF": 1.1446854321243816,
+          "p95_latency": 0.5082915870102972,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011946854321243816,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 64.13209066476921,
+          "dQA": 0.0,
+          "dF": 1.1089875635795745,
+          "p95_latency": 0.5088094810607845,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011589875635795745,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s2+s3+s5+s6+s7+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 64.91421478355113,
+          "dQA": 0.0,
+          "dF": 1.1423587371571915,
+          "p95_latency": 0.5112340658290085,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011923587371571915,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 71.21848892682735,
+          "dQA": 0.0,
+          "dF": 1.0974792901532295,
+          "p95_latency": 0.5307773156731648,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011474792901532296,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 71.97933123171472,
+          "dQA": 0.0,
+          "dF": 1.0857472056932373,
+          "p95_latency": 0.5331359268183157,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011357472056932374,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 72.49161637019947,
+          "dQA": 0.0,
+          "dF": 1.0811804708590738,
+          "p95_latency": 0.5347240107476183,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011311804708590738,
+          "n_runs": 1,
+          "front_rank_within_direct": 11
+        },
+        {
+          "state": "s1+s2+s3+s4+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 74.08384957333408,
+          "dQA": 0.0,
+          "dF": 1.0533541855404072,
+          "p95_latency": 0.5396599336773357,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011033541855404071,
+          "n_runs": 1,
+          "front_rank_within_direct": 12
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 74.15008409597928,
+          "dQA": 0.0,
+          "dF": 1.1098372714520726,
+          "p95_latency": 0.5398652606975357,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011598372714520726,
+          "n_runs": 1,
+          "front_rank_within_direct": 13
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 63.05815190344334,
+          "dQA": 0.0,
+          "dF": 1.207483366046018,
+          "p95_latency": 0.5054802709006744,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01257483366046018,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 66.32511550768962,
+          "dQA": 0.0,
+          "dF": 1.206727057794594,
+          "p95_latency": 0.5156078580738378,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012567270577945941,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 66.85643964932991,
+          "dQA": 0.0,
+          "dF": 1.2311063056599778,
+          "p95_latency": 0.5172549629129227,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012811063056599778,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 68.69831764190938,
+          "dQA": 0.0,
+          "dF": 1.2136605809643946,
+          "p95_latency": 0.522964784689919,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012636605809643946,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 80.1549474398473,
+          "dQA": 0.0,
+          "dF": 1.2072432059630127,
+          "p95_latency": 0.5584803370635266,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012572432059630127,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 85.16440431533285,
+          "dQA": 0.0,
+          "dF": 1.2453090764200305,
+          "p95_latency": 0.5740096533775317,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012953090764200306,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 85.26284247844482,
+          "dQA": 0.0,
+          "dF": 1.23677759031926,
+          "p95_latency": 0.574314811683179,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0128677759031926,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 75.19477104224397,
+          "dQA": 0.0,
+          "dF": 1.3544464939098972,
+          "p95_latency": 0.5431037902309563,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014044464939098973,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 78.03218762774779,
+          "dQA": 0.0,
+          "dF": 1.4436249456840862,
+          "p95_latency": 0.5518997816460182,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014936249456840862,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 80.20322116884888,
+          "dQA": 0.0,
+          "dF": 1.4237149297483394,
+          "p95_latency": 0.5586299856234316,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014737149297483394,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 9,
+          "coverage": 1.0,
+          "dL": 70.92629911021213,
+          "dQA": 0.0,
+          "dF": 1.512954445029249,
+          "p95_latency": 0.5298715272416576,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01562954445029249,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C7": {
+      "runtime": {
+        "runtime": "C7",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 20
+      },
+      "baseline": {
+        "p95_latency": 0.085,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 284,
+        "fraction_of_space_evaluated": 0.5557729941291585,
+        "n_feasible": 281,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 28,
+        "n_pareto": 3
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s2+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 56.95906578390215,
+          "dQA": 0.0,
+          "dF": 0.31592450573178027,
+          "p95_latency": 0.13341520591631684,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0031592450573178026,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 48.70980452858252,
+          "dQA": 0.0,
+          "dF": 0.3981450099266958,
+          "p95_latency": 0.12640333384929514,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0039814500992669585,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s3+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 50.50135114298252,
+          "dQA": 0.0,
+          "dF": 0.4154002086464303,
+          "p95_latency": 0.12792614847153513,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004154002086464303,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 54.743569005037244,
+          "dQA": 0.0,
+          "dF": 0.41302143422976084,
+          "p95_latency": 0.13153203365428168,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004130214342297609,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 59.144726437928625,
+          "dQA": 0.0,
+          "dF": 0.37670558485817485,
+          "p95_latency": 0.13527301747223935,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0037670558485817483,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 59.44848572557383,
+          "dQA": 0.0,
+          "dF": 0.40657589354707196,
+          "p95_latency": 0.13553121286673778,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.00406575893547072,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 60.72502127373757,
+          "dQA": 0.0,
+          "dF": 0.4124111474233146,
+          "p95_latency": 0.13661626808267696,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0041241114742331456,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 61.0963594945711,
+          "dQA": 0.0,
+          "dF": 0.38915793337076077,
+          "p95_latency": 0.13693190557038543,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0038915793337076076,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 63.54594941010229,
+          "dQA": 0.0,
+          "dF": 0.39333017723275354,
+          "p95_latency": 0.13901405699858693,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.003933301772327535,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 64.2498789163641,
+          "dQA": 0.0,
+          "dF": 0.37392001568801997,
+          "p95_latency": 0.1396123970789095,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0037392001568801996,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s1+s2+s4+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 66.30554681088981,
+          "dQA": 0.0,
+          "dF": 0.3899476448448901,
+          "p95_latency": 0.14135971478925635,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0038994764484489007,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 62.63971444646578,
+          "dQA": 0.0,
+          "dF": 0.4475982410595128,
+          "p95_latency": 0.13824375727949592,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004475982410595128,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s9",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 62.99545197743984,
+          "dQA": 0.0,
+          "dF": 0.40530505130645683,
+          "p95_latency": 0.13854613418082387,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004053050513064568,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 64.25561173874713,
+          "dQA": 0.0,
+          "dF": 0.45004123401098417,
+          "p95_latency": 0.13961726997793505,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004500412340109842,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 69.30521056384502,
+          "dQA": 0.0,
+          "dF": 0.4783546640470658,
+          "p95_latency": 0.14390942897926828,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004783546640470658,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 69.75736033383795,
+          "dQA": 0.0,
+          "dF": 0.4692722353288821,
+          "p95_latency": 0.14429375628376226,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004692722353288822,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 71.61047687887435,
+          "dQA": 0.0,
+          "dF": 0.45714545512524385,
+          "p95_latency": 0.1458689053470432,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004571454551252439,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 72.28079194423246,
+          "dQA": 0.0,
+          "dF": 0.4299637955484115,
+          "p95_latency": 0.1464386731525976,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004299637955484115,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 72.79680531426085,
+          "dQA": 0.0,
+          "dF": 0.4576919411238783,
+          "p95_latency": 0.14687728451712173,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004576919411238783,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s2+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 74.28296812606263,
+          "dQA": 0.0,
+          "dF": 0.44536511929813516,
+          "p95_latency": 0.14814052290715324,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004453651192981352,
+          "n_runs": 1,
+          "front_rank_within_direct": 9
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 75.60192080531064,
+          "dQA": 0.0,
+          "dF": 0.4341306886302976,
+          "p95_latency": 0.14926163268451406,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004341306886302976,
+          "n_runs": 1,
+          "front_rank_within_direct": 10
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 76.02547249431552,
+          "dQA": 0.0,
+          "dF": 0.46595849133524553,
+          "p95_latency": 0.14962165162016822,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004659584913352455,
+          "n_runs": 1,
+          "front_rank_within_direct": 11
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 78.36156622048323,
+          "dQA": 0.0,
+          "dF": 0.4055914667809007,
+          "p95_latency": 0.15160733128741075,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004055914667809007,
+          "n_runs": 1,
+          "front_rank_within_direct": 12
+        },
+        {
+          "state": "s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 78.8842074908759,
+          "dQA": 0.0,
+          "dF": 0.45890570318092927,
+          "p95_latency": 0.15205157636724453,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004589057031809293,
+          "n_runs": 1,
+          "front_rank_within_direct": 13
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 78.79386911208526,
+          "dQA": 0.0,
+          "dF": 0.4568276309060372,
+          "p95_latency": 0.15197478874527248,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0045682763090603715,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 81.33657173624596,
+          "dQA": 0.0,
+          "dF": 0.5025472656639716,
+          "p95_latency": 0.15413608597580908,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.005025472656639715,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 85.93236795812025,
+          "dQA": 0.0,
+          "dF": 0.49292098972793924,
+          "p95_latency": 0.15804251276440223,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.004929209897279393,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 9,
+          "coverage": 1.0,
+          "dL": 75.74905969263955,
+          "dQA": 0.0,
+          "dF": 0.5284177314981198,
+          "p95_latency": 0.14938670073874363,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0052841773149811975,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        }
+      ]
+    },
+    "C8": {
+      "runtime": {
+        "runtime": "C8",
+        "model": "llama3:8b",
+        "temperature": 0.8,
+        "concurrency": 100
+      },
+      "baseline": {
+        "p95_latency": 0.31,
+        "qa_inconsistency_rate": 0.0,
+        "failure_rate": 0.0005
+      },
+      "search": {
+        "algorithm": "NSGA-III",
+        "n_ref_dirs": 28,
+        "pop_size": 28,
+        "n_gen": 20,
+        "seed": 1,
+        "search_space_size": 511,
+        "n_unique_evaluated": 333,
+        "fraction_of_space_evaluated": 0.6516634050880626,
+        "n_feasible": 293,
+        "direct_set": "final-population",
+        "n_final_population": 28,
+        "n_direct": 24,
+        "n_pareto": 4
+      },
+      "pareto_set": [
+        {
+          "state": "s1+s2+s3+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 42.9,
+          "dQA": 0.0,
+          "dF": 0.9497250583658013,
+          "p95_latency": 0.44299,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.009997250583658013,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s5+s6",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 61.84689337299172,
+          "dQA": 0.0,
+          "dF": 0.9614503267894968,
+          "p95_latency": 0.5017253694562743,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.010114503267894969,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s5+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Payment"
+          ],
+          "n_agentified": 5,
+          "coverage": 0.555555556,
+          "dL": 72.14964512280412,
+          "dQA": 0.0,
+          "dF": 0.9920464279440073,
+          "p95_latency": 0.5336638998806928,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.010420464279440074,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s2+s3+s5+s6+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 55.261808246769945,
+          "dQA": 0.0,
+          "dF": 1.0755830224606382,
+          "p95_latency": 0.48131160556498687,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011255830224606382,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s3+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 55.58651713812666,
+          "dQA": 0.0,
+          "dF": 1.051130720952102,
+          "p95_latency": 0.4823182031281926,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01101130720952102,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 56.50612125608944,
+          "dQA": 0.0,
+          "dF": 1.0801032645606996,
+          "p95_latency": 0.4851689758938773,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011301032645606996,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 66.43825514131565,
+          "dQA": 0.0,
+          "dF": 1.117813698363109,
+          "p95_latency": 0.5159585909380785,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011678136983631092,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 67.09647942860477,
+          "dQA": 0.0,
+          "dF": 1.070257441790681,
+          "p95_latency": 0.5179990862286747,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01120257441790681,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 67.12852438844692,
+          "dQA": 0.0,
+          "dF": 1.066960715769046,
+          "p95_latency": 0.5180984256041854,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01116960715769046,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 71.12931705484672,
+          "dQA": 0.0,
+          "dF": 1.1405721604425492,
+          "p95_latency": 0.5305008828700248,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011905721604425492,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 6,
+          "coverage": 0.666666667,
+          "dL": 72.30952759975798,
+          "dQA": 0.0,
+          "dF": 1.1159990009175846,
+          "p95_latency": 0.5341595355592497,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.011659990009175846,
+          "n_runs": 1,
+          "front_rank_within_direct": 8
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 57.70998266309872,
+          "dQA": 0.0,
+          "dF": 1.2441932483769687,
+          "p95_latency": 0.48890094625560604,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012941932483769687,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 61.11535064580414,
+          "dQA": 0.0,
+          "dF": 1.2891726923317737,
+          "p95_latency": 0.4994575870019929,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013391726923317738,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 62.81001446352211,
+          "dQA": 0.0,
+          "dF": 1.2326960621829408,
+          "p95_latency": 0.5047110448369185,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01282696062182941,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 68.44793272304696,
+          "dQA": 0.0,
+          "dF": 1.2665899065533672,
+          "p95_latency": 0.5221885914414455,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013165899065533672,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s2+s3+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 72.44871504870983,
+          "dQA": 0.0,
+          "dF": 1.2198505781865316,
+          "p95_latency": 0.5345910166510004,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.012698505781865316,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 76.17145817507117,
+          "dQA": 0.0,
+          "dF": 1.2430895285355799,
+          "p95_latency": 0.5461315203427206,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.0129308952853558,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 7,
+          "coverage": 0.777777778,
+          "dL": 76.59338295122313,
+          "dQA": 0.0,
+          "dF": 1.2805988402346393,
+          "p95_latency": 0.5474394871487918,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.013305988402346394,
+          "n_runs": 1,
+          "front_rank_within_direct": 7
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s7+s8",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 65.6383236073054,
+          "dQA": 0.0,
+          "dF": 1.4414221200359005,
+          "p95_latency": 0.5134788031826467,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014914221200359006,
+          "n_runs": 1,
+          "front_rank_within_direct": 1
+        },
+        {
+          "state": "s1+s2+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 68.72536547550996,
+          "dQA": 0.0,
+          "dF": 1.4380268919583528,
+          "p95_latency": 0.5230486329740809,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014880268919583528,
+          "n_runs": 1,
+          "front_rank_within_direct": 2
+        },
+        {
+          "state": "s2+s3+s4+s5+s6+s7+s8+s9",
+          "service_ids": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 73.5327755105698,
+          "dQA": 0.0,
+          "dF": 1.3884418684399902,
+          "p95_latency": 0.5379516040827664,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014384418684399903,
+          "n_runs": 1,
+          "front_rank_within_direct": 3
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 81.0803670776768,
+          "dQA": 0.0,
+          "dF": 1.408310718925394,
+          "p95_latency": 0.561349137940798,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.01458310718925394,
+          "n_runs": 1,
+          "front_rank_within_direct": 4
+        },
+        {
+          "state": "s1+s2+s3+s4+s5+s6+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Recommend",
+            "Shipping",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 85.28411760080519,
+          "dQA": 0.0,
+          "dF": 1.3816486845994138,
+          "p95_latency": 0.5743807645624961,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014316486845994139,
+          "n_runs": 1,
+          "front_rank_within_direct": 5
+        },
+        {
+          "state": "s1+s2+s3+s4+s6+s7+s8+s9",
+          "service_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6",
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "services": [
+            "Currency",
+            "Catalog",
+            "Ad",
+            "Cart",
+            "Shipping",
+            "Email",
+            "Payment",
+            "Checkout"
+          ],
+          "n_agentified": 8,
+          "coverage": 0.888888889,
+          "dL": 86.68637567687458,
+          "dQA": 0.0,
+          "dF": 1.3636176327883298,
+          "p95_latency": 0.5787277645983112,
+          "qa_inconsistency_rate": 0.0,
+          "failure_rate": 0.014136176327883299,
+          "n_runs": 1,
+          "front_rank_within_direct": 6
+        }
+      ]
+    }
+  }
+}
