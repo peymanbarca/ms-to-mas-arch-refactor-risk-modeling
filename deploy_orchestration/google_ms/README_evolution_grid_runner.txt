@@ -26,11 +26,23 @@ For repeated independent observations, which are needed for run-level
 uncertainty estimation and bootstrap/Holm tests, configure multiple 5,000-
 request runs per unique candidate state. For example:
 
+ 1. CRI
 python3 run_cri_policy_grid.py \
   --runs-per-state 30 --endpoint-replicates 30 \
   --out-dir ./cri_policy_grid_results_30rep
 
+ 2. GRO
 python3 run_random_order_policy_grid.py --runs-per-state 30 --endpoint-replicates 30 --out-dir ./random_order_grid_results_30rep
+
+ 3. PBAE
+
+
+ 4. SBESO
+python3 run_sbeso_order_policy_grid.py \
+  --runs-per-state 30 --endpoint-replicates 30 \
+  --orderings-json sbeso_nsga2_b1_results/sbeso_nsga2_B1_orderings.json \
+  --out-dir sbeso_policy_grid_results_30rep
+ 
 
 The latter is expensive: candidate-state measurements are cached once per
 runtime and reused across the 60 policies, but each policy's final endpoint is

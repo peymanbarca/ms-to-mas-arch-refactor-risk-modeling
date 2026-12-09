@@ -171,11 +171,38 @@ The runner script itself loops over 8 runtime conditions for model setting and c
 ```bash
     cd deploy_orchestration/google_ms
     
+
+    # 1. CRI
     python3 run_cri_policy_grid.py \
     --runs-per-state 30 --endpoint-replicates 30 \
     --out-dir ./cri_policy_grid_results_30rep
     
     # the full evaluation results (both for CRI trajectories and migration endpoints) will be gathered in the cri_policy_grid_results_30rep folder
+
+
+    # 2. GRO
+    python3 run_random_order_policy_grid.py --runs-per-state 30 --endpoint-replicates 30 --out-dir ./random_order_grid_results_30rep
+
+
+    # 3. PBAE
+
+
+    # 4. SBESO
+
+    ## 4.1) pilot run NSGA-ii to obtain optimized orderings
+    python3 sbeso_nsga2_pilot_runner.py \
+    --out-dir sbeso_nsga2_b1_results \
+    --pop-size 20 \
+    --n-gen 10 \
+    --n-seeds 3 \
+    --runs-per-state 3
+
+    ## 4.2) Freeze the orderings and execute every frozen ordering under the same 60 policies, using the full 30-run statistical evaluation.
+    python3 run_sbeso_order_policy_grid.py \
+    --runs-per-state 30 --endpoint-replicates 30 \
+    --orderings-json sbeso_nsga2_b1_results/sbeso_nsga2_B1_orderings.json \
+    --out-dir sbeso_policy_grid_results_30rep
+     
 ```
 
 
@@ -222,9 +249,21 @@ Using the derived detail results steps.csv and runs.csv
 - B1 (Google online boutique)
 ```bash
 
-cd marginal_cost_state_dependency_tradeoff_points_analysis/B1
+cd figures/marginal_cost_state_dependency_tradeoff_points_analysis/B1
 
+# 1. CRI
+cd cri_ordering
 python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/steps.csv --out tables_out --benchmark B1
+
+# 2. GRO
+cd ../random_ordering
+python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/random_order_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/google_ms/random_order_grid_results_30rep/steps.csv --out tables_out --benchmark B1
+
+# 3. PBAE
+
+
+# 4. SBESO
+
 
 ```
 

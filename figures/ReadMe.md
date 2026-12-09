@@ -4,15 +4,41 @@
 - B1 (Google online boutique)
 ```bash
 
-# Complexity-ranked CRI order
+# 1.Complexity-ranked CRI order (CRI)
+## Execute under the same 60 policies, using the full 30-run statistical evaluation.
+
+
+# Analyze execution results and trajectories for RQ1 and RQ2
+#(calculate marginal-cost state dependency, admission flips, and tradeoff-point classifications)
 cd marginal_cost_state_dependency_tradeoff_points_analysis/B1/cri_ordering
 
 python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/google_ms/cri_policy_grid_results_30rep/steps.csv --out tables_out --benchmark B1
 
-# Random-based order
+
+# 2. Gated-Random-based order (GRO)
+## Execute under the same 60 policies, using the full 30-run statistical evaluation.
+
+# Analyze execution results and trajectories for RQ1 and RQ2
+#(calculate marginal-cost state dependency, admission flips, and tradeoff-point classifications)
 cd marginal_cost_state_dependency_tradeoff_points_analysis/B1/random_ordering
 
 python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/random_order_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/google_ms/random_order_grid_results_30rep/steps.csv --out tables_out --benchmark B1
+
+
+
+# 3. Constraint-aware planning-based order (PBAE)
+
+## 3.1 Pilot PBAE search to find optimized ordering
+## 3.2. Freeze the orderings and execute every frozen ordering under the same 60 policies, using the full 30-run statistical evaluation.
+## 3.3. Analyze execution results and trajectories for RQ1 and RQ2
+
+
+# 4. Search-based optimization-based NSGA-ii ordering (SBESO)
+
+## 4.1 Pilot SBESO search to find optimized ordering
+## 4.2. Freeze the orderings and execute every frozen ordering under the same 60 policies, using the full 30-run statistical evaluation.
+## 4.3. Analyze execution results and trajectories for RQ1 and RQ2
+
 
 ```
 
