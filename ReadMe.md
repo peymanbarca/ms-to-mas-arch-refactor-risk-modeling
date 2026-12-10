@@ -150,7 +150,7 @@ There is a **deploy-local.sh** script in the deploy_orchestration folder for eac
 
 
 
-# Gather CRI migration states and trajectory and Construct multi-strategy final architecture (migration endpoint) candidate pool 
+# Gather migration states and trajectory and Construct multi-strategy final architecture (migration endpoint) candidate pool 
 
 ### 1. Fixed hybrid architecture proposals (orchestrator, non-orchestrator, user-interacting agentification methods):
 
@@ -160,7 +160,7 @@ The experiment runner script (available for each benchmark in its folder in refa
 
 
 
-### 2. CRI: Complexity-ranked predicate-driven iterative refactoring 
+### 2. Architecture evolution methods
 
 
 Run based on a grid of 60 acceptance thresholds for QA (epsilon_qa) and latency deviation (epsilon_l), with fixed SLO failure rate threshold.
@@ -189,7 +189,7 @@ The runner script itself loops over 8 runtime conditions for model setting and c
 
     # 4. SBESO
 
-    ## 4.1) pilot run NSGA-ii to obtain optimized orderings
+    ## 4.1) pilot run NSGA-ii to obtain optimized orderings per runtime
     python3 sbeso_nsga2_pilot_runner.py \
     --out-dir sbeso_nsga2_b1_results \
     --pop-size 20 \
@@ -198,7 +198,7 @@ The runner script itself loops over 8 runtime conditions for model setting and c
     --runs-per-state 3
 
     ## 4.2) Freeze the orderings and execute every frozen ordering under the same 60 policies, using the full 30-run statistical evaluation.
-    python3 run_sbeso_order_policy_grid.py \
+    python3 run_sbeso_policy_grid.py \
     --runs-per-state 30 --endpoint-replicates 30 \
     --orderings-json sbeso_nsga2_b1_results/sbeso_nsga2_B1_orderings.json \
     --out-dir sbeso_policy_grid_results_30rep
@@ -211,11 +211,55 @@ The runner script itself loops over 8 runtime conditions for model setting and c
 ```bash
     cd deploy_orchestration/retailben
     
+    # 1. CRI
     python3 run_cri_policy_grid.py \
     --runs-per-state 30 --endpoint-replicates 30 \
     --out-dir ./cri_policy_grid_results_30rep
     
     # the full evaluation results (both for CRI trajectories and migration endpoints) will be gathered in the cri_policy_grid_results_30rep folder
+
+
+    # 2. GRO
+    python3 run_random_order_policy_grid.py --runs-per-state 30 --endpoint-replicates 30 --out-dir ./random_order_grid_results_30rep
+
+
+    # 3. PBAE
+
+
+    # 4. SBESO
+
+    ## 4.1) pilot run NSGA-ii to obtain optimized orderings
+    python3 sbeso_nsga2_pilot_runner.py \
+    --out-dir sbeso_nsga2_b2_results \
+    --pop-size 20 \
+    --n-gen 10 \
+    --n-seeds 3 \
+    --runs-per-state 3
+
+    ## 4.2) Freeze the orderings and execute every frozen ordering under the same 60 policies, using the full 30-run statistical evaluation.
+    # 2. GRO
+    python3 run_random_order_policy_grid.py --runs-per-state 30 --endpoint-replicates 30 --out-dir ./random_order_grid_results_30rep
+
+
+    # 3. PBAE
+
+
+    # 4. SBESO
+
+    ## 4.1) pilot run NSGA-ii to obtain optimized orderings per runtime
+    python3 sbeso_nsga2_pilot_runner.py \
+    --out-dir sbeso_nsga2_b1_results \
+    --pop-size 20 \
+    --n-gen 10 \
+    --n-seeds 3 \
+    --runs-per-state 3
+
+    ## 4.2) Freeze the orderings and execute every frozen ordering under the same 60 policies, using the full 30-run statistical evaluation.
+    python3 run_sbeso_policy_grid.py \
+    --runs-per-state 30 --endpoint-replicates 30 \
+    --orderings-json sbeso_nsga2_b2_results/sbeso_nsga2_B2_orderings_compact.json \
+    --out-dir sbeso_policy_grid_results_30rep
+
 ```
 
 3-  **DSB-Social-Network**
@@ -235,7 +279,7 @@ Using the derived detail results steps.csv and runs.csv
 --------------------------
 
 
-# Analysis of CRI evolution trajectories under 60 acceptance policies (marginal cost,admission-flips, tradeoff points, and their state-dependency)
+# Analysis of evolution trajectories under 60 acceptance policies (marginal cost,admission-flips, tradeoff points, and their state-dependency)
 
 - Marginal cost and its state dependency analysis (aggregated and detailed service-level tables)
 
@@ -270,9 +314,21 @@ python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/random
 - B2 (RetailBen)
 ```bash
 
-cd marginal_cost_state_dependency_tradeoff_points_analysis/B2
 
+cd figures/marginal_cost_state_dependency_tradeoff_points_analysis/B2
+
+# 1. CRI
+cd cri_ordering
 python3 tables_analysis.py --runs ../../../deploy_orchestration/retailben/cri_policy_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/retailben/cri_policy_grid_results_30rep/steps.csv --out tables_out --benchmark B2
+
+# 2. GRO
+cd ../random_ordering
+python3 tables_analysis.py --runs ../../../deploy_orchestration/retailben/random_order_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/retailben/random_order_grid_results_30rep/steps.csv --out tables_out --benchmark B1
+
+# 3. PBAE
+
+
+# 4. SBESO
 
 ```
 

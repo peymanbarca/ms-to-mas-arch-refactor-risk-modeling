@@ -45,7 +45,6 @@ from typing import Any
 import numpy as np
 
 # ---------------------------------------------------------------- B2 definition
-# s1's endpoint/agent depend on --notification-port (row truncated in the provided service list).
 SERVICE_ROWS = [
     ("s1", "notification_service:8011", "notification_agent:8011", "Notification"),
     ("s2", "pricing_service:8002", "pricing_agent:8002", "Pricing"),

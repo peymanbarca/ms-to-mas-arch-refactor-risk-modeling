@@ -1,0 +1,13 @@
+benchmark,runtime,rho,N_tradeoff,N_budget,N_interaction,N_mixed,N_unclassified,S_tradeoff,S_tradeoff_list,S_budget,S_budget_list,S_interaction,S_interaction_list,S_mixed,S_mixed_list
+B1,C1,rho1,77,57,12,8,0,5,s3;s4;s6;s7;s8,5,s3;s4;s6;s7;s8,2,"s6,s8",1,s8
+B1,C2,rho2,119,90,15,14,0,7,"s3;s4;s5;s6;s7,s8;s9",7,"s3;s4;s5;s6;s7,s8;s9",3,"s4,s5,s6",2,"s8,s9"
+B1,C3,rho3,101,89,4,8,0,4,s3;s4;s5;s8,4,s3;s4;s5;s8,1,s5,1,s8
+B1,C4,rho4,71,62,3,6,0,6,"s3;s4;s5,s7;s8;s9",6,"s3;s4;s5,s7;s8;s9",1,s5,1,s8
+B1,C5,rho5,49,37,2,10,0,5,s3;s4;s5;s6;s8,5,s3;s4;s5;s6;s8,1,s5,2,"s6,s8"
+B1,C6,rho6,109,76,12,21,5,8,s2;s3;s4;s5;s6;s7;s8;s9,8,s2;s3;s4;s5;s6;s7;s8;s9,2,"s5,s8",3,"s6,s7,s8"
+B1,C7,rho7,75,59,5,11,0,6,s3;s4;s5;s6;s7;s8,6,s3;s4;s5;s6;s7;s8,2,"s5,s8",2,"s6,s8"
+B1,C8,rho8,92,69,6,17,0,6,s3;s4;s5;s6;s7;s8,6,s3;s4;s5;s6;s7;s8,2,"s5,s8",2,"s6,s8"
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+SBESO,,,,,,,,,,,,,,,

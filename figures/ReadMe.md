@@ -1,4 +1,4 @@
-# Analyze marginal costs, tradeoff points (admission flips), state dependency
+# Analyze marginal costs, tradeoff points (admission flips), state dependency (RQ1 and RQ2)
 
 
 - B1 (Google online boutique)
@@ -45,15 +45,22 @@ python3 tables_analysis.py --runs ../../../deploy_orchestration/google_ms/random
 - B2 (RetailBen)
 ```bash
 
-# Complexity-ranked CRI order
+# 1.Complexity-ranked CRI order (CRI)
+
 cd marginal_cost_state_dependency_tradeoff_points_analysis/B2/cri_ordering
 
 python3 tables_analysis.py --runs ../../../deploy_orchestration/retailben/cri_policy_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/retailben/cri_policy_grid_results_30rep/steps.csv --out tables_out --benchmark B2
 
-# Random-based order
+# 2. Gated-Random-based order (GRO)
 cd marginal_cost_state_dependency_tradeoff_points_analysis/B2/random_ordering
 
 python3 tables_analysis.py --runs ../../../deploy_orchestration/retailben/random_order_grid_results_30rep/runs.csv --steps ../../../deploy_orchestration/retailben/random_order_grid_results_30rep/steps.csv --out tables_out --benchmark B1
+
+# 3. Constraint-aware planning-based order (PBAE)
+
+
+# 4. Search-based optimization-based NSGA-ii ordering (SBESO)
+
 
 ```
 
