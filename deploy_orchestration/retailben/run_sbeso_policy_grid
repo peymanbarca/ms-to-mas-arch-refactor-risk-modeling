@@ -15,10 +15,6 @@ runner constructs its metrics with total_trials=5000. Verify that the actual
 exp_runner_auto.py implementation sends 5,000 requests.
 
 
-usage:
-python3 run_sbeso_policy_grid.py \
-  --orderings-json sbeso_nsga2_b2_results/sbeso_nsga2_B2_orderings_compact.json \
-  --out-dir B2_sbeso_order_grid_results
 """
 from __future__ import annotations
 
