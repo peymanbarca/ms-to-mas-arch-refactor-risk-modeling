@@ -1,0 +1,196 @@
+{
+  "runtimes": {
+    "C1": {
+      "sequence_service_ids": [
+        "s3",
+        "s7",
+        "s5",
+        "s4",
+        "s1",
+        "s9",
+        "s8",
+        "s2",
+        "s6"
+      ],
+      "sequence_service_names": [
+        "Ad",
+        "Email",
+        "Recommend",
+        "Cart",
+        "Currency",
+        "Checkout",
+        "Payment",
+        "Catalog",
+        "Shipping"
+      ]
+    },
+    "C2": {
+      "sequence_service_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s3",
+        "s7",
+        "s5",
+        "s6",
+        "s8",
+        "s9"
+      ],
+      "sequence_service_names": [
+        "Currency",
+        "Catalog",
+        "Cart",
+        "Ad",
+        "Email",
+        "Recommend",
+        "Shipping",
+        "Payment",
+        "Checkout"
+      ]
+    },
+    "C3": {
+      "sequence_service_ids": [
+        "s3",
+        "s7",
+        "s1",
+        "s5",
+        "s2",
+        "s6",
+        "s4",
+        "s9",
+        "s8"
+      ],
+      "sequence_service_names": [
+        "Ad",
+        "Email",
+        "Currency",
+        "Recommend",
+        "Catalog",
+        "Shipping",
+        "Cart",
+        "Checkout",
+        "Payment"
+      ]
+    },
+    "C4": {
+      "sequence_service_ids": [
+        "s1",
+        "s8",
+        "s3",
+        "s7",
+        "s2",
+        "s6",
+        "s4",
+        "s9",
+        "s5"
+      ],
+      "sequence_service_names": [
+        "Currency",
+        "Payment",
+        "Ad",
+        "Email",
+        "Catalog",
+        "Shipping",
+        "Cart",
+        "Checkout",
+        "Recommend"
+      ]
+    },
+    "C5": {
+      "sequence_service_ids": [
+        "s3",
+        "s7",
+        "s5",
+        "s4",
+        "s8",
+        "s9",
+        "s2",
+        "s6",
+        "s1"
+      ],
+      "sequence_service_names": [
+        "Ad",
+        "Email",
+        "Recommend",
+        "Cart",
+        "Payment",
+        "Checkout",
+        "Catalog",
+        "Shipping",
+        "Currency"
+      ]
+    },
+    "C6": {
+      "sequence_service_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s7",
+        "s9",
+        "s6",
+        "s4",
+        "s5",
+        "s8"
+      ],
+      "sequence_service_names": [
+        "Currency",
+        "Catalog",
+        "Ad",
+        "Email",
+        "Checkout",
+        "Shipping",
+        "Cart",
+        "Recommend",
+        "Payment"
+      ]
+    },
+    "C7": {
+      "sequence_service_ids": [
+        "s3",
+        "s7",
+        "s1",
+        "s9",
+        "s2",
+        "s5",
+        "s4",
+        "s6",
+        "s8"
+      ],
+      "sequence_service_names": [
+        "Ad",
+        "Email",
+        "Currency",
+        "Checkout",
+        "Catalog",
+        "Recommend",
+        "Cart",
+        "Shipping",
+        "Payment"
+      ]
+    },
+    "C8": {
+      "sequence_service_ids": [
+        "s3",
+        "s7",
+        "s1",
+        "s4",
+        "s2",
+        "s8",
+        "s5",
+        "s6",
+        "s9"
+      ],
+      "sequence_service_names": [
+        "Ad",
+        "Email",
+        "Currency",
+        "Cart",
+        "Catalog",
+        "Payment",
+        "Recommend",
+        "Shipping",
+        "Checkout"
+      ]
+    }
+  }
+}

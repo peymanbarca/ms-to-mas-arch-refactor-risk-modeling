@@ -165,6 +165,7 @@ The experiment runner script (available for each benchmark in its folder in refa
 
 Run based on a grid of 60 acceptance thresholds for QA (epsilon_qa) and latency deviation (epsilon_l), with fixed SLO failure rate threshold.
 The runner script itself loops over 8 runtime conditions for model setting and concurrency levels, and runs the experiment runner with desired concurrency level and workload requests and run numbers for both intermediate regression analysis and final architecture evaluation.
+Both evolution trajectories and migration endpoints results are gathered as json file.
 
 1-  **Google Online Boutique Microservices**
 
@@ -279,7 +280,7 @@ Using the derived detail results steps.csv and runs.csv
 --------------------------
 
 
-# Analysis of evolution trajectories under 60 acceptance policies (marginal cost,admission-flips, tradeoff points, and their state-dependency)
+# Analysis of evolution trajectories under 60 acceptance policies (marginal cost,admission-flips, tradeoff points, and their state-dependency) for RQ1 and RQ2
 
 - Marginal cost and its state dependency analysis (aggregated and detailed service-level tables)
 
@@ -431,3 +432,43 @@ cd alternative_optimization_output && python3 calculate_alternative_opt_metrics.
     --outdir table_iv_output
 
 ```
+
+
+### 4. Direct search-based Pareto analysis (NSGA-III)
+
+Run NSGA-III algorithm to obtain direct search-based optimized architectures
+Analyze and plot NSGA-III direct search-based optimized architectures
+
+-B1
+
+```bash
+
+cd figures
+cd direct_search_pareto_output/b1 &&  python3 compare_direct_vs_original_b1.py ../../pareto_output/pareto_fronts.json ../../../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json
+
+
+cd direct_search_pareto_output/b1 &&  python3 plot_direct_pareto_b1.py ../../../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json
+
+```
+
+-B2
+
+```bash
+cd figures
+cd direct_search_pareto_output/b2 &&  python3 compare_direct_vs_original_b2.py ../../pareto_output/pareto_fronts.json ../../../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json
+
+
+cd direct_search_pareto_output/b2 &&  python3 plot_direct_pareto_b2.py ../../../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json
+
+```
+
+Plot multiple benchmarks direct optimization results
+
+```bash
+
+cd figures
+python3 plot_direct_pareto_multi.py ../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json ../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json \
+        --out-prefix generated_figs/direct_pareto_multi --dpi 300
+
+````
+

@@ -58,7 +58,10 @@ python3 run_random_order_policy_grid.py \
   --out-dir ./random_order_grid_results_30rep  
 
 # 3. PBAE
-
+ python3 run_pbae_policy_grid.py \
+  --runs-per-state 30 --endpoint-replicates 30 \
+  --orderings-json pbae_optic_B2_results/pbae_optic_B2_orderings_compact.json \
+  --out-dir pbae_policy_grid_results_30rep
 
 # 4. SBESO
 python3 run_sbeso_policy_grid.py \

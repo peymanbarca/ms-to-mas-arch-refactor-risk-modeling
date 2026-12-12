@@ -971,7 +971,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--ranked-services-json", default=None,
                         help="Optional JSON list [[service_endpoint, score], ...] forwarded to the runner; "
                              "default is a neutral zero-score list in B2 service order")
-    parser.add_argument("--runner-module", default=None,
+    parser.add_argument("--runner-module", default="refactored_architecture.retailben.exp_runner_auto",
                         help="Python module of the B2 RetailBen experiment runner; required for live runs")
     parser.add_argument("--experiment-cwd", default="../..")
     parser.add_argument("--target", default="order_service")
