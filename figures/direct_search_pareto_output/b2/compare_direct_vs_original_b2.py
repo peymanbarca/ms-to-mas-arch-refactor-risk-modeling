@@ -36,8 +36,8 @@ Usage
   python3 compare_direct_vs_original_b2.py ../../pareto_output/pareto_fronts.json ../../../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json
   python3 compare_direct_vs_original_b2.py pareto_fronts.json direct.json --out-dir comparison \
           --tol-latency 1 --tol-qa 0.1
-Outputs: comparison_metrics_B1.json (per-runtime metrics, per-point classification, totals) and
-comparison_metrics_B1.csv (one row per runtime plus TOTAL). Standard library only.
+Outputs: comparison_metrics_B2.json (per-runtime metrics, per-point classification, totals) and
+comparison_metrics_B2.csv (one row per runtime plus TOTAL). Standard library only.
 """
 from __future__ import annotations
 

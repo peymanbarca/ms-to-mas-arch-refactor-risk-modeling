@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Plot Figure 5b (direct NSGA-III search) for B1 and B2 in one figure: 2 rows x 8 columns.
+"""Plot Figure 5b (direct NSGA-III search) for B1, B2 and B3 in one figure: 3 rows x 8 columns.
 
-Row 1 = B1 (direct_nsga3_B1_architectures.json), row 2 = B2 (direct_nsga3_B2_architectures.json).
-One column per runtime condition (rho1..rho8 = C1..C8). Each panel: x = QA deviation (pp),
-y = latency inflation (%), colour = agentification coverage (shared colour bar). Only the direct
-NSGA-III set (`runtimes[*].pareto_set`) is plotted.
-
-If a JSON is flagged synthetic (meta.synthetic) a warning is printed; add --watermark to stamp the
-figure as well (off by default so the paper figure stays clean).
+Row 1 = B1, row 2 = B2, row 3 = B3 (one direct_nsga3_B*_architectures.json each). One column per
+runtime condition (rho1..rho8 = C1..C8). Each panel: x = QA deviation (pp), y = latency inflation (%),
+colour = agentification coverage (shared colour bar). Only the direct NSGA-III set
+(`runtimes[*].pareto_set`) is plotted. Any number of JSON files can be given; each becomes one row, in the
+order given (rows are labelled from meta.benchmark).
 
 Usage:
-    python3 plot_direct_pareto_multi.py ../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json ../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json \
+    python3 plot_direct_pareto_multi.py \
+        ../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json \
+        ../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json \
+        ../deploy_orchestration/dsb_social/direct_optimization_results/direct_nsga3_B3_architectures.json \
         --out-prefix generated_figs --dpi 300
-        
+
 Requires: numpy, matplotlib.
 """
 from __future__ import annotations
@@ -112,20 +113,20 @@ def make_figure(datasets: list[tuple[str, dict]], out_prefix: Path, dpi: int, sa
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("b1_json", help="direct_nsga3_B1_architectures.json (row 1)")
-    p.add_argument("b2_json", help="direct_nsga3_B2_architectures.json (row 2)")
+    p.add_argument("json_paths", nargs="+",
+                   help="direct_nsga3_B*_architectures.json files, one row each (e.g. B1 B2 B3, in that order)")
     p.add_argument("--out-prefix", default=None,
-                   help="Output path without extension (default: fig5b_B1_B2_direct_nsga3 next to the B1 JSON)")
+                   help="Output path without extension (default: fig5b_direct_nsga3_all next to the first JSON)")
     p.add_argument("--dpi", type=int, default=300)
     p.add_argument("--pdf", action="store_true", help="Also write a PDF")
     a = p.parse_args()
 
     datasets = []
-    for path, fb in ((a.b1_json, "B1"), (a.b2_json, "B2")):
+    for i, path in enumerate(a.json_paths, start=1):
         res = load(path)
-        datasets.append((bench_tag(res, fb), res))
+        datasets.append((bench_tag(res, f"B{i}"), res))
 
-    prefix = Path(a.out_prefix) if a.out_prefix else Path(a.b1_json).parent / "fig5b_B1_B2_direct_nsga3"
+    prefix = Path(a.out_prefix) if a.out_prefix else Path(a.json_paths[0]).parent / "fig5b_direct_nsga3_all"
     prefix.parent.mkdir(parents=True, exist_ok=True)
     make_figure(datasets, prefix, a.dpi, a.pdf)
 

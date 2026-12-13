@@ -436,8 +436,9 @@ cd alternative_optimization_output && python3 calculate_alternative_opt_metrics.
 
 ### 4. Direct search-based Pareto analysis (NSGA-III)
 
-Run NSGA-III algorithm to obtain direct search-based optimized architectures
-Analyze and plot NSGA-III direct search-based optimized architectures
+First, Run NSGA-III algorithm to obtain direct search-based optimized architectures
+
+Then, Analyze and plot NSGA-III direct search-based optimized architectures
 
 -B1
 
@@ -462,12 +463,26 @@ cd direct_search_pareto_output/b2 &&  python3 plot_direct_pareto_b2.py ../../../
 
 ```
 
+-B3
+
+```bash
+
+cd direct_search_pareto_output/b3 &&  python3 compare_direct_vs_original_b3.py ../../pareto_output/pareto_fronts.json ../../../deploy_orchestration/dsb_social/direct_optimization_results/direct_nsga3_B3_architectures.json
+
+
+cd direct_search_pareto_output/b3 &&  python3 plot_direct_pareto_b3.py ../../../deploy_orchestration/dsb_social/direct_optimization_results/direct_nsga3_B3_architectures.json
+
+```
+
 Plot multiple benchmarks direct optimization results
 
 ```bash
 
 cd figures
-python3 plot_direct_pareto_multi.py ../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json ../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json \
+    python3 plot_direct_pareto_multi.py \
+        ../deploy_orchestration/google_ms/direct_optimization_results/direct_nsga3_B1_architectures.json \
+        ../deploy_orchestration/retailben/direct_optimization_results/direct_nsga3_B2_architectures.json \
+        ../deploy_orchestration/dsb_social/direct_optimization_results/direct_nsga3_B3_architectures.json \
         --out-prefix generated_figs/direct_pareto_multi --dpi 300
 
 ````
